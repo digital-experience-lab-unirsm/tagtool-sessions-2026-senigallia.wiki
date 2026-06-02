@@ -1,16 +1,18 @@
 ## Gabbie Culturali
 
-### Abstract (tra 400 e 600 caratteri, spazi compresi, note tra parentesi quadre)
-Lorem ipsum[1] dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna[2], vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
-
-### Parole chiave 
-`Lorem`, `Ipsum`, `Lorem ipsum`, `Lorem`
-
-### Crediti
-Camilla Pozzi (@[laurapesenti](https://github.com/laurapesenti)), Laura Pesenti (@[camillapozzi](https://github.com/camillapozzi)), Sofia Maggiani (@[maggiansss](https://github.com/maggiansss))
-
 ### Icona dell'intervento (simboleggia il concept)
 ![Icon example](https://media3.giphy.com/media/26ufhUp00gyiOwdig/giphy.gif?cid=ecf05e473pnknnbvek77wa4qcdmhaccef8dws21wrfftrfaj&rid=giphy.gif&ct=g)
+
+### Abstract 
+Il progetto interpreta il tema dei motivi come l’insieme di schemi culturali, religiosi e sociali che si ripetono nel tempo fino a diventare strutture invisibili ma pervasive. In Edipo Re Tiranno, tali pattern si manifestano come gabbie culturali che influenzano il pensiero e il destino degli individui. La scenografia esplora quindi il rapporto tra ripetizione e trasformazione: i motivi non rimangono immutabili, ma vengono continuamente alterati, sovrapposti e riscritti, evocando il tentativo di mettere in discussione le strutture ereditate e di superare i limiti che esse impongono.
+
+
+### Parole chiave 
+`Tagtool`, `TouchDesigner`, `Ripetizioni`, `Ciclicità`, `Simbolismo`
+
+### Crediti
+Laura Pesenti (@[laurapesenti](https://github.com/laurapesenti)), Camilla Pozzi (@[camillapozzi](https://github.com/camillapozzi)), Sofia Maggiani (@[maggiansss](https://github.com/maggiansss))
+
 
 ### Immagine di copertina (narra il concept)
 ![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
