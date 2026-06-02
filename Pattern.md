@@ -1,4 +1,4 @@
-## Titolo intervento
+## Gabbie Culturali
 
 ### Abstract (tra 400 e 600 caratteri, spazi compresi, note tra parentesi quadre)
 Lorem ipsum[1] dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna[2], vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
@@ -7,7 +7,7 @@ Lorem ipsum[1] dolor sit amet, consectetur adipiscing elit. Maecenas elementum f
 `Lorem`, `Ipsum`, `Lorem ipsum`, `Lorem`
 
 ### Crediti
-Camilla Pozzi (@[laurapesenti](#url)), Laura Pesenti (@[camillapozzi](#url)), Sofia Maggiani (@[maggiansss](https://github.com/maggiansss))
+Camilla Pozzi (@[laurapesenti](https://github.com/laurapesenti)), Laura Pesenti (@[camillapozzi](https://github.com/camillapozzi)), Sofia Maggiani (@[maggiansss](https://github.com/maggiansss))
 
 ### Icona dell'intervento (simboleggia il concept)
 ![Icon example](https://media3.giphy.com/media/26ufhUp00gyiOwdig/giphy.gif?cid=ecf05e473pnknnbvek77wa4qcdmhaccef8dws21wrfftrfaj&rid=giphy.gif&ct=g)
