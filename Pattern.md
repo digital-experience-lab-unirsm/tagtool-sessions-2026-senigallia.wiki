@@ -1,6 +1,6 @@
 ## Gabbie Culturali
 
-<img width="400" height="300" alt="DEF_pattern_2" src="https://github.com/user-attachments/assets/1cdaec93-d503-4e67-ba4d-929af79dc8b1" />
+<img width="400" height="300" alt="DEF_pattern_2" src="https://github.com/user-attachments/assets/1cdaec93-d503-4e67-ba4d-929af79dc8b1"/>
 
 ### Abstract 
 Il progetto interpreta il tema dei motivi come l’insieme di schemi culturali, religiosi e sociali che si ripetono nel tempo fino a diventare strutture invisibili ma pervasive. In Edipo Re Tiranno, tali pattern si manifestano come gabbie culturali che influenzano il pensiero e il destino degli individui. La scenografia esplora quindi il rapporto tra ripetizione e trasformazione: i motivi non rimangono immutabili, ma vengono continuamente alterati, sovrapposti e riscritti, evocando il tentativo di mettere in discussione le strutture ereditate e di superare i limiti che esse impongono.
@@ -28,7 +28,7 @@ La fase iniziale dell'ideazione del concept è iniziata con un’analisi approfo
 
 A partire da questi temi è stata avviata una ricerca visiva esplorativa, raccogliendo riferimenti provenienti da differenti ambiti del design, dell’arte e delle arti performative. L’obiettivo era comprendere come ciascun concetto potesse essere tradotto attraverso linguaggi, materiali, forme e atmosfere differenti. Successivamente la ricerca si è ampliata, assumendo un carattere più aperto e associativo: sono stati raccolti immagini, installazioni, spettacoli teatrali, locandine, opere artistiche, riferimenti musicali e sonori, oltre a parole chiave e suggestioni legate sia all’universo di *Edipo Re* sia al linguaggio teatrale contemporaneo.
 
-[lotus blossom]
+[lotusblossom]
 [moodboard]
 
 Una volta organizzato e clusterizzato il materiale raccolto, è emersa una ricorrenza inattesa. Molti dei riferimenti individuati, pur appartenendo a contesti molto diversi tra loro, condividevano la presenza di strutture ripetitive: forme che si moltiplicano, elementi modulari, trame, rituali, sequenze, gesti reiterati e ritmi sonori basati sulla ripetizione. Anche alcuni riferimenti musicali, in particolare quelli legati alla musica elettronica e techno, evidenziavano come la reiterazione di pattern sonori potesse generare significato, tensione e coinvolgimento.
@@ -43,9 +43,15 @@ La fase convergente ha rappresentato il punto di svolta in cui le riflessioni in
  
 **- Il Confessionale e i Pattern Geometrici nelle Religioni**: L'indagine sulle "gabbie culturali" ha spinto il gruppo a esplorare l'architettura dello spazio sacro e le sue geometrie costrittive. Lo studio si è focalizzato sul confessionale come luogo di riconciliazione e isolamento. In seguito, la ricerca visiva si è quindi estesa ai pattern geometrici presenti nelle diverse religioni e manufatti storici, rintracciando trame ricorsive simili nelle ceramiche a figure nere in stile Tanagra, negli idoli preellenici "a campana" decorati con motivi geometrici e nelle fibule in bronzo della Beozia. Queste textures del sacro offrono la base per uno spazio scenico reticolare, capace di evocare visivamente i vincoli e i tabù che imprigionano i corpi dei personaggi.
 
+[img su chiesa etc]
+
 **- Le Figure di Chladni**: Il legame profondo tra vibrazione invisibile e motivo decorativo ha trovato la sua chiave di volta nello studio delle figure di Chladni. Generate dalla reazione della materia alle frequenze acustiche su una superficie, queste forme d'onda traducono la vibrazione e la risonanza in geometrie perfettamente simmetriche. L'ispirazione estetica ha dialogato con le tassellazioni e i ritmi geometrici trovati in natura e nell'arte: dai cristalli mutanti delle formazioni di ghiaccio di Ryota Kajita ai pattern minimalisti dello Studio Kapitza (per mt masking tape), fino ai rigidi schemi matematici giapponesi degli anni '30 di Mizuki Heitaro e alle trasparenze geometriche del vetro di Katai Taglas. Dopo una prima fase di sketching manuale e autonomo, il gruppo ha scelto di digitalizzare questo processo matematico. Utilizzando l'equazione d'onda implementata sul software TouchDesigner (ispirandosi al lavoro di Paul Bourke e all'estetica visivo-digitale di Ryoji Ikeda), le figure di Chladni sono state trasformate in tassellazioni proiettate in tempo reale, controllabili live tramite un controller MIDI durante la performance.
 
+[img su chladni]
+
 **- Lo Scudo Beotico come Icona Identitaria**: La ricerca sul territorio della Beozia, regione a nord del monte Citerone dove sorge la Tebe di Sofocle, ha portato all'isolamento dello Scudo Beotico, l'elemento visivo più iconico e identitario della Lega Beotica fin dal VI secolo a.C., storicamente impresso sulla monetazione locale. Caratterizzato da una forma ovale con due caratteristiche tacche semicircolari ai lati, questo scudo è stato destrutturato dal gruppo attraverso prove grafiche manuali. Il collettivo ha rielaborato l'archetipo bellico e protettivo per dar vita a un'icona proprietaria contemporanea. Al suo interno sono state innestate le stesse figure di Chladnis generate su TouchDesigner e stilizzate al suo interno. Questo scudo mutante è stato pensato per essere animato live sulla scena tramite il software Tagtool, permettendo al gruppo di stratificare, aggiungere e togliere livelli grafici in tempo reale a seconda dell'evoluzione drammatica del testo.
+
+[scudo beotico]
 
 **- L'Eco come Struttura Teorica della Ripetizione**: Il concetto di eco è stato sviscerato attraverso un'ampia ricerca teorica sul tema della ricorsività acustica, analizzando soundscape dedicati, la musica elettronica e l'uso del delay nei sintetizzatori, oltre a logiche di propagazione industriale (ispirandosi al design e alla pulizia formale di BC Speakers). Tuttavia, a livello di economia di progetto, il gruppo ha scelto intenzionalmente di non implementare una componente sonora pratica, decidendo invece di convertire l'intera ricerca acustica in materia puramente visiva. L'eco, inteso come ripetizione che ritorna e si sovrappone, è stato così sincretizzato e assorbito all'interno delle proiezioni d'onda di Chladni e nelle stratificazioni live del Tagtool. L'effetto sonoro è diventato a tutti gli effetti un "eco visivo", un riverbero geometrico che satura lo spazio scenico. Inoltre, da questa ricerca sull’eco, é partita la scelta di agire sulle scene dello spettacolo dove é presente il coro, allineando il concetto di eco e motivi alla molteplicità di voci. 
 	
@@ -62,13 +68,58 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 
 ## Il progetto finale Gabbie Culturali
 ### Intro
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
+
+**Trasformazioni Cimatiche: Esplorazioni tra Spazio, Materia e Interazione Real-Time**
+
+Il cuore di questo progetto scenografico risiede nell'ambizione di dare corpo visivo all'invisibile, traducendo il fenomeno acustico in un'esperienza spaziale ed emotiva. Abbiamo scelto di lavorare con le figure di Chladni non come semplici elementi decorativi, ma come veri e propri organismi morfologici capaci di dialogare con la drammaturgia dello spettacolo. Come interaction designer, il nostro obiettivo è stato superare la staticità della scenografia tradizionale per dare vita a un dispositivo performativo fluido, un ecosistema visivo che si trasforma ed evolve insieme agli attori sul palco. 
+
+L'intero intervento si sviluppa lungo la timeline dello spettacolo attraverso un processo di graduale dematerializzazione. Partiamo da una dimensione profondamente materica, analogica e intima, legata all'archetipo dell'ombra, per poi transitare verso una dimensione ibrida in cui il codice matematico digitale si fa simbolo rituale, fino a culminare in un'esplosione visiva puramente generativa ed immersiva. Questo viaggio transmediale attraversa cinque scene chiave, agendo come un termometro visivo del ritmo e dell'intensità dello spettacolo.
+
+[foto timeline]
+
+**Flusso Scenico**
+
+Scena 3: L'Origine Analogica e la Materia dell'Ombra
+Il nostro ingresso nello spettacolo avviene in punta di piedi, abbracciando una dimensione intimista e ancestrale. In questa scena collaboriamo strettamente con il gruppo ombre, prediligendo un approccio totalmente low-tech e analogico. Abbiamo progettato e realizzato piccoli pannelli quadrati di cartone, lavorati tramite intaglio laser per riprodurre fedelmente le complesse geometrie delle figure di Chladni. Manipolati nello spazio, questi dispositivi materici intercettano fasci di luce proiettando i loro pattern geometrici direttamente sulla scena. Le ombre generate si fondono con i corpi dei performer e con le silhouette degli elementi naturali, creando un chiaroscuro profondo in cui la geometria si fa carne e l'artigianalità diventa il punto di partenza del racconto.
+
+[img scene]
+	
+Scene 5 e 11: La Matrice Digitale e la Risoluzione dello Spazio
+Questi due momenti rappresentano la nascita e la successiva espansione del codice digitale puro all'interno dello spazio scenico, un'evoluzione geometrica gestita interamente tramite TouchDesigner. Nella Scena 5, l'approccio è minimale e architettonico. La tecnologia digitale fa la sua comparsa in modo discreto, configurandosi sullo schermo del teatro come una feritoia orizzontale, una linea d'orizzonte luminosa composta da una stringa modulare (disposta su una riga da 12 tasselli virtuali o su due file da 6). Il ritmo è sospeso e le figure di Chladni scorrono confinate in questo taglio di luce, suggerendo una complessità che sta per emergere. 
+Nella Scena 11, assistiamo alla sintesi totale e al climax visivo (potenzialmente privo di supporto audio per dare massimo risalto all'impatto visivo). Quel confine orizzontale crolla: lo schermo del teatro viene occupato interamente, svelando una monumentale matrice quadrata da 36 tasselli (6 righe per 6). Le equazioni matematiche esplodono sull'intera superficie in un gioco sincopato di scomposizioni, variazioni di scala, pieni e vuoti digitali, avvolgendo lo spazio in un'architettura di pura luce generativa.
+
+[img scene]
+
+Scene 7 e 9: Il Simbolo Rituale e la Stratificazione Dinamica
+In questa fase centrale, l'interazione si sposta su un piano simbolico e performativo, dove il ritmo si fa più serrato, rituale e focalizzato sull'azione coreografica. Il fulcro visivo è uno Scudo scenografico che abbiamo interamente disegnato e costruito affinché diventasse un catalizzatore visivo sul palco. Al suo interno abbiamo innestato diverse texture e pattern geometrici precedentemente estratti dal motore di TouchDesigner. Durante lo svolgimento delle scene 7 e 9, questo scudo cessa di essere un oggetto statico e viene animato in tempo reale attraverso Tagtool. L'operatore interviene live aggiungendo e sottraendo livelli visivi, maschere e contrasti cromatici, assecondando il gesto dei performer e trasformando lo scudo in un oggetto magico, un'estensione dinamica del corpo dell'attore.
+
+[img scene]
 
 ### Funzionalità
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
+La filosofia portante dell'intero impianto tecnico è l'estemporaneità. Abbiamo rifiutato categoricamente l'uso di contributi video pre-renderizzati per preservare l'autenticità e l'imprevedibilità dell'evento teatrale, costruendo un sistema flessibile capace di reagire istantaneamente agli impulsi del live.
+Le figure di Chladni non sono immagini fisse, ma la traduzione visiva di equazioni matematiche calcolate al millisecondo dal software. Questo motore matematico è stato mappato su un controller MIDI hardware, trasformando la console in un vero e proprio strumento musicale per le immagini.
+La Performance dei Pulsanti (Trigger): Ogni tasto fisico del controller è associato a una specifica mutazione algebrica o a una sequenza geometrica. Questo permette all'interaction designer di "suonare" le chladnis dal vivo, modulando la complessità morfologica dei pattern in perfetta sincronia con i picchi drammatici dello spettacolo.
+Il Controllo Spaziale degli Slider (Fader): I potenziometri lineari gestiscono la spazializzazione del visual sulla griglia dello schermo. Attraverso lo scorrimento dei fader, l'operatore controlla in tempo reale l'altezza della composizione, le dimensioni delle figure e la quantità di tasselli virtuali attivi. Questo ci permette di passare fluidamente dal minimalismo lineare della Scena 5 all'immersività totale della Scena 11, adattando l'architettura luminosa alle esigenze registiche del momento.
 
-### Tecnologia
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
+
+
+### Ecosistema Tecnologico: Software e Hardware
+L'infrastruttura tecnologica che sostiene il progetto fa dialogare la precisione del calcolo computazionale con la matericità della performance dal vivo.
+	
+**Software**
+
+TouchDesigner: Utilizzato come motore di calcolo computazionale per l'elaborazione in tempo reale delle equazioni generatrici di Chladni, per il mapping dei segnali MIDI in ingresso e per la gestione della logica dei tasselli visivi.
+Tagtool: Impiegato come ambiente di live-painting e animazione estemporanea per le scene 7 e 9, fondamentale per la gestione della stratificazione dei livelli grafici proiettati sullo scudo scenografico.
+
+[img]
+	
+**Hardware**
+
+Controller MIDI (Tastiera e Fader): L'interfaccia fisica di manipolazione e input che permette l'interazione uomo-macchina (HCI) in tempo reale, garantendo all'operatore un controllo espressivo, tattile e immediato sui parametri delle chladnis.
+Schermo di Retroproiezione del Teatro (8 x 5 metri): Il grande perimetro di visualizzazione su cui prende vita l'intero apparato digitale, ideale per ospitare la scomposizione modulare dei tasselli virtuali e per garantire la massima luminosità senza interferire con i movimenti dei performer sul palco.
+Pannelli per il Teatro d'Ombre (Scena 3): Piccoli dispositivi quadrati fustellati in cartone tramite taglio laser, progettati ad hoc per garantire la massima nitidezza dei bordi geometrici durante la proiezione analogica delle ombre.
+
+[img]
 
 ### Risultati
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
@@ -91,7 +142,29 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 * ...
 
 ## Sitografia
-* ...
+Bourke, P. (s.d.). Chladni's Figures. Disponibile su: https://paulbourke.net/geometry/chladni/
+
+BC Speakers. (s.d.). BC Speakers. Disponibile su: http://lcd.it/portfolio/bcspeakers-2/
+
+Frizzi Frizzi. (2020). Ice Formations: i mutevoli pattern di ghiaccio di Ryota Kajita. Disponibile su: https://www.frizzifrizzi.it/2020/01/14/ice-formations-i-mutevoli-pattern-di-ghiaccio-di-ryota-kajita/
+
+Frizzi Frizzi. (2021). I pattern dello studio Kapitza per mt masking tape. Disponibile su: https://www.frizzifrizzi.it/2021/03/10/i-pattern-dello-studio-kapitza-per-mt-masking-tape/
+
+Dynamic Math. (s.d.). Dynamic Math. Disponibile su: https://dynamicmath.xyz/
+
+YouTube. (s.d.). Chladni Figures Tutorial. Disponibile su: https://www.youtube.com/watch?v=MpnKDIBTk7c
+
+YouTube. (s.d.). Chladni Patterns Demonstration. Disponibile su: https://www.youtube.com/watch?v=biWTZ80LZOk
+
+Katai Taglas. (s.d.). Instagram Profile. Disponibile su: https://www.instagram.com/kataitaglas.jp/
+
+Frizzi Frizzi. (2022). Piastrelle e maioliche del mondo. Disponibile su: https://www.frizzifrizzi.it/2022/05/19/piastrelle-e-maioliche-del-mondo/
+
+Frizzi Frizzi. (2024). Tesori d'archivio: un libro del 1930 con i pattern matematici del giapponese Mizuki Heitaro. Disponibile su: https://www.frizzifrizzi.it/2024/04/30/tesori-darchivio-un-libro-del-1930-con-i-pattern-matematici-del-giapponese-mizuki-heitaro/
+
+Ikeda, R. (s.d.). Concerts Archive. Disponibile su: https://www.ryojiikeda.com/archive/concerts/
+
+Pesenti, L. (s.d.). Edipo Sound [collezione Are.na]. Disponibile su: https://www.are.na/laura-pesenti-l5pjzolnpac/edipo-sound
 
 -------
 
