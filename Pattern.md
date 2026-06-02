@@ -7,7 +7,7 @@ Lorem ipsum[1] dolor sit amet, consectetur adipiscing elit. Maecenas elementum f
 `Lorem`, `Ipsum`, `Lorem ipsum`, `Lorem`
 
 ### Crediti
-Camilla Pozzi (@[laurapesenti](#url)), Laura Pesenti (@[camillapozzi](#url)), Sofia Maggiani (@[maggiansss](#https://github.com/maggiansss))
+Camilla Pozzi (@[laurapesenti](#url)), Laura Pesenti (@[camillapozzi](#url)), Sofia Maggiani (@[maggiansss](https://github.com/maggiansss))
 
 ### Icona dell'intervento (simboleggia il concept)
 ![Icon example](https://media3.giphy.com/media/26ufhUp00gyiOwdig/giphy.gif?cid=ecf05e473pnknnbvek77wa4qcdmhaccef8dws21wrfftrfaj&rid=giphy.gif&ct=g)
