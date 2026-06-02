@@ -22,8 +22,22 @@ Laura Pesenti (@[laurapesenti](https://github.com/laurapesenti)), Camilla Pozzi 
 
 ### Concept design
 
-#### Prime lavorazioni e proposte (fase divergente)
-Lorem ipsum[3] dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna[4], vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
+#### Prime lavorazioni e proposte
+La fase iniziale dell'ideazione del concept è iniziata con un’analisi approfondita di Edipo Re, finalizzata a individuare non soltanto gli eventi narrativi dell’opera, ma soprattutto gli strati tematici e simbolici che la attraversano. Da questa prima lettura sono emersi concetti quali destino, fede, colpa, identità, percezione, trasformazione e rapporto tra uomo e divino, intesi come possibili chiavi interpretative della tragedia.
+
+[foto inspo dei temi usciti]
+
+A partire da questi temi è stata avviata una ricerca visiva esplorativa, raccogliendo riferimenti provenienti da differenti ambiti del design, dell’arte e delle arti performative. L’obiettivo era comprendere come ciascun concetto potesse essere tradotto attraverso linguaggi, materiali, forme e atmosfere differenti. Successivamente la ricerca si è ampliata, assumendo un carattere più aperto e associativo: sono stati raccolti immagini, installazioni, spettacoli teatrali, locandine, opere artistiche, riferimenti musicali e sonori, oltre a parole chiave e suggestioni legate sia all’universo di *Edipo Re* sia al linguaggio teatrale contemporaneo.
+
+[lotus blossom]
+[moodboard]
+
+Una volta organizzato e clusterizzato il materiale raccolto, è emersa una ricorrenza inattesa. Molti dei riferimenti individuati, pur appartenendo a contesti molto diversi tra loro, condividevano la presenza di strutture ripetitive: forme che si moltiplicano, elementi modulari, trame, rituali, sequenze, gesti reiterati e ritmi sonori basati sulla ripetizione. Anche alcuni riferimenti musicali, in particolare quelli legati alla musica elettronica e techno, evidenziavano come la reiterazione di pattern sonori potesse generare significato, tensione e coinvolgimento.
+
+[immagini cluster di ripetizioni]
+
+Questa osservazione ha portato a riconoscere la ripetizione come un tema trasversale capace di connettere molti degli immaginari emersi durante la ricerca e da questa intuizione è nato il percorso che ha guidato lo sviluppo successivo della scenografia.
+ 
 
 #### Esplorazione e co-design (fase convergente)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
