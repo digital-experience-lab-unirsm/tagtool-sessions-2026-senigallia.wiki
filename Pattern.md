@@ -24,7 +24,7 @@ Laura Pesenti (@[laurapesenti](https://github.com/laurapesenti)), Camilla Pozzi 
 #### Prime lavorazioni e proposte
 La fase iniziale dell'ideazione del concept è iniziata con un’analisi approfondita di Edipo Re, finalizzata a individuare non soltanto gli eventi narrativi dell’opera, ma soprattutto gli strati tematici e simbolici che la attraversano. Da questa prima lettura sono emersi concetti quali destino, fede, colpa, identità, percezione, trasformazione e rapporto tra uomo e divino, intesi come possibili chiavi interpretative della tragedia.
 
-<img width="1950" height="1848" alt="lb1" src="https://github.com/user-attachments/assets/bee5cafc-211d-4e0f-b487-167ca5c2061d" />
+<img width="550" height="500" alt="lb1" src="https://github.com/user-attachments/assets/bee5cafc-211d-4e0f-b487-167ca5c2061d" />
 
 
 [foto inspo dei temi usciti]
