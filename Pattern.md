@@ -22,18 +22,32 @@ Laura Pesenti (@[laurapesenti](https://github.com/laurapesenti)), Camilla Pozzi 
 ### Concept design
 
 #### Prime lavorazioni e proposte
-La fase iniziale dell'ideazione del concept è iniziata con un’analisi approfondita di Edipo Re, finalizzata a individuare non soltanto gli eventi narrativi dell’opera, ma soprattutto gli strati tematici e simbolici che la attraversano. Da questa prima lettura sono emersi concetti quali destino, fede, colpa, identità, percezione, trasformazione e rapporto tra uomo e divino, intesi come possibili chiavi interpretative della tragedia.
+La fase iniziale di ideazione del concept è partita da un'analisi approfondita di Edipo Re, finalizzata a individuare non soltanto gli eventi narrativi dell'opera, ma soprattutto gli strati tematici e simbolici che la attraversano. Da questa prima lettura sono emersi concetti quali destino, fede, colpa, identità, percezione, trasformazione e rapporto tra uomo e divino, intesi come possibili chiavi interpretative della tragedia. Ogni gruppo ha inoltre realizzato un lotus blossom iniziale per esplorare più a fondo ciò che l'opera poteva offrire.
 
 <img width="550" height="500" alt="lb1" src="https://github.com/user-attachments/assets/bee5cafc-211d-4e0f-b487-167ca5c2061d" />
 
+— _lotus blossom iniziale 1_
 
-[foto inspo dei temi usciti]
+<img width="665" height="445" alt="Screenshot 2026-06-06 170855" src="https://github.com/user-attachments/assets/375c9807-c696-49d2-b181-6b01f4dc2443" />
 
+— _lotus blossom iniziale 2_
+
+<img width="665" height="445" alt="MOODBOARD" src="https://github.com/user-attachments/assets/1321f660-42ef-4cf1-9925-f9d7ff5eabe0" />
+
+— _moodboard iniziale_
 
 A partire da questi temi è stata avviata una ricerca visiva esplorativa, raccogliendo riferimenti provenienti da differenti ambiti del design, dell’arte e delle arti performative. L’obiettivo era comprendere come ciascun concetto potesse essere tradotto attraverso linguaggi, materiali, forme e atmosfere differenti. Successivamente la ricerca si è ampliata, assumendo un carattere più aperto e associativo: sono stati raccolti immagini, installazioni, spettacoli teatrali, locandine, opere artistiche, riferimenti musicali e sonori, oltre a parole chiave e suggestioni legate sia all’universo di *Edipo Re* sia al linguaggio teatrale contemporaneo.
 
-[lotusblossom]
-[moodboard]
+<img width="665" height="445" alt="blossom" src="https://github.com/user-attachments/assets/c43d1635-5e4a-42b8-a664-49c4f5a8a9aa" />
+
+— _lotus blossom divergente collettivo_
+
+<img width="665" height="545" alt="img" src="https://github.com/user-attachments/assets/ed4e66f4-08ae-4e52-abdd-c88725de06a6" />
+
+— _moodboard divergente collettivo_
+
+
+
 
 Una volta organizzato e clusterizzato il materiale raccolto, è emersa una ricorrenza inattesa. Molti dei riferimenti individuati, pur appartenendo a contesti molto diversi tra loro, condividevano la presenza di strutture ripetitive: forme che si moltiplicano, elementi modulari, trame, rituali, sequenze, gesti reiterati e ritmi sonori basati sulla ripetizione. Anche alcuni riferimenti musicali, in particolare quelli legati alla musica elettronica e techno, evidenziavano come la reiterazione di pattern sonori potesse generare significato, tensione e coinvolgimento.
 
