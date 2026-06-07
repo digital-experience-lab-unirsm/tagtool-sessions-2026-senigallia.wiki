@@ -47,29 +47,34 @@ A partire da questi temi è stata avviata una ricerca visiva esplorativa, raccog
 — _moodboard divergente collettivo_
 
 
-
-
 Una volta organizzato e clusterizzato il materiale raccolto, è emersa una ricorrenza inattesa. Molti dei riferimenti individuati, pur appartenendo a contesti molto diversi tra loro, condividevano la presenza di strutture ripetitive: forme che si moltiplicano, elementi modulari, trame, rituali, sequenze, gesti reiterati e ritmi sonori basati sulla ripetizione. Anche alcuni riferimenti musicali, in particolare quelli legati alla musica elettronica e techno, evidenziavano come la reiterazione di pattern sonori potesse generare significato, tensione e coinvolgimento.
-
-[immagini cluster di ripetizioni]
-
 Questa osservazione ha portato a riconoscere la ripetizione come un tema trasversale capace di connettere molti degli immaginari emersi durante la ricerca e da questa intuizione è nato il percorso che ha guidato lo sviluppo successivo della scenografia.
  
+<img width="665" height="545" alt="pattern" src="https://github.com/user-attachments/assets/f707d80f-0367-40e0-847d-0a3e180a056d" />
+
+— _moodboard pattern_
+
 
 #### Esplorazione e co-design
 La fase convergente ha rappresentato il punto di svolta in cui le riflessioni iniziali sulla ripetizione formale e sul brutalismo sono state canalizzate in un unico nucleo concettuale: il tema dei "Motivi" (pattern, ripetizione, eco). Esplorando il contesto culturale-religioso dell’Edipo Re Tiranno, la tragedia è stata riletta come un ciclo deterministico in cui le azioni umane non fanno che replicare un disegno preesistente, una gabbia culturale invisibile ma opprimente. Il lavoro collettivo si è concentrato sulla traduzione visiva e performativa di questa ricorsivitá. Attraverso una mappatura eterogenea che ha unito antropologia, strutture del sacro, acustica teorica e sistemi generativi della natura, il gruppo ha filtrato gli stimoli per approdare a un output prettamente visivo, cercando di unire digitale e analogico. Il processo ha permesso arrivare alla selezione finale dello Scudo Beotico e delle Figure di Chladni 
  
 **- Il Confessionale e i Pattern Geometrici nelle Religioni**: L'indagine sulle "gabbie culturali" ha spinto il gruppo a esplorare l'architettura dello spazio sacro e le sue geometrie costrittive. Lo studio si è focalizzato sul confessionale come luogo di riconciliazione e isolamento. In seguito, la ricerca visiva si è quindi estesa ai pattern geometrici presenti nelle diverse religioni e manufatti storici, rintracciando trame ricorsive simili nelle ceramiche a figure nere in stile Tanagra, negli idoli preellenici "a campana" decorati con motivi geometrici e nelle fibule in bronzo della Beozia. Queste textures del sacro offrono la base per uno spazio scenico reticolare, capace di evocare visivamente i vincoli e i tabù che imprigionano i corpi dei personaggi.
 
-[img su chiesa etc]
+<img width="761" height="465" alt="Screenshot 2026-06-07 155352" src="https://github.com/user-attachments/assets/5626dad7-2b47-4440-ac6f-d1dcf85e6d57" />
+
+— _inspo pattern religiosi_
 
 **- Le Figure di Chladni**: Il legame profondo tra vibrazione invisibile e motivo decorativo ha trovato la sua chiave di volta nello studio delle figure di Chladni. Generate dalla reazione della materia alle frequenze acustiche su una superficie, queste forme d'onda traducono la vibrazione e la risonanza in geometrie perfettamente simmetriche. L'ispirazione estetica ha dialogato con le tassellazioni e i ritmi geometrici trovati in natura e nell'arte: dai cristalli mutanti delle formazioni di ghiaccio di Ryota Kajita ai pattern minimalisti dello Studio Kapitza (per mt masking tape), fino ai rigidi schemi matematici giapponesi degli anni '30 di Mizuki Heitaro e alle trasparenze geometriche del vetro di Katai Taglas. Dopo una prima fase di sketching manuale e autonomo, il gruppo ha scelto di digitalizzare questo processo matematico. Utilizzando l'equazione d'onda implementata sul software TouchDesigner (ispirandosi al lavoro di Paul Bourke e all'estetica visivo-digitale di Ryoji Ikeda), le figure di Chladni sono state trasformate in tassellazioni proiettate in tempo reale, controllabili live tramite un controller MIDI durante la performance.
 
-[img su chladni]
+<img width="962" height="452" alt="Screenshot 2026-06-07 155928" src="https://github.com/user-attachments/assets/45c5e335-bce2-4845-83a3-26627f17dcd3" />
+
+— _inspo Chladni_
 
 **- Lo Scudo Beotico come Icona Identitaria**: La ricerca sul territorio della Beozia, regione a nord del monte Citerone dove sorge la Tebe di Sofocle, ha portato all'isolamento dello Scudo Beotico, l'elemento visivo più iconico e identitario della Lega Beotica fin dal VI secolo a.C., storicamente impresso sulla monetazione locale. Caratterizzato da una forma ovale con due caratteristiche tacche semicircolari ai lati, questo scudo è stato destrutturato dal gruppo attraverso prove grafiche manuali. Il collettivo ha rielaborato l'archetipo bellico e protettivo per dar vita a un'icona proprietaria contemporanea. Al suo interno sono state innestate le stesse figure di Chladnis generate su TouchDesigner e stilizzate al suo interno. Questo scudo mutante è stato pensato per essere animato live sulla scena tramite il software Tagtool, permettendo al gruppo di stratificare, aggiungere e togliere livelli grafici in tempo reale a seconda dell'evoluzione drammatica del testo.
 
-[scudo beotico]
+<img width="480" height="471" alt="beotico" src="https://github.com/user-attachments/assets/d48634a9-c0d5-472e-9f61-60e1d0542e36" />
+
+— _scudo beotico_
 
 **- L'Eco come Struttura Teorica della Ripetizione**: Il concetto di eco è stato sviscerato attraverso un'ampia ricerca teorica sul tema della ricorsività acustica, analizzando soundscape dedicati, la musica elettronica e l'uso del delay nei sintetizzatori, oltre a logiche di propagazione industriale (ispirandosi al design e alla pulizia formale di BC Speakers). Tuttavia, a livello di economia di progetto, il gruppo ha scelto intenzionalmente di non implementare una componente sonora pratica, decidendo invece di convertire l'intera ricerca acustica in materia puramente visiva. L'eco, inteso come ripetizione che ritorna e si sovrappone, è stato così sincretizzato e assorbito all'interno delle proiezioni d'onda di Chladni e nelle stratificazioni live del Tagtool. L'effetto sonoro è diventato a tutti gli effetti un "eco visivo", un riverbero geometrico che satura lo spazio scenico. Inoltre, da questa ricerca sull’eco, é partita la scelta di agire sulle scene dello spettacolo dove é presente il coro, allineando il concetto di eco e motivi alla molteplicità di voci. 
 	
@@ -77,10 +82,7 @@ A conclusione di questo percorso convergente, il gruppo ha focalizzato l'output 
 
 
 ### Prototipazione 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
-
-### Lorem ipsum
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
+[parlare dei chladni fatti da lucinato]
 
 -------
 
@@ -100,18 +102,40 @@ L'intero intervento si sviluppa lungo la timeline dello spettacolo attraverso un
 Scena 3: L'Origine Analogica e la Materia dell'Ombra
 Il nostro ingresso nello spettacolo avviene in punta di piedi, abbracciando una dimensione intimista e ancestrale. In questa scena collaboriamo strettamente con il gruppo ombre, prediligendo un approccio totalmente low-tech e analogico. Abbiamo progettato e realizzato piccoli pannelli quadrati di cartone, lavorati tramite intaglio laser per riprodurre fedelmente le complesse geometrie delle figure di Chladni. Manipolati nello spazio, questi dispositivi materici intercettano fasci di luce proiettando i loro pattern geometrici direttamente sulla scena. Le ombre generate si fondono con i corpi dei performer e con le silhouette degli elementi naturali, creando un chiaroscuro profondo in cui la geometria si fa carne e l'artigianalità diventa il punto di partenza del racconto.
 
-[img scene]
+[img cladhni ombre]
 	
 Scene 5 e 11: La Matrice Digitale e la Risoluzione dello Spazio
 Questi due momenti rappresentano la nascita e la successiva espansione del codice digitale puro all'interno dello spazio scenico, un'evoluzione geometrica gestita interamente tramite TouchDesigner. Nella Scena 5, l'approccio è minimale e architettonico. La tecnologia digitale fa la sua comparsa in modo discreto, configurandosi sullo schermo del teatro come una feritoia orizzontale, una linea d'orizzonte luminosa composta da una stringa modulare (disposta su una riga da 12 tasselli virtuali o su due file da 6). Il ritmo è sospeso e le figure di Chladni scorrono confinate in questo taglio di luce, suggerendo una complessità che sta per emergere. 
 Nella Scena 11, assistiamo alla sintesi totale e al climax visivo (potenzialmente privo di supporto audio per dare massimo risalto all'impatto visivo). Quel confine orizzontale crolla: lo schermo del teatro viene occupato interamente, svelando una monumentale matrice quadrata da 36 tasselli (6 righe per 6). Le equazioni matematiche esplodono sull'intera superficie in un gioco sincopato di scomposizioni, variazioni di scala, pieni e vuoti digitali, avvolgendo lo spazio in un'architettura di pura luce generativa.
 
-[img scene]
+[img prove touchdesigner]
 
 Scene 7 e 9: Il Simbolo Rituale e la Stratificazione Dinamica
 In questa fase centrale, l'interazione si sposta su un piano simbolico e performativo, dove il ritmo si fa più serrato, rituale e focalizzato sull'azione coreografica. Il fulcro visivo è uno Scudo scenografico che abbiamo interamente disegnato e costruito affinché diventasse un catalizzatore visivo sul palco. Al suo interno abbiamo innestato diverse texture e pattern geometrici precedentemente estratti dal motore di TouchDesigner. Durante lo svolgimento delle scene 7 e 9, questo scudo cessa di essere un oggetto statico e viene animato in tempo reale attraverso Tagtool. L'operatore interviene live aggiungendo e sottraendo livelli visivi, maschere e contrasti cromatici, assecondando il gesto dei performer e trasformando lo scudo in un oggetto magico, un'estensione dinamica del corpo dell'attore.
 
-[img scene]
+[img prove tagtool]
+
+### Schizzi
+
+[scena3 ombre]
+
+— _schizzo scena 3_
+
+<img width="686" height="487" alt="Screenshot 2026-06-07 152554" src="https://github.com/user-attachments/assets/d8b18b1a-7cb9-4324-8569-550f68a973b1" />
+
+— _schizzo scena 5_
+
+<img width="686" height="487" alt="Screenshot 2026-06-07 152608" src="https://github.com/user-attachments/assets/5cbd8d0a-7a38-46b1-ba6c-3a475deefa4c" />
+
+— _schizzo scena 7_
+
+<img width="686" height="487" alt="Screenshot 2026-06-07 152615" src="https://github.com/user-attachments/assets/d59d60e1-c048-4f43-a9ad-5fdd6bd147a5" />
+
+— _schizzo scena 9_
+
+<img width="686" height="487" alt="Screenshot 2026-06-07 152621" src="https://github.com/user-attachments/assets/12829a40-6084-4f65-b078-c4ee15262161" />
+
+— _schizzo scena 11_
 
 ### Funzionalità
 La filosofia portante dell'intero impianto tecnico è l'estemporaneità. Abbiamo rifiutato categoricamente l'uso di contributi video pre-renderizzati per preservare l'autenticità e l'imprevedibilità dell'evento teatrale, costruendo un sistema flessibile capace di reagire istantaneamente agli impulsi del live.
@@ -120,13 +144,13 @@ La Performance dei Pulsanti (Trigger): Ogni tasto fisico del controller è assoc
 Il Controllo Spaziale degli Slider (Fader): I potenziometri lineari gestiscono la spazializzazione del visual sulla griglia dello schermo. Attraverso lo scorrimento dei fader, l'operatore controlla in tempo reale l'altezza della composizione, le dimensioni delle figure e la quantità di tasselli virtuali attivi. Questo ci permette di passare fluidamente dal minimalismo lineare della Scena 5 all'immersività totale della Scena 11, adattando l'architettura luminosa alle esigenze registiche del momento.
 
 
-
 ### Ecosistema Tecnologico: Software e Hardware
 L'infrastruttura tecnologica che sostiene il progetto fa dialogare la precisione del calcolo computazionale con la matericità della performance dal vivo.
 	
 **Software**
 
 TouchDesigner: Utilizzato come motore di calcolo computazionale per l'elaborazione in tempo reale delle equazioni generatrici di Chladni, per il mapping dei segnali MIDI in ingresso e per la gestione della logica dei tasselli visivi.
+
 Tagtool: Impiegato come ambiente di live-painting e animazione estemporanea per le scene 7 e 9, fondamentale per la gestione della stratificazione dei livelli grafici proiettati sullo scudo scenografico.
 
 [img]
@@ -134,7 +158,9 @@ Tagtool: Impiegato come ambiente di live-painting e animazione estemporanea per 
 **Hardware**
 
 Controller MIDI (Tastiera e Fader): L'interfaccia fisica di manipolazione e input che permette l'interazione uomo-macchina (HCI) in tempo reale, garantendo all'operatore un controllo espressivo, tattile e immediato sui parametri delle chladnis.
+
 Schermo di Retroproiezione del Teatro (8 x 5 metri): Il grande perimetro di visualizzazione su cui prende vita l'intero apparato digitale, ideale per ospitare la scomposizione modulare dei tasselli virtuali e per garantire la massima luminosità senza interferire con i movimenti dei performer sul palco.
+
 Pannelli per il Teatro d'Ombre (Scena 3): Piccoli dispositivi quadrati fustellati in cartone tramite taglio laser, progettati ad hoc per garantire la massima nitidezza dei bordi geometrici durante la proiezione analogica delle ombre.
 
 [img]
