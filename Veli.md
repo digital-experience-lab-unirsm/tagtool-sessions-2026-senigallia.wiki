@@ -1,13 +1,13 @@
 ## Trappole di luce - veli
 
 ### Abstract 
-"Trappole di luce" è un'installazione scenografica per l’Edipo Re Tiranno al Teatro di Senigallia. Il sistema consta di tre vele: strutture organiche e leggere in filo di ferro e tessuto elastico, animate direttamente dai "Movimentatori" (performer). Superando il concetto di schermo tradizionale, queste membrane frammentano le proiezioni digitali generate dal vivo. La continua interazione tra corpi, luce e disegno digitale esplicita il concetto di svelamento della verità propri della tragedia, traducendo visivamente le tensioni interiori dei personaggi in un'esperienza immersiva per lo spettatore.  
+"Trappole di luce" è un'installazione scenografica per l’Edipo Re Tiranno al Teatro di Senigallia. Il sistema consta di tre vele: strutture organiche e leggere in filo di ferro e tessuto elastico, animate direttamente dai "movimentatori" (performer). Superando il concetto di schermo tradizionale, queste membrane frammentano le proiezioni digitali generate dal vivo. La continua interazione tra corpi, luce e disegno digitale esplicita il concetto di svelamento della verità propri della tragedia, traducendo visivamente le tensioni interiori dei personaggi in un'esperienza immersiva per lo spettatore.  
 
-### Parole chiave (tra 2 e 5)
+### Parole chiave
 `Svelamento`, `Tensione`, `Dinamismo`, `Frattura`
 
 ### Crediti
-Giulia Rutigliani (@[GiuliaRutigliani](#url)), Alessia Pace (@[alessiapace2002-hue](https://github.com/alessiapace2002-hue)), Federica Zonta (@[federicazonta](https://github.com/federicazonta)), Lorenzo Magrinelli (@[nickname GitHub](#url)),
+Giulia Rutigliani (@[GiuliaRutigliani](https://github.com/GiuliaRutigliani)), Alessia Pace (@[alessiapace2002-hue](https://github.com/alessiapace2002-hue)), Federica Zonta (@[federicazonta](https://github.com/federicazonta)), Lorenzo Magrinelli (@[nickname GitHub](#url)),
 
 ### Icona dell'intervento
 <img width="200" height="200" alt="icona_veli" src="https://github.com/user-attachments/assets/f7b120af-db11-4929-b4b6-575a89da4691" />
