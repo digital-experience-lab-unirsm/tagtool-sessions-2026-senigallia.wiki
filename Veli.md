@@ -7,9 +7,7 @@
 `Svelamento`, `Tensione`, `Dinamismo`, `Frattura`
 
 ### Crediti
-Giulia Rutigliani (@[GiuliaRutigliani](#url)), Alessia Pace (@[alessiapace2002-hue](#url)), Federica Zonta (@[nickname GitHub](#url)), Nome Cognome (@[n
-<img width="1536" height="1024" alt="ChatGPT Image 12 mag 2026, 18_25_45" src="https://github.com/user-attachments/assets/ee06dc2b-e287-4cfd-a7a2-9da79782bb9f" />
-ickname GitHub](#url))
+Giulia Rutigliani (@[GiuliaRutigliani](#url)), Alessia Pace (@[alessiapace2002-hue](#url)), Federica Zonta (@[nickname GitHub](#url)), Lorenzo Magrinelli (@[nickname GitHub](#url)),
 
 ### Icona dell'intervento (simboleggia il concept)
 ![Icon example](https://media3.giphy.com/media/26ufhUp00gyiOwdig/giphy.gif?cid=ecf05e473pnknnbvek77wa4qcdmhaccef8dws21wrfftrfaj&rid=giphy.gif&ct=g)
