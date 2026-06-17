@@ -30,8 +30,10 @@ Durante la fase divergente sono state elaborate due macro-proposte per la gestio
 
 Proposta A - Lo Spazio Stratificato: Il progetto indaga la progressiva erosione dell’identità di Edipo, costruita su strati di menzogna, ruolo e percezione sociale. Attraverso un processo di rivelazione, questi strati si disgregano, restituendo un corpo fragile e umano. La scenografia diventa un sistema stratificato che si apre, si rompe e si svuota, trasformando lo spazio in un dispositivo di scavo in cui lo spettatore partecipa alla distruzione dell’illusione. L'identità frammentata viene tradotta con specchi rotti e superfici riflettenti distorte. Il concetto di cecità viene affrontato non come buio totale, ma come una luce accecante: vedere troppo equivale a non vedere.
 
-Proposta B - Il Sistema dei Monoliti Stratificati: L’identità di Edipo viene rappresentata come un sistema di monoliti solidi, stabili e apparentemente eterni. Durante la narrazione, questi elementi si fratturano e si svuotano, rivelando una verità interna fragile. La scenografia si trasforma in un paesaggio mentale: nella prima fase il monolite è solido e monumentale (simbolo del potere), nella seconda diventa trasparente tramite retroproiezione (svelando ombre umane o macerie al suo interno) e nella terza diventa superficie d'interazione per il disegno digitale tramite Tagtool.
-<img width="1115" height="847" alt="image" src="https://github.com/user-attachments/assets/17da6388-334a-4301-bb9b-30181d053fdf" />
+Proposta B - Il Sistema dei Monoliti Stratificati: L’identità di Edipo viene rappresentata come un sistema di monoliti solidi, stabili e apparentemente eterni. Durante la narrazione, questi elementi si fratturano e si svuotano, rivelando una verità interna fragile. La scenografia si trasforma in un paesaggio mentale: nella prima fase il monolite è solido e monumentale (simbolo del potere), nella seconda diventa trasparente tramite retroproiezione (svelan
+<img width="1115" height="847" alt="Screenshot 2026-06-17 124759" src="https://github.com/user-attachments/assets/2d9d4cd7-b5e5-4ea5-a984-f9e0a4255e2e" />
+do ombre umane o macerie al suo interno) e nella terza diventa superficie d'interazione per il disegno digitale tramite Tagtool.
+![alt](url)
 
 
 #### Esplorazione e co-design (fase convergente)
