@@ -36,7 +36,7 @@ Le prime riflessioni progettuali hanno portato all'elaborazione di un concept ba
 Nel corso delle revisioni con il docente, l'attenzione si è progressivamente concentrata sul concetto di svelamento, riconosciuto come il nucleo concettuale più significativo dell'intera ricerca. Per approfondire questa direzione è stato realizzato un primo Lotus Blossom, che ha consentito di esplorare temi legati alla dimensione fisica dello spazio, alla presenza scenica, all'arte povera, al dietro le quinte, alla catarsi, al sipario e alla trasparenza. Successivamente è stato sviluppato un secondo Lotus Blossom a partire dalle riflessioni condivise con docente e attori - organizzato attorno ai temi di attori, mood, testo, suono, invisibile, tecnologia, spazio/scenografia e fisico/movimento.
 
 [INSERIRE I 2 LOTUS BLOSSOM]
-<img width="1980" height="1270" alt="Gruppo VELI - Experience Design Lab-3" src="https://github.com/user-attachments/assets/0411d9c2-44c8-4f07-80b4-728b78950a7d" />
+<img width="1200" height="1200" alt="Gruppo VELI - Experience Design Lab-3" src="https://github.com/user-attachments/assets/0411d9c2-44c8-4f07-80b4-728b78950a7d" />
 — didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
 
 L'approfondimento condotto attraverso questi strumenti di progettazione ha fatto emergere il concetto di velo come elemento centrale della ricerca. Il velo è stato interpretato sia come dispositivo scenografico sia come metafora della conoscenza, trovando un importante riferimento teorico nel concetto del Velo di Maya di Schopenhauer.
