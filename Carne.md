@@ -34,6 +34,14 @@ Proposta B - Il Sistema dei Monoliti Stratificati: L’identità di Edipo viene 
 
 <img width="1115" height="auto" alt=" ricerca_carne" src="https://github.com/user-attachments/assets/30476d57-0043-4403-afbd-ce92eceac7ad" />
 
+Parallelamente alla progettazione spaziale, l'indagine si è focalizzata sul tema dell'Ossessione, analizzandone i riferimenti artistici, psicologici e sensoriali per popolare il board tematico di cluster.
+
+Il Metodo Paranoico-Critico (Dalí): L'ossessione viene intesa come la capacità di vedere una forma e proiettarci sopra un'immagine doppia. L'ossessione di Edipo è vedere senza capire. Nei quadri di Dalí (come L'enigma senza fine o Il volto della guerra), questo concetto viene reso attraverso la precisione maniacale di elementi incongrui: immagini di formiche (simbolo di decomposizione e del pensiero che "mangia" la mente) o grucce (l'ossessione del sostegno artificiale su cui si reggono le bugie del Re).
+
+La Cecità Mentale e il Loop: L'ossessione di Edipo si sviluppa come un loop logico legato al bisogno patologico di rispondere agli enigmi e scoprire la propria identità. Questo cerchio concentrico trova riscontro visivo nelle scale di Escher e nei labirinti circolari, culminando nel voyeurismo dell'orrore (sguardi frammentati, lenti d'ingrandimento deformanti, lo spioncino della verità).
+
+Texture e ripetizioni: Si è ipotizzato l'utilizzo della ripetizione ossessiva di un singolo oggetto (es. mucchi di macerie ripetuti cento volte) per schiacciare lo spazio. Per l'ossessione del lato animale si è guardato a textures animalia non figurative (pelle che muta, squame, microscopia di tessuti organici) per rappresentare la fragilità della carne.
+
 
 #### Esplorazione e co-design (fase convergente)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
