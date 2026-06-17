@@ -32,7 +32,7 @@ Proposta A - Lo Spazio Stratificato: Il progetto indaga la progressiva erosione 
 
 Proposta B - Il Sistema dei Monoliti Stratificati: L’identità di Edipo viene rappresentata come un sistema di monoliti solidi, stabili e apparentemente eterni. Durante la narrazione, questi elementi si fratturano e si svuotano, rivelando una verità interna fragile. La scenografia si trasforma in un paesaggio mentale: nella prima fase il monolite è solido e monumentale (simbolo del potere), nella seconda diventa trasparente tramite retroproiezione (svelando ombre umane o macerie al suo interno) e nella terza diventa superficie d'interazione per il disegno digitale tramite Tagtool.
 
-<img width="1115" height="847" alt=" ricerca_carne" src="https://github.com/user-attachments/assets/30476d57-0043-4403-afbd-ce92eceac7ad" />
+<img width="1115" height="auto" alt=" ricerca_carne" src="https://github.com/user-attachments/assets/30476d57-0043-4403-afbd-ce92eceac7ad" />
 
 
 #### Esplorazione e co-design (fase convergente)
