@@ -71,7 +71,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 -------
 
 ## Note
-1. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo.
+1. Edipo re (in greco antico Οἰδίπoυς τύραννoς, Oidípūs týrannos) è una tragedia di Sofocle, considerata uno dei capolavori assoluti del teatro antico e modello insuperato del genere tragico.
 2. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo.
 3. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo.
 4. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo.
