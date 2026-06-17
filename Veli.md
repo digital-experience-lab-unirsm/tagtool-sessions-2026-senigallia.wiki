@@ -7,7 +7,9 @@
 `Svelamento`, `Tensione`, `Dinamismo`, `Frattura`
 
 ### Crediti
-Giulia Rutigliani (@[GiuliaRutigliani](#url)), Alessia Pace (@[alessiapace2002-hue](#url)), Nome Cognome (@[nickname GitHub](#url)), Nome Cognome (@[nickname GitHub](#url))
+Giulia Rutigliani (@[GiuliaRutigliani](#url)), Alessia Pace (@[alessiapace2002-hue](#url)), Federica Zonta (@[nickname GitHub](#url)), Nome Cognome (@[n
+<img width="1536" height="1024" alt="ChatGPT Image 12 mag 2026, 18_25_45" src="https://github.com/user-attachments/assets/ee06dc2b-e287-4cfd-a7a2-9da79782bb9f" />
+ickname GitHub](#url))
 
 ### Icona dell'intervento (simboleggia il concept)
 ![Icon example](https://media3.giphy.com/media/26ufhUp00gyiOwdig/giphy.gif?cid=ecf05e473pnknnbvek77wa4qcdmhaccef8dws21wrfftrfaj&rid=giphy.gif&ct=g)
@@ -136,8 +138,6 @@ L'integrazione tra disegno digitale e struttura fisica consente di trasformare c
 Le trappole di luce costituiscono il nucleo del sistema scenografico. Grazie alla loro mobilità e alla capacità di accogliere proiezioni, trasformano continuamente lo spazio teatrale e generano nuove configurazioni visive.
 L'interazione tra strutture, performer e contenuti digitali produce un ambiente in cui nessun elemento rimane statico. Le immagini si adattano alle variazioni della scena, contribuendo alla costruzione della drammaturgia visiva e rafforzando la relazione tra corpo, spazio e pubblico.
 Il risultato è una scenografia mutevole e irripetibile, capace di evolversi durante l'intera performance attraverso il dialogo continuo tra movimento, luce e proiezione.
-
-
 
 ### Tecnologia
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
