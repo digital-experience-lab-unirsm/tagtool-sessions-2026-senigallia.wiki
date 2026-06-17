@@ -40,7 +40,6 @@ Nel corso delle revisioni con il docente, l'attenzione si è progressivamente co
 L'approfondimento condotto attraverso questi strumenti di progettazione ha fatto emergere il concetto di velo come elemento centrale della ricerca. Il velo è stato interpretato sia come dispositivo scenografico sia come metafora della conoscenza, trovando un importante riferimento teorico nel concetto del Velo di Maya di Schopenhauer.
 
 Parallelamente sono state sviluppate due moodboard di ricerca. La prima era finalizzata all'analisi di riferimenti scenografici esistenti e all'approfondimento del rapporto tra luce, corpo e spazio, con particolare attenzione al tema del drappeggio e ai contributi teorici dello scenografo Adolphe Appia. La seconda, costruita a partire da materiali raccolti collettivamente, ha permesso di individuare alcuni nuclei visivi ricorrenti, tra cui fili, reticoli, rapporto uomo-spazio, luce come architettura e dialogo tra luci e ombre.
-[SCENA6 1 (trascinato) (trascinato).pdf](https://github.com/user-attachments/files/29038775/SCENA6.1.trascinato.trascinato.pdf)
 
 ### Immagini moodboard
 ![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
