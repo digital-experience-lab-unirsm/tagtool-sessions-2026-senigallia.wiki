@@ -9,9 +9,9 @@
 ### Crediti
 Giulia Rutigliani (@[GiuliaRutigliani](#url)), Alessia Pace (@[alessiapace2002-hue](#url)), Federica Zonta (@[federicazonta](#url)), Lorenzo Magrinelli (@[nickname GitHub](#url)),
 
-### Icona dell'int
+### Icona dell'intervento
 <img width="553" height="552" alt="icona_veli" src="https://github.com/user-attachments/assets/f7b120af-db11-4929-b4b6-575a89da4691" />
-ervento (simboleggia il concept)
+
 
 
 ### Immagine di copertina (narra il concept)
@@ -77,6 +77,9 @@ Una volta definito il ruolo narrativo dell'intervento, la ricerca si è concentr
 — didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
 
 Lo sviluppo progettuale delle vele trae ispirazione dalle scenografie teatrali, in cui grandi teli bianchi e irregolari venivano impiegati per conferire profondità e carattere alla scena. Successivamente, è stato condotto uno studio approfondito sugli oggetti di scena utilizzati da attori e movimentatori, con l'obiettivo di adattare l'elemento della vela al contesto specifico. Sono state così realizzate tre vele, ciascuna caratterizzata da una forma e da una struttura di sostegno differenti; le geometrie mantengono linee morbide che richiamano la figura circolare, pur diversificandosi tra loro. L'uso delle vele è stato concepito sia in funzione riflettente sia come "trappola di luce", ovvero come superficie scenica capace di catturare e trattenere i segni luminosi retroproiettati. Per la costruzione della struttura è stato utilizzato un filo di ferro con diametro di 2,7 mm, modellato e giuntato tramite uncini per chiudere le sagome circolari. La scelta del rivestimento ha richiesto una ricerca approfondita sui materiali, mirata a individuare un tessuto che riflettesse la luce, fosse elastico e, al contempo, permettesse una retroproiezione ottimale senza arrecare disturbo visivo agli spettatori. La scelta è ricaduta sulla Lycra, materiale che soddisfa pienamente tutti i requisiti tecnici. Il tessuto è stato infine ancorato al filo di ferro attraverso una cucitura continua, con punti distanziati di circa 0,5 cm l'uno dall'altro.
+
+<img width="1200" height="1600" alt="abc98009-1e7b-445e-b677-5ef6baa18f77" src="https://github.com/user-attachments/assets/980633d3-c286-4980-b79b-30fc883875df" />
+
 
 ### Sperimentazione del linguaggio grafico
 Di pari passo allo sviluppo delle "trappole di luce", il gruppo ha avviato una ricerca finalizzata all'individuazione di un linguaggio grafico capace di supportare il live-drawing e di rendere visibili emozioni, stati d'animo e tensioni narrative dei personaggi presenti in scena. L'obiettivo non era quello di rappresentare gli eventi dell'opera in modo descrittivo, ma di costruire un sistema di segni in grado di tradurre visivamente le dinamiche interiori dei protagonisti e il progressivo processo di svelamento che caratterizza la tragedia.
