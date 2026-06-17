@@ -9,8 +9,10 @@
 ### Crediti
 Giulia Rutigliani (@[GiuliaRutigliani](#url)), Alessia Pace (@[alessiapace2002-hue](#url)), Federica Zonta (@[federicazonta](#url)), Lorenzo Magrinelli (@[nickname GitHub](#url)),
 
-### Icona dell'intervento (simboleggia il concept)
-![Icon example](https://media3.giphy.com/media/26ufhUp00gyiOwdig/giphy.gif?cid=ecf05e473pnknnbvek77wa4qcdmhaccef8dws21wrfftrfaj&rid=giphy.gif&ct=g)
+### Icona dell'int
+<img width="553" height="552" alt="icona_veli" src="https://github.com/user-attachments/assets/f7b120af-db11-4929-b4b6-575a89da4691" />
+ervento (simboleggia il concept)
+
 
 ### Immagine di copertina (narra il concept)
 ![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
@@ -179,7 +181,9 @@ Nella scena 8, invece, il disegno si è concentrato sulla ripetizione ossessiva 
 Oltre alle scene direttamente progettate dal gruppo, la componente digitale è stata messa a disposizione dell'intera produzione - contribuendo alla realizzazione degli interventi di live-drawing presenti anche nelle scene 3, 7, 9, 10 e 13.
 
 ### Risultati
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
+L'installazione "Trappole di luce" ha dimostrato come l'integrazione tra strutture fisiche e disegno dal vivo possa amplificare significativamente l'impatto drammaturgico di un'opera classica. Dal punto di vista materico, la Lycra ha risposto in modo eccellente alle esigenze tecniche: attraverso la retroproiezione, il tessuto ha trattenuto la luce in modo ottimale, restituendo immagini con un'ottima definizione. Al contempo, la conformazione delle strutture ha garantito la presenza in scena dei movimentatori, sebbene il mantenimento in sospensione dei supporti abbia richiesto loro un notevole sforzo fisico nel corso della performance.
+Dal punto di vista visivo e narrativo, la differenziazione del linguaggio grafico sviluppata in fase di prototipazione si è confermata estremamente efficace sul palco. I codici visivi assegnati ai singoli personaggi sono risultati chiaramente leggibili per il pubblico, riuscendo a tradurre con successo le dinamiche di svelamento e le tensioni psicologiche insite nella tragedia. Particolarmente d'impatto è risultata la scena 8, in cui l'avvicinamento fisico delle vele ha generato un'unica grande tela dinamica. In questo frangente, la gestione spaziale da parte dei movimentatori è stata cruciale: è stato infatti necessario gestire i movimenti con precisione per evitare la sovrapposizione dei tessuti, scongiurando così la creazione di ombre reciproche che avrebbero compromesso la pulizia visiva dell'immagine.
+
 
 -------
 
