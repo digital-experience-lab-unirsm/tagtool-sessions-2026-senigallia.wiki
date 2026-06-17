@@ -42,6 +42,7 @@ La Cecità Mentale e il Loop: L'ossessione di Edipo si sviluppa come un loop log
 
 Texture e ripetizioni: Si è ipotizzato l'utilizzo della ripetizione ossessiva di un singolo oggetto (es. mucchi di macerie ripetuti cento volte) per schiacciare lo spazio. Per l'ossessione del lato animale si è guardato a textures animalia non figurative (pelle che muta, squame, microscopia di tessuti organici) per rappresentare la fragilità della carne.
 
+<img width="1275" height="auto" alt="WhatsApp Image 2026-06-17 at 13 09 16" src="https://github.com/user-attachments/assets/b49bbd26-ef4e-4a17-8f28-a77ca41dce5a" />
 
 #### Esplorazione e co-design (fase convergente)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
