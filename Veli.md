@@ -7,7 +7,7 @@
 `Svelamento`, `Tensione`, `Dinamismo`, `Frattura`
 
 ### Crediti
-Giulia Rutigliani (@[GiuliaRutigliani](#url)), Alessia Pace (@[alessiapace2002-hue](#url)), Federica Zonta (@[nickname GitHub](#url)), Lorenzo Magrinelli (@[nickname GitHub](#url)),
+Giulia Rutigliani (@[GiuliaRutigliani](#url)), Alessia Pace (@[alessiapace2002-hue](#url)), Federica Zonta (@[federicazonta](#url)), Lorenzo Magrinelli (@[nickname GitHub](#url)),
 
 ### Icona dell'intervento (simboleggia il concept)
 ![Icon example](https://media3.giphy.com/media/26ufhUp00gyiOwdig/giphy.gif?cid=ecf05e473pnknnbvek77wa4qcdmhaccef8dws21wrfftrfaj&rid=giphy.gif&ct=g)
