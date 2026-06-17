@@ -37,19 +37,23 @@ Nel corso delle revisioni con il docente, l'attenzione si è progressivamente co
 
 <img width="845" height="677" alt="Lotus Blossom 1 - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/eb1c0683-b434-47d0-b970-12a9f67c8d47" />
 
-— Primo Lotus Blossom realizzato su Figma, fase divergente.
+— _Primo Lotus Blossom realizzato su Figma, fase divergente_
 
 <img width="845" height="676" alt="Lotus Blossom 2 - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/d51fba52-bece-49fe-a958-44b0cb6e451f" />
 
-— Secondo Lotus Blossom realizzato su Figma, fase divergente.
+— _Secondo Lotus Blossom realizzato su Figma, fase divergente_
 
 L'approfondimento condotto attraverso questi strumenti di progettazione ha fatto emergere il concetto di velo come elemento centrale della ricerca. Il velo è stato interpretato sia come dispositivo scenografico sia come metafora della conoscenza, trovando un importante riferimento teorico nel concetto del Velo di Maya di Schopenhauer.
 
 Parallelamente sono state sviluppate due moodboard di ricerca. La prima era finalizzata all'analisi di riferimenti scenografici esistenti e all'approfondimento del rapporto tra luce, corpo e spazio, con particolare attenzione al tema del drappeggio e ai contributi teorici dello scenografo Adolphe Appia. La seconda, costruita a partire da materiali raccolti collettivamente, ha permesso di individuare alcuni nuclei visivi ricorrenti, tra cui fili, reticoli, rapporto uomo-spazio, luce come architettura e dialogo tra luci e ombre.
 
-[MOODBOARD 1 (NOSTRA) E MOODBOARD 2 (DI TUTTI)]
-![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
-— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
+<img width="934" height="655" alt="Prima Moodboard fase divergente - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/1c8e4e90-8f0b-43e1-bc28-f7881b32de2e" />
+
+— _Prima Moodboard realizzata su Figma, fase divergente_
+
+<img width="928" height="642" alt="Seconda Moodboard fase divergente - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/86255606-0bba-4f21-aa72-3145b86e226d" />
+
+— _Seconda Moodboard realizzata su Figma, fase divergente_
 
 Prima della successiva suddivisione nei gruppi di progetto, le revisioni collettive hanno inoltre consolidato alcuni concetti chiave che sarebbero stati sviluppati dall’attuale gruppo "Veli": i veli come "trappole di luce", capaci di catturare e modellare la luce nello spazio scenico; la presenza di elementi mobili in grado di ridefinire la scena; e il tema dello svelamento come processo di rivelazione delle dimensioni emotive e interiori dei personaggi.
 
@@ -58,17 +62,17 @@ La fase convergente ha avuto l'obiettivo di tradurre gli esiti della ricerca pre
 
 La ricerca si è concentrata inizialmente sull'individuazione di riferimenti visivi utili alla definizione della componente fisica dell'intervento. Tra le principali fonti di ispirazione sono emerse le strutture delle reti da pesca indonesiane, caratterizzate da leggerezza e tensione spaziale, i ventagli impiegati nel teatro orientale e, soprattutto, le opere dell'artista Ernesto Neto. Le sue installazioni scultoree, capaci di occupare lo spazio attraverso membrane tessili sospese e autoportanti, hanno rappresentato un riferimento significativo per immaginare una struttura scenica leggera e al tempo stesso capace di definire uno spazio narrativo.
 
-[RIFERIMENTI VISIVI CITATI - pesca indonesia, ventagi oriente, Ernesto Neto]
-![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
-— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
+<img width="1329" height="560" alt="Moodboard riferimenti visivi citati - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/956254b2-40dc-4d80-8cc3-6a957929946c" />
+
+— _Moodboard realizzata su Figma, riferimenti visivi citati_
 
 Parallelamente è stata esplorata la possibilità di introdurre una componente digitale attraverso la proiezione di veli virtuali sul fondale del palcoscenico. Questa ipotesi è stata tuttavia rapidamente abbandonata a favore di una soluzione maggiormente integrata con la scena: utilizzare le future strutture fisiche come superfici di proiezione. Tale scelta ha consentito di rafforzare il dialogo tra dimensione materiale e digitale, trasformando i veli in dispositivi capaci di accogliere luce, immagini ed elementi grafici direttamente all'interno dell'azione teatrale.
 
 Per approfondire questa direzione sono state realizzate diverse moodboard dedicate allo studio delle proiezioni e dei possibili effetti visivi. La ricerca ha riguardato sia l'utilizzo della luce come elemento espressivo autonomo sia l'impiego di contenuti grafici e visuali in grado di amplificare la componente emotiva della narrazione. Attraverso queste esplorazioni è emersa con maggiore chiarezza l'idea dei veli come “trappole di luce”: strutture capaci non solo di catturare e modellare la luce nello spazio scenico, ma anche di rendere visibili emozioni, tensioni e stati interiori altrimenti invisibili.
 
-[MOODBOARD]
-![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
-— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
+<img width="1099" height="679" alt="Moodboard materiali e forme vele - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/461db13e-47cc-493e-9382-1bed24d613ed" />
+
+— _Moodboard realizzata su Figma, riferimenti visivi per materiali e forme delle vele_
 
 I veli sono stati quindi progressivamente interpretati come superfici narrative in grado di accompagnare il percorso dei personaggi, costruendo attesa e favorendo un processo di svelamento graduale. La luce e gli elementi grafici non venivano concepiti come semplici effetti scenici, ma come strumenti per dare forma visiva a dimensioni emotive e simboliche presenti nel testo.
 
@@ -80,7 +84,13 @@ Una volta definito il ruolo narrativo dell'intervento, la ricerca si è concentr
 ![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
 — didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
 
-Lo sviluppo progettuale delle vele trae ispirazione dalle scenografie teatrali, in cui grandi teli bianchi e irregolari venivano impiegati per conferire profondità e carattere alla scena. Successivamente, è stato condotto uno studio approfondito sugli oggetti di scena utilizzati da attori e movimentatori, con l'obiettivo di adattare l'elemento della vela al contesto specifico. Sono state così realizzate tre vele, ciascuna caratterizzata da una forma e da una struttura di sostegno differenti; le geometrie mantengono linee morbide che richiamano la figura circolare, pur diversificandosi tra loro. L'uso delle vele è stato concepito sia in funzione riflettente sia come "trappola di luce", ovvero come superficie scenica capace di catturare e trattenere i segni luminosi retroproiettati. Per la costruzione della struttura è stato utilizzato un filo di ferro con diametro di 2,7 mm, modellato e giuntato tramite uncini per chiudere le sagome circolari. La scelta del rivestimento ha richiesto una ricerca approfondita sui materiali, mirata a individuare un tessuto che riflettesse la luce, fosse elastico e, al contempo, permettesse una retroproiezione ottimale senza arrecare disturbo visivo agli spettatori. La scelta è ricaduta sulla Lycra, materiale che soddisfa pienamente tutti i requisiti tecnici. Il tessuto è stato infine ancorato al filo di ferro attraverso una cucitura continua, con punti distanziati di circa 0,5 cm l'uno dall'altro.
+Lo sviluppo progettuale delle vele trae ispirazione dalle scenografie teatrali, in cui grandi teli bianchi e irregolari venivano impiegati per conferire profondità e carattere alla scena. Successivamente, è stato condotto uno studio approfondito sugli oggetti di scena utilizzati da attori e movimentatori, con l'obiettivo di adattare l'elemento della vela al contesto specifico.
+
+Sono state così realizzate tre vele, ciascuna caratterizzata da una forma e da una struttura di sostegno differenti; le geometrie mantengono linee morbide che richiamano la figura circolare, pur diversificandosi tra loro.
+
+L'uso delle vele è stato concepito sia in funzione riflettente sia come "trappola di luce", ovvero come superficie scenica capace di catturare e trattenere i segni luminosi retroproiettati. Per la costruzione della struttura è stato utilizzato un filo di ferro con diametro di 2,7 mm, modellato e giuntato tramite uncini per chiudere le sagome circolari.
+
+La scelta del rivestimento ha richiesto una ricerca approfondita sui materiali, mirata a individuare un tessuto che riflettesse la luce, fosse elastico e, al contempo, permettesse una retroproiezione ottimale senza arrecare disturbo visivo agli spettatori. La scelta è ricaduta sulla Lycra, materiale che soddisfa pienamente tutti i requisiti tecnici. Il tessuto è stato infine ancorato al filo di ferro attraverso una cucitura continua, con punti distanziati di circa 0,5 cm l'uno dall'altro.
 
 <img width="1200" height="1600" alt="abc98009-1e7b-445e-b677-5ef6baa18f77" src="https://github.com/user-attachments/assets/980633d3-c286-4980-b79b-30fc883875df" />
 
@@ -90,15 +100,15 @@ Di pari passo allo sviluppo delle "trappole di luce", il gruppo ha avviato una r
 
 La ricerca è stata avviata attraverso la costruzione di una moodboard visiva dedicata all'analisi del segno grafico e delle sue potenzialità espressive. Tra i principali riferimenti raccolti figuravano elementi della grafica tradizionale africana, caratterizzata dall'utilizzo di linee, curve e simboli essenziali, spesso costruiti attraverso forti contrasti tra fondo e segno. Si approfondiva inoltre il tema dell'espressività della linea, analizzando come differenti tipologie di segni possano evocare sensazioni, emozioni e significati diversi.
 
-[MOODBOARD PRIMA PARTE SEGNI]
-![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
-— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
+<img width="1399" height="629" alt="Moodboard segni grafici parte 1 - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/0de57109-2a71-48d5-801c-4dbe0b4bafd4" />
+
+— _Moodboard realizzata su Figma, ricerca segni e simboli grafici prima parte_
 
 Questo percorso ha portato all'individuazione di alcuni riferimenti artistici fondamentali per lo sviluppo del progetto. In particolare, le ricerche di Jackson Pollock, Osvaldo Cavandoli e soprattutto Wassily Kandinsky hanno contribuito alla definizione delle prime sperimentazioni. Il testo teorico Punto, linea, superficie di Kandinsky si è rivelato particolarmente significativo, poiché interpreta il segno grafico come un elemento dotato di una propria forza espressiva e narrativa. Questa prospettiva ha offerto una base teorica utile per associare specifiche qualità visive a stati emotivi e caratteristiche dei personaggi.
 
-[MOODBOARD SECONDA PARTE SEGNI]
-![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
-— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
+<img width="860" height="689" alt="Moodboard segni grafici parte 2 - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/4cb54359-b8f6-4255-9819-abee8d2349c6" />
+
+— _Moodboard realizzata su Figma, ricerca segni e simboli grafici seconda parte_
 
 Le prime sperimentazioni pratiche sono state realizzate attraverso lo strumento Tagtool Pro (versione per iPad) e si sono concentrate principalmente sull'utilizzo di linee rette e linee curve. Una prima applicazione è stata sviluppata per la scena 6, nella quale le tre "trappole di luce" rappresentavano il trivio narrativo e scenico costituito dalla presenza di Creonte, Edipo e Giocasta. A ciascun personaggio è stato associato un diverso linguaggio grafico: per Creonte sono state sperimentate linee rette verticali, corte e ravvicinate, capaci di trasmettere stabilità e fermezza; per Edipo è stato invece sviluppato un reticolo di linee sovrapposte e irregolari, volto a rappresentare il tentativo di ricostruire una verità frammentata; per Giocasta sono state esplorate linee curve e avvolgenti, organizzate in forme circolari che richiamavano sia la dimensione materna sia il tema del destino che ritorna.
 
@@ -131,23 +141,13 @@ L'esperienza scenica si sviluppa attraverso una continua trasformazione dello sp
 Nel corso della performance le strutture vengono spostate, sovrapposte e ricomposte dai movimentatori, generando nuove relazioni tra spazio, luce e immagine. Ogni configurazione produce differenti effetti percettivi e livelli di profondità visiva, trasformando la scenografia in un sistema dinamico e in continua evoluzione.
 Lo spettatore assiste così a una costante alternanza tra riconoscibilità e astrazione, in cui corpi, ombre e proiezioni convivono nello stesso ambiente. Il dialogo tra elementi fisici e contenuti digitali crea un'esperienza immersiva, rendendo progressivamente più sfumato il confine tra materia, luce e immagine.
 
-### Componenti Fisiche
-La scenografia è composta da tre trappole di luce di dimensioni differenti, realizzate con una struttura in filo di ferro modellato a mano e rivestite da tessuto elastico. La leggerezza dei materiali consente ai performer di movimentarle facilmente durante la performance.
-Le forme organiche e irregolari richiamano membrane sospese e offrono superfici di proiezione non convenzionali, caratterizzate da curvature e tensioni che modificano il comportamento della luce e delle immagini.
-Le strutture vengono animate direttamente dai movimentatori, che ne controllano la disposizione nello spazio, trasformandole da semplici elementi scenografici a veri dispositivi performativi.
-
-### Componenti Digitali
-Il sistema digitale utilizza TagTool, uno strumento che permette di creare e animare contenuti visivi in tempo reale tramite tavoletta grafica.
-Le proiezioni non svolgono una funzione decorativa, ma interagiscono direttamente con le trappole di luce, adattandosi alle loro forme e ai loro movimenti. Segni, texture e composizioni visive vengono generati dal vivo per accompagnare l'azione scenica e amplificare gli aspetti emotivi della narrazione.
-L'integrazione tra disegno digitale e struttura fisica consente di trasformare continuamente l'aspetto della scenografia, creando un dialogo costante tra materia, luce e immagine.
-
 ### Funzionalità
 Le trappole di luce costituiscono il nucleo del sistema scenografico. Grazie alla loro mobilità e alla capacità di accogliere proiezioni, trasformano continuamente lo spazio teatrale e generano nuove configurazioni visive.
 L'interazione tra strutture, performer e contenuti digitali produce un ambiente in cui nessun elemento rimane statico. Le immagini si adattano alle variazioni della scena, contribuendo alla costruzione della drammaturgia visiva e rafforzando la relazione tra corpo, spazio e pubblico.
 Il risultato è una scenografia mutevole e irripetibile, capace di evolversi durante l'intera performance attraverso il dialogo continuo tra movimento, luce e proiezione.
 
 ### Tecnologia
-COMPONENTE FISICA
+COMPONENTE FISICA:
 La scenografia è composta da tre trappole di luce di differenti dimensioni, realizzate attraverso una struttura perimetrale in filo diferro modellato a mano e rivestita da una superficie in tessuto elastico. La scelta di questi materiali nasce dall'esigenza di ottenere elementi estremamente leggeri, facilmente movimentabili dai performer e allo stesso tempo adatti a ricevere le proiezioni luminose.
 
 Le forme organiche e irregolari delle trappole di luce richiamano membrane sospese o frammenti in continua trasformazione. A differenza di uno schermo tradizionale, le loro superfici non sono rigide né perfettamente piane, ma presentano curvature e tensioni differenti che modificano costantemente il comportamento della luce e delle immagini proiettate.
@@ -158,7 +158,7 @@ Questa dinamica trasforma le trappole di luce in elementi performativi oltre che
 
 Grazie alla loro leggerezza e flessibilità, le trappole di luce permettono quindi di trasformare continuamente lo spazio scenico, creando un ambiente dinamico in cui scenografia e azione performativa diventano un unico sistema espressivo.
 
-COMPONENTE DIGITALE
+COMPONENTE DIGITALE:
 Per la componente digitale è stato utilizzato Tagtool Pro (versione per iPad), strumento che ha consentito la realizzazione di disegni e animazioni dal vivo successivamente retroproiettati sulle superfici tessili. La scelta della retroproiezione ha permesso di integrare il linguaggio grafico direttamente all'interno delle "trappole di luce", trasformandole in superfici narrative capaci di visualizzare emozioni, tensioni e processi di svelamento.
 
 [TAGTOOL PRO SCHERMATE]
@@ -189,6 +189,7 @@ Oltre alle scene direttamente progettate dal gruppo, la componente digitale è s
 
 ### Risultati
 L'installazione "Trappole di luce" ha dimostrato come l'integrazione tra strutture fisiche e disegno dal vivo possa amplificare significativamente l'impatto drammaturgico di un'opera classica. Dal punto di vista materico, la Lycra ha risposto in modo eccellente alle esigenze tecniche: attraverso la retroproiezione, il tessuto ha trattenuto la luce in modo ottimale, restituendo immagini con un'ottima definizione. Al contempo, la conformazione delle strutture ha garantito la presenza in scena dei movimentatori, sebbene il mantenimento in sospensione dei supporti abbia richiesto loro un notevole sforzo fisico nel corso della performance.
+
 Dal punto di vista visivo e narrativo, la differenziazione del linguaggio grafico sviluppata in fase di prototipazione si è confermata estremamente efficace sul palco. I codici visivi assegnati ai singoli personaggi sono risultati chiaramente leggibili per il pubblico, riuscendo a tradurre con successo le dinamiche di svelamento e le tensioni psicologiche insite nella tragedia. Particolarmente d'impatto è risultata la scena 8, in cui l'avvicinamento fisico delle vele ha generato un'unica grande tela dinamica. In questo frangente, la gestione spaziale da parte dei movimentatori è stata cruciale: è stato infatti necessario gestire i movimenti con precisione per evitare la sovrapposizione dei tessuti, scongiurando così la creazione di ombre reciproche che avrebbero compromesso la pulizia visiva dell'immagine.
 
 
@@ -201,9 +202,11 @@ Dal punto di vista visivo e narrativo, la differenziazione del linguaggio grafic
 ### Commento e conclusioni
 
 Il progetto ha permesso di esplorare il rapporto tra scenografia, luce e immagine digitale attraverso un sistema performativo capace di trasformare continuamente lo spazio scenico. Le trappole di luce si sono dimostrate strumenti efficaci per creare configurazioni visive mutevoli e per favorire l'interazione tra performer, proiezioni e pubblico.
+
 Durante la fase di sperimentazione sono emerse alcune criticità legate principalmente alla gestione fisica delle strutture. I movimentatori, dovendo sostenere le trappole di luce per periodi prolungati, sono soggetti a un progressivo affaticamento. 
 Con un tempo di sviluppo maggiore sarebbe stato possibile progettare delle impugnature integrate nel perimetro delle strutture, migliorandone l'ergonomia e facilitandone la movimentazione durante la performance. Un ulteriore sviluppo avrebbe riguardato l'integrazione di elementi sonori all'interno delle trappole di luce, ispirati al funzionamento dei tamburelli, attraverso l'inserimento di piccoli componenti lungo il perimetro capaci di produrre suoni durante il movimento. Questa soluzione avrebbe arricchito l'esperienza performativa aggiungendo una dimensione sonora direttamente collegata all'azione scenica.
 Dal punto di vista strutturale, sarebbe stato inoltre interessante sviluppare supporti autoportanti dedicati a ciascuna trappola di luce, così da consentirne l'utilizzo anche in assenza dei movimentatori. Parallelamente, si sarebbe potuta progettare una struttura unica capace di sostenere contemporaneamente tutti e tre gli elementi, offrendo nuove possibilità compositive e facilitando l'allestimento della scena.
+
 Nonostante queste criticità, il progetto ha dimostrato come elementi scenografici semplici e leggeri possano diventare dispositivi performativi complessi, capaci di generare un dialogo dinamico tra corpo, luce, immagine e spazio. Le possibili evoluzioni individuate rappresentano interessanti direzioni future per ampliare ulteriormente le potenzialità espressive e interattive del sistema.
 
 -------
@@ -234,6 +237,5 @@ Nonostante queste criticità, il progetto ha dimostrato come elementi scenografi
 
 ## Note
 1. Movimentatori, 
-2. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo.
-3. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo.
-4. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo.
+2. Tagtool
+// 3. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. //
