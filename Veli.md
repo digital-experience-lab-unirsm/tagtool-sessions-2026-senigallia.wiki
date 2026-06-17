@@ -29,8 +29,7 @@ Il processo è iniziato con un'analisi approfondita del testo, dalla quale è st
 
 Le prime riflessioni progettuali hanno portato all'elaborazione di un concept basato sul tema della soglia e della rivelazione. Partendo dal paradosso centrale dell'opera - secondo cui “chi vede è in realtà cieco alla verità, mentre chi è cieco è in grado di riconoscerla” - è stata immaginata la presenza di un monolite al centro della scena, accompagnato da veli sospesi o drappeggi. Il monolite rappresentava una soglia simbolica che accompagna le trasformazioni del protagonista, mentre i veli si configuravano come elementi in grado di nascondere e progressivamente rivelare la verità.
 
-
-https://github.com/user-attachments/assets/97841616-2d8a-410a-b3d1-a7715be795ac
+https://github.com/user-attachments/assets/2858ad2a-fc51-49cb-b347-866d22049d68
 
 — _Bozzetti delle prime proposte di intervento per le scene dell'opera realizzate con Gemini (AI), fase divergente_
 
