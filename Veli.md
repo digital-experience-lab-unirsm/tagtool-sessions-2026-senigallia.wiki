@@ -76,8 +76,34 @@ Una volta definito il ruolo narrativo dell'intervento, la ricerca si è concentr
 
 Lo sviluppo progettuale delle vele trae ispirazione dalle scenografie teatrali, in cui grandi teli bianchi e irregolari venivano impiegati per conferire profondità e carattere alla scena. Successivamente, è stato condotto uno studio approfondito sugli oggetti di scena utilizzati da attori e movimentatori, con l'obiettivo di adattare l'elemento della vela al contesto specifico. Sono state così realizzate tre vele, ciascuna caratterizzata da una forma e da una struttura di sostegno differenti; le geometrie mantengono linee morbide che richiamano la figura circolare, pur diversificandosi tra loro. L'uso delle vele è stato concepito sia in funzione riflettente sia come "trappola di luce", ovvero come superficie scenica capace di catturare e trattenere i segni luminosi retroproiettati. Per la costruzione della struttura è stato utilizzato un filo di ferro con diametro di 2,7 mm, modellato e giuntato tramite uncini per chiudere le sagome circolari. La scelta del rivestimento ha richiesto una ricerca approfondita sui materiali, mirata a individuare un tessuto che riflettesse la luce, fosse elastico e, al contempo, permettesse una retroproiezione ottimale senza arrecare disturbo visivo agli spettatori. La scelta è ricaduta sulla Lycra, materiale che soddisfa pienamente tutti i requisiti tecnici. Il tessuto è stato infine ancorato al filo di ferro attraverso una cucitura continua, con punti distanziati di circa 0,5 cm l'uno dall'altro.
 
-### Lorem ipsum
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
+### Sperimentazione del linguaggio grafico
+Di pari passo allo sviluppo delle "trappole di luce", il gruppo ha avviato una ricerca finalizzata all'individuazione di un linguaggio grafico capace di supportare il live-drawing e di rendere visibili emozioni, stati d'animo e tensioni narrative dei personaggi presenti in scena. L'obiettivo non era quello di rappresentare gli eventi dell'opera in modo descrittivo, ma di costruire un sistema di segni in grado di tradurre visivamente le dinamiche interiori dei protagonisti e il progressivo processo di svelamento che caratterizza la tragedia.
+
+La ricerca è stata avviata attraverso la costruzione di una moodboard visiva dedicata all'analisi del segno grafico e delle sue potenzialità espressive. Tra i principali riferimenti raccolti figuravano elementi della grafica tradizionale africana, caratterizzata dall'utilizzo di linee, curve e simboli essenziali, spesso costruiti attraverso forti contrasti tra fondo e segno. Si approfondiva inoltre il tema dell'espressività della linea, analizzando come differenti tipologie di segni possano evocare sensazioni, emozioni e significati diversi.
+
+### Immagine moodboard prima parte
+![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
+— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
+
+Questo percorso ha portato all'individuazione di alcuni riferimenti artistici fondamentali per lo sviluppo del progetto. In particolare, le ricerche di Jackson Pollock, Osvaldo Cavandoli e soprattutto Wassily Kandinsky hanno contribuito alla definizione delle prime sperimentazioni. Il testo teorico Punto, linea, superficie di Kandinsky si è rivelato particolarmente significativo, poiché interpreta il segno grafico come un elemento dotato di una propria forza espressiva e narrativa. Questa prospettiva ha offerto una base teorica utile per associare specifiche qualità visive a stati emotivi e caratteristiche dei personaggi.
+
+### Immagine moodboard seconda parte
+![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
+— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
+
+Le prime sperimentazioni pratiche sono state realizzate attraverso lo strumento Tagtool Pro (versione per iPad) e si sono concentrate principalmente sull'utilizzo di linee rette e linee curve. Una prima applicazione è stata sviluppata per la scena 6, nella quale le tre "trappole di luce" rappresentavano il trivio narrativo e scenico costituito dalla presenza di Creonte, Edipo e Giocasta. A ciascun personaggio è stato associato un diverso linguaggio grafico: per Creonte sono state sperimentate linee rette verticali, corte e ravvicinate, capaci di trasmettere stabilità e fermezza; per Edipo è stato invece sviluppato un reticolo di linee sovrapposte e irregolari, volto a rappresentare il tentativo di ricostruire una verità frammentata; per Giocasta sono state esplorate linee curve e avvolgenti, organizzate in forme circolari che richiamavano sia la dimensione materna sia il tema del destino che ritorna.
+
+### Immagini SPERIMENTAZIONE SEGNI CREONTE, SEGNI EDIPO, SEGNI GIOCASTA
+![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
+— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
+
+Successivamente la sperimentazione si è estesa alla scena 8, immaginando l'avvicinamento delle tre strutture fino a formare un'unica superficie di proiezione. In questo contesto sono stati testati segni maggiormente ispirati alla ricerca di Kandinsky - composti da cerchi, linee, connessioni e forme in movimento. Attraverso semplici animazioni, questi elementi cercavano di visualizzare il processo di ricomposizione dell'identità di Edipo, rappresentando frammenti che si attraggono, si allontanano e si ricongiungono secondo dinamiche circolari legate al tema del fato.
+
+### Immagini scena 8 segni grafici
+![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
+— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
+
+Questa fase di sperimentazione ha costituito un passaggio fondamentale per la definizione del linguaggio visivo del progetto, fornendo le basi per le successive scelte grafiche adottate durante la performance dal vivo.
 
 -------
 
