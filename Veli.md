@@ -106,6 +106,7 @@ Successivamente la sperimentazione si è estesa alla scena 8, immaginando l'avvi
 Questa fase di sperimentazione ha costituito un passaggio fondamentale per la definizione del linguaggio visivo del progetto, fornendo le basi per le successive scelte grafiche adottate durante la performance dal vivo.
 
 -------
+[SCENA6 1 (trascinato) (trascinato).pdf](https://github.com/user-attachments/files/29040209/SCENA6.1.trascinato.trascinato.pdf)
 
 ## Il progetto finale Morte Oro: tagtool-sessions-2025-senigallia
 
@@ -189,7 +190,11 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 
 ### Commento e conclusioni
 
-....
+Il progetto ha permesso di esplorare il rapporto tra scenografia, luce e immagine digitale attraverso un sistema performativo capace di trasformare continuamente lo spazio scenico. Le trappole di luce si sono dimostrate strumenti efficaci per creare configurazioni visive mutevoli e per favorire l'interazione tra performer, proiezioni e pubblico.
+Durante la fase di sperimentazione sono emerse alcune criticità legate principalmente alla gestione fisica delle strutture. I movimentatori, dovendo sostenere le trappole di luce per periodi prolungati, sono soggetti a un progressivo affaticamento. 
+Con un tempo di sviluppo maggiore sarebbe stato possibile progettare delle impugnature integrate nel perimetro delle strutture, migliorandone l'ergonomia e facilitandone la movimentazione durante la performance. Un ulteriore sviluppo avrebbe riguardato l'integrazione di elementi sonori all'interno delle trappole di luce, ispirati al funzionamento dei tamburelli, attraverso l'inserimento di piccoli componenti lungo il perimetro capaci di produrre suoni durante il movimento. Questa soluzione avrebbe arricchito l'esperienza performativa aggiungendo una dimensione sonora direttamente collegata all'azione scenica.
+Dal punto di vista strutturale, sarebbe stato inoltre interessante sviluppare supporti autoportanti dedicati a ciascuna trappola di luce, così da consentirne l'utilizzo anche in assenza dei movimentatori. Parallelamente, si sarebbe potuta progettare una struttura unica capace di sostenere contemporaneamente tutti e tre gli elementi, offrendo nuove possibilità compositive e facilitando l'allestimento della scena.
+Nonostante queste criticità, il progetto ha dimostrato come elementi scenografici semplici e leggeri possano diventare dispositivi performativi complessi, capaci di generare un dialogo dinamico tra corpo, luce, immagine e spazio. Le possibili evoluzioni individuate rappresentano interessanti direzioni future per ampliare ulteriormente le potenzialità espressive e interattive del sistema.
 
 -------
 
