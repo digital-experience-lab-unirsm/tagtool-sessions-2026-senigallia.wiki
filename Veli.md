@@ -124,7 +124,7 @@ Successivamente la sperimentazione si è estesa alla scena 8, immaginando l'avvi
 
 https://github.com/user-attachments/assets/f116f856-cb3a-47b7-b108-22bbf5c31219
 
-— _Sperimentazione segni grafici nella scena 8_
+— _Sperimentazione segni grafici nella scena 8 (video velocizzato)_
 
 Questa fase di sperimentazione ha costituito un passaggio fondamentale per la definizione del linguaggio visivo del progetto, fornendo le basi per le successive scelte grafiche adottate durante la performance dal vivo.
 
