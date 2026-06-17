@@ -1,15 +1,15 @@
 ## Anatomia di un Re
 
-### Abstract (tra 400 e 600 caratteri, spazi compresi, note tra parentesi quadre)
+### Abstract
 Il progetto documenta la traduzione visiva dell'ossessione nell'Edipo Re [1] tramite disegno live [2] e AI real-time [3]. Edipo, inteso come istinto e carne, diventa un cancro visivo che infetta la timeline quando la ragione cede. Il gesto grafico simula in profondità piume, muffe e tessuti viscerali, trasformandoli in bio-architetture opprimenti: un processo performativo che demistifica il re, svelando che siamo tutti solo carne.
 
-### Parole chiave (tra 2 e 5)
+### Parole chiave
 `Ossessione`, `Morfologia Viscerale`, `Bio-Architettura`, `Decomposizione`, `Carne`
 
 ### Crediti
 Giulia Biscetti (@[giuliabiscetti](https://github.com/giuliabiscetti)), Caterina Minelli (@[caterinaminelli](https://github.com/caterinaminelli)), Giacomo Zanardi (@[nickname GitHub](#url)), Filippo Zoja (@[filippozoja](https://github.com/filippozoja))
 
-### Icona dell'intervento (simboleggia il concept)
+### Icona dell'intervento
 ![Icon example](https://github.com/user-attachments/assets/ccf1422d-05b2-43e6-8d06-2638cf8397cb)
 
 ### Immagine di copertina (narra il concept)
