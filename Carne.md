@@ -21,7 +21,18 @@ Giulia Biscetti (@[giuliabiscetti](https://github.com/giuliabiscetti)), Caterina
 ### Concept design
 
 #### Prime lavorazioni e proposte (fase divergente)
-Lorem ipsum[3] dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna[4], vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
+In seguito alla lettura approfondita della stesura dell’Edipo Re, il gruppo ha avviato una fase di ricerca e brainstorming divergente per esplorare le macro-tematiche e le loro possibili traduzioni spaziali. Il lavoro si è concentrato inizialmente sulla scomposizione concettuale del dramma, identificando una premessa e un percorso evolutivo della figura di Edipo. 
+#### Premessa e Percorso Concettuale
+Premessa: Edipo è un’identità costruita su strati falsi che, attraverso la rivelazione, si disgregano fino a riportarlo a una condizione umana primordiale.
+Il Percorso Evolutivo: Costruzione → Illusione → Contaminazione → Frattura → Rivelazione → Spoliazione
+
+Durante la fase divergente sono state elaborate due macro-proposte per la gestione dello spazio scenico:
+
+Proposta A - Lo Spazio Stratificato: Il progetto indaga la progressiva erosione dell’identità di Edipo, costruita su strati di menzogna, ruolo e percezione sociale. Attraverso un processo di rivelazione, questi strati si disgregano, restituendo un corpo fragile e umano. La scenografia diventa un sistema stratificato che si apre, si rompe e si svuota, trasformando lo spazio in un dispositivo di scavo in cui lo spettatore partecipa alla distruzione dell’illusione. L'identità frammentata viene tradotta con specchi rotti e superfici riflettenti distorte. Il concetto di cecità viene affrontato non come buio totale, ma come una luce accecante: vedere troppo equivale a non vedere.
+
+Proposta B - Il Sistema dei Monoliti Stratificati: L’identità di Edipo viene rappresentata come un sistema di monoliti solidi, stabili e apparentemente eterni. Durante la narrazione, questi elementi si fratturano e si svuotano, rivelando una verità interna fragile. La scenografia si trasforma in un paesaggio mentale: nella prima fase il monolite è solido e monumentale (simbolo del potere), nella seconda diventa trasparente tramite retroproiezione (svelando ombre umane o macerie al suo interno) e nella terza diventa superficie d'interazione per il disegno digitale tramite Tagtool.
+<img width="1115" height="847" alt="image" src="https://github.com/user-attachments/assets/17da6388-334a-4301-bb9b-30181d053fdf" />
+
 
 #### Esplorazione e co-design (fase convergente)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
