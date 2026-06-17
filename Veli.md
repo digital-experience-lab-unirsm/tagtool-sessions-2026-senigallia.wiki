@@ -81,10 +81,34 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 ## Il progetto finale Morte Oro: tagtool-sessions-2025-senigallia
 
 ### Intro
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
+Il progetto consiste in un'installazione scenografica composta da tre trappole di luce: strutture leggere realizzate in tessuto elastico e filo di ferro che funzionano contemporaneamente come elementi scenici e superfici di proiezione.
+L'obiettivo è creare uno spazio scenico dinamico in cui luce, immagini e performer interagiscono costantemente, generando configurazioni visive sempre differenti. Le trappole di luce diventano così un dispositivo capace di modificare la percezione della scena e supportare i temi di trasformazione, rivelazione e ambiguità presenti nella narrazione teatrale.
+
+### Interazione
+Durante la performance i movimentatori manipolano le strutture nello spazio, modificandone posizione e orientamento. Le proiezioni si adattano alle superfici tessili, frammentandosi, sovrapponendosi e deformandosi in base alla configurazione delle trappole di luce.
+I performer diventano parte integrante del sistema visivo, influenzando attraverso il movimento la composizione delle immagini e l'esperienza dello spettatore.
+
+### Esperienza
+L'esperienza scenica si sviluppa attraverso una continua trasformazione dello spazio. Le trappole di luce vengono introdotte sulla scena come elementi sospesi che definiscono una prima configurazione spaziale. Con l'attivazione delle proiezioni, le superfici tessili iniziano ad accogliere immagini, texture e segni luminosi che ne modificano costantemente l'aspetto.
+Nel corso della performance le strutture vengono spostate, sovrapposte e ricomposte dai movimentatori, generando nuove relazioni tra spazio, luce e immagine. Ogni configurazione produce differenti effetti percettivi e livelli di profondità visiva, trasformando la scenografia in un sistema dinamico e in continua evoluzione.
+Lo spettatore assiste così a una costante alternanza tra riconoscibilità e astrazione, in cui corpi, ombre e proiezioni convivono nello stesso ambiente. Il dialogo tra elementi fisici e contenuti digitali crea un'esperienza immersiva, rendendo progressivamente più sfumato il confine tra materia, luce e immagine.
+
+### Componenti Fisiche
+La scenografia è composta da tre trappole di luce di dimensioni differenti, realizzate con una struttura in filo di ferro modellato a mano e rivestite da tessuto elastico. La leggerezza dei materiali consente ai performer di movimentarle facilmente durante la performance.
+Le forme organiche e irregolari richiamano membrane sospese e offrono superfici di proiezione non convenzionali, caratterizzate da curvature e tensioni che modificano il comportamento della luce e delle immagini.
+Le strutture vengono animate direttamente dai movimentatori, che ne controllano la disposizione nello spazio, trasformandole da semplici elementi scenografici a veri dispositivi performativi.
+
+### Componenti Digitali
+Il sistema digitale utilizza TagTool, uno strumento che permette di creare e animare contenuti visivi in tempo reale tramite tavoletta grafica.
+Le proiezioni non svolgono una funzione decorativa, ma interagiscono direttamente con le trappole di luce, adattandosi alle loro forme e ai loro movimenti. Segni, texture e composizioni visive vengono generati dal vivo per accompagnare l'azione scenica e amplificare gli aspetti emotivi della narrazione.
+L'integrazione tra disegno digitale e struttura fisica consente di trasformare continuamente l'aspetto della scenografia, creando un dialogo costante tra materia, luce e immagine.
 
 ### Funzionalità
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
+Le trappole di luce costituiscono il nucleo del sistema scenografico. Grazie alla loro mobilità e alla capacità di accogliere proiezioni, trasformano continuamente lo spazio teatrale e generano nuove configurazioni visive.
+L'interazione tra strutture, performer e contenuti digitali produce un ambiente in cui nessun elemento rimane statico. Le immagini si adattano alle variazioni della scena, contribuendo alla costruzione della drammaturgia visiva e rafforzando la relazione tra corpo, spazio e pubblico.
+Il risultato è una scenografia mutevole e irripetibile, capace di evolversi durante l'intera performance attraverso il dialogo continuo tra movimento, luce e proiezione.
+
+
 
 ### Tecnologia
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
