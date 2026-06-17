@@ -158,12 +158,26 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 -------
 
 ## Bibliografia
-* Levin, G. & Brain, T. (2021). _Code as Creative Medium: A Handbook for Computational Art and Design_. The MIT Press.
-* Reas, C. & Fry, B. (2020/2nd ed.). _Processing: A Programming Handbook for Visual Designers and Artists Hardcover_. The MIT Press.
-* ...
+* Appia, A. (1899). Attore, musica e scena.
+* Baugh, C. (2013). Theatre, Performance and Technology. Palgrave Macmillan.
+* Dixon, S. (2007). Digital Performance. The MIT Press.
+* Fischer-Lichte, E. (2014). Estetica del performativo. Carocci.
+* Howard, P. (2009). What is Scenography? Routledge.
+* McKinney, J. & Palmer, S. (2017). Scenography Expanded: An Introduction to Contemporary Performance Design. Bloomsbury.
+* Schopenhauer, A. (1818). Il mondo come volontà e rappresentazione.
+* Sofocle. (V sec. a.C.). Edipo Re.
 
 ## Sitografia
-* ...
+* TagTool Vimeo Channel. Retrieved from https://vimeo.com/tagtool
+* Theatre and Performance Design Journal. Retrieved from https://www.tandfonline.com/journals/rtap20
+* IFTR Scenography Working Group. Retrieved from https://www.iftr.org/working-groups/scenography
+* Archivio Zeta – Edipo Re a Napoli. Retrieved from https://www.napoliateatro.it/2026/02/19/galleria-toledo-archiviozeta-a-napoli-con-edipo-re/
+
+## Riferimenti Progettuali
+* Neto, E. Ernesto Neto. Retrieved from https://www.tanyabonakdargallery.com/artists/ernesto-neto
+* Ernesto Neto. Solomon R. Guggenheim Museum. Retrieved from https://www.guggenheim.org/artwork/artist/ernesto-neto
+* Echelman, J. Janet Echelman. Retrieved from https://www.echelman.com/
+* Studio Roosegaarde. Retrieved from https://www.studioroosegaarde.net/
 
 -------
 
