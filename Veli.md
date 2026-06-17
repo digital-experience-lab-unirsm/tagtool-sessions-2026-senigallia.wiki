@@ -27,13 +27,13 @@ Il processo è iniziato con un'analisi approfondita del testo, dalla quale è st
 
 Le prime riflessioni progettuali hanno portato all'elaborazione di un concept basato sul tema della soglia e della rivelazione. Partendo dal paradosso centrale dell'opera - secondo cui “chi vede è in realtà cieco alla verità, mentre chi è cieco è in grado di riconoscerla” - è stata immaginata la presenza di un monolite al centro della scena, accompagnato da veli sospesi o drappeggi. Il monolite rappresentava una soglia simbolica che accompagna le trasformazioni del protagonista, mentre i veli si configuravano come elementi in grado di nascondere e progressivamente rivelare la verità.
 
-### Immagine primi bozzetti
+[PRIMI BOZZETTI]
 ![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
 — didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
 
 Nel corso delle revisioni con il docente, l'attenzione si è progressivamente concentrata sul concetto di svelamento, riconosciuto come il nucleo concettuale più significativo dell'intera ricerca. Per approfondire questa direzione è stato realizzato un primo Lotus Blossom, che ha consentito di esplorare temi legati alla dimensione fisica dello spazio, alla presenza scenica, all'arte povera, al dietro le quinte, alla catarsi, al sipario e alla trasparenza. Successivamente è stato sviluppato un secondo Lotus Blossom a partire dalle riflessioni condivise con docente e attori - organizzato attorno ai temi di attori, mood, testo, suono, invisibile, tecnologia, spazio/scenografia e fisico/movimento.
 
-### Immagini Lotus Blossom
+[INSERIRE I 2 LOTUS BLOSSOM]
 ![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
 — didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
 
@@ -41,7 +41,7 @@ L'approfondimento condotto attraverso questi strumenti di progettazione ha fatto
 
 Parallelamente sono state sviluppate due moodboard di ricerca. La prima era finalizzata all'analisi di riferimenti scenografici esistenti e all'approfondimento del rapporto tra luce, corpo e spazio, con particolare attenzione al tema del drappeggio e ai contributi teorici dello scenografo Adolphe Appia. La seconda, costruita a partire da materiali raccolti collettivamente, ha permesso di individuare alcuni nuclei visivi ricorrenti, tra cui fili, reticoli, rapporto uomo-spazio, luce come architettura e dialogo tra luci e ombre.
 
-### Immagini moodboard
+[MOODBOARD 1 (NOSTRA) E MOODBOARD 2 (DI TUTTI)]
 ![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
 — didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
 
@@ -52,7 +52,7 @@ La fase convergente ha avuto l'obiettivo di tradurre gli esiti della ricerca pre
 
 La ricerca si è concentrata inizialmente sull'individuazione di riferimenti visivi utili alla definizione della componente fisica dell'intervento. Tra le principali fonti di ispirazione sono emerse le strutture delle reti da pesca indonesiane, caratterizzate da leggerezza e tensione spaziale, i ventagli impiegati nel teatro orientale e, soprattutto, le opere dell'artista Ernesto Neto. Le sue installazioni scultoree, capaci di occupare lo spazio attraverso membrane tessili sospese e autoportanti, hanno rappresentato un riferimento significativo per immaginare una struttura scenica leggera e al tempo stesso capace di definire uno spazio narrativo.
 
-### Immagini riferimenti visivi
+[RIFERIMENTI VISIVI CITATI - pesca indonesia, ventagi oriente, Ernesto Neto]
 ![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
 — didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
 
@@ -60,7 +60,7 @@ Parallelamente è stata esplorata la possibilità di introdurre una componente d
 
 Per approfondire questa direzione sono state realizzate diverse moodboard dedicate allo studio delle proiezioni e dei possibili effetti visivi. La ricerca ha riguardato sia l'utilizzo della luce come elemento espressivo autonomo sia l'impiego di contenuti grafici e visuali in grado di amplificare la componente emotiva della narrazione. Attraverso queste esplorazioni è emersa con maggiore chiarezza l'idea dei veli come “trappole di luce”: strutture capaci non solo di catturare e modellare la luce nello spazio scenico, ma anche di rendere visibili emozioni, tensioni e stati interiori altrimenti invisibili.
 
-### Immagine moodboard
+[MOODBOARD]
 ![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
 — didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
 
@@ -81,25 +81,25 @@ Di pari passo allo sviluppo delle "trappole di luce", il gruppo ha avviato una r
 
 La ricerca è stata avviata attraverso la costruzione di una moodboard visiva dedicata all'analisi del segno grafico e delle sue potenzialità espressive. Tra i principali riferimenti raccolti figuravano elementi della grafica tradizionale africana, caratterizzata dall'utilizzo di linee, curve e simboli essenziali, spesso costruiti attraverso forti contrasti tra fondo e segno. Si approfondiva inoltre il tema dell'espressività della linea, analizzando come differenti tipologie di segni possano evocare sensazioni, emozioni e significati diversi.
 
-### Immagine moodboard prima parte
+[MOODBOARD PRIMA PARTE SEGNI]
 ![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
 — didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
 
 Questo percorso ha portato all'individuazione di alcuni riferimenti artistici fondamentali per lo sviluppo del progetto. In particolare, le ricerche di Jackson Pollock, Osvaldo Cavandoli e soprattutto Wassily Kandinsky hanno contribuito alla definizione delle prime sperimentazioni. Il testo teorico Punto, linea, superficie di Kandinsky si è rivelato particolarmente significativo, poiché interpreta il segno grafico come un elemento dotato di una propria forza espressiva e narrativa. Questa prospettiva ha offerto una base teorica utile per associare specifiche qualità visive a stati emotivi e caratteristiche dei personaggi.
 
-### Immagine moodboard seconda parte
+[MOODBOARD SECONDA PARTE SEGNI]
 ![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
 — didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
 
 Le prime sperimentazioni pratiche sono state realizzate attraverso lo strumento Tagtool Pro (versione per iPad) e si sono concentrate principalmente sull'utilizzo di linee rette e linee curve. Una prima applicazione è stata sviluppata per la scena 6, nella quale le tre "trappole di luce" rappresentavano il trivio narrativo e scenico costituito dalla presenza di Creonte, Edipo e Giocasta. A ciascun personaggio è stato associato un diverso linguaggio grafico: per Creonte sono state sperimentate linee rette verticali, corte e ravvicinate, capaci di trasmettere stabilità e fermezza; per Edipo è stato invece sviluppato un reticolo di linee sovrapposte e irregolari, volto a rappresentare il tentativo di ricostruire una verità frammentata; per Giocasta sono state esplorate linee curve e avvolgenti, organizzate in forme circolari che richiamavano sia la dimensione materna sia il tema del destino che ritorna.
 
-### Immagini SPERIMENTAZIONE SEGNI CREONTE, SEGNI EDIPO, SEGNI GIOCASTA
+[SPERIMENTAZIONE SEGNI CREONTE, SEGNI EDIPO, SEGNI GIOCASTA]
 ![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
 — didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
 
 Successivamente la sperimentazione si è estesa alla scena 8, immaginando l'avvicinamento delle tre strutture fino a formare un'unica superficie di proiezione. In questo contesto sono stati testati segni maggiormente ispirati alla ricerca di Kandinsky - composti da cerchi, linee, connessioni e forme in movimento. Attraverso semplici animazioni, questi elementi cercavano di visualizzare il processo di ricomposizione dell'identità di Edipo, rappresentando frammenti che si attraggono, si allontanano e si ricongiungono secondo dinamiche circolari legate al tema del fato.
 
-### Immagini scena 8 segni grafici
+[SPERIMENTAZIONE SEGNI SCENA 8]
 ![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
 — didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
 
@@ -109,7 +109,7 @@ Questa fase di sperimentazione ha costituito un passaggio fondamentale per la de
 
 ## Il progetto finale Morte Oro: tagtool-sessions-2025-senigallia
 
-### Intro
+### Introduzione
 Il progetto consiste in un'installazione scenografica composta da tre trappole di luce: strutture leggere realizzate in tessuto elastico e filo di ferro che funzionano contemporaneamente come elementi scenici e superfici di proiezione.
 L'obiettivo è creare uno spazio scenico dinamico in cui luce, immagini e performer interagiscono costantemente, generando configurazioni visive sempre differenti. Le trappole di luce diventano così un dispositivo capace di modificare la percezione della scena e supportare i temi di trasformazione, rivelazione e ambiguità presenti nella narrazione teatrale.
 
@@ -138,7 +138,45 @@ L'interazione tra strutture, performer e contenuti digitali produce un ambiente 
 Il risultato è una scenografia mutevole e irripetibile, capace di evolversi durante l'intera performance attraverso il dialogo continuo tra movimento, luce e proiezione.
 
 ### Tecnologia
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
+COMPONENTE FISICA
+La scenografia è composta da tre trappole di luce di differenti dimensioni, realizzate attraverso una struttura perimetrale in filo diferro modellato a mano e rivestita da una superficie in tessuto elastico. La scelta di questi materiali nasce dall'esigenza di ottenere elementi estremamente leggeri, facilmente movimentabili dai performer e allo stesso tempo adatti a ricevere le proiezioni luminose.
+
+Le forme organiche e irregolari delle trappole di luce richiamano membrane sospese o frammenti in continua trasformazione. A differenza di uno schermo tradizionale, le loro superfici non sono rigide né perfettamente piane, ma presentano curvature e tensioni differenti che modificano costantemente il comportamento della luce e delle immagini proiettate.
+
+Le strutture vengono sostenute e animate direttamente dai movimentatori che durante la performance ne controllano posizione, orientamento e configurazione nello spazio. Attraverso il movimento e la manipolazione degli elementi scenici, i performer modificano continuamente la forma percepita delle trappole di luce, creando assetti sempre differenti. Le strutture possono essere avvicinate, allontanate, sovrapposte o inclinate, dando origine a nuove composizioni spaziali e a superfici di proiezione in costante cambiamento.
+
+Questa dinamica trasforma le trappole di luce in elementi performativi oltre che scenografici. I movimentatori non si limitano infatti a interagire con esse, ma ne diventano parte integrante, contribuendo attivamente alla costruzione dell'immagine scenica. Ogni variazione nella disposizione delle strutture genera nuove relazioni tra luce, corpo e proiezione, producendo configurazioni visive sempre diverse.
+
+Grazie alla loro leggerezza e flessibilità, le trappole di luce permettono quindi di trasformare continuamente lo spazio scenico, creando un ambiente dinamico in cui scenografia e azione performativa diventano un unico sistema espressivo.
+
+COMPONENTE DIGITALE
+Per la componente digitale è stato utilizzato Tagtool Pro (versione per iPad), strumento che ha consentito la realizzazione di disegni e animazioni dal vivo successivamente retroproiettati sulle superfici tessili. La scelta della retroproiezione ha permesso di integrare il linguaggio grafico direttamente all'interno delle "trappole di luce", trasformandole in superfici narrative capaci di visualizzare emozioni, tensioni e processi di svelamento.
+
+[TAGTOOL PRO SCHERMATE]
+![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
+— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
+
+Una delle principali criticità affrontate riguardava l'assenza di una mappatura fissa delle superfici di proiezione. Poiché le vele erano sostenute dai “movimentatori” e soggette a continui spostamenti e variazioni di tensione, una mappatura tradizionale sarebbe risultata inefficace. Per questo motivo è stata utilizzata la funzione AIM di Tagtool, che permette di individuare in tempo reale la posizione corretta del segno proiettato. Questo accorgimento ha consentito di mantenere il disegno all'interno delle superfici tessili, evitando dispersioni luminose e garantendo la sicurezza visiva del pubblico.
+
+Questa limitazione tecnica si è trasformata in una risorsa espressiva: il continuo aggiustamento del segno durante il disegno ha generato effetti visivi dinamici e imprevedibili che hanno contribuito a rafforzare il senso di instabilità e tensione emotiva presente nell'opera. La presenza simultanea di tre “tagtoolers” ha inoltre favorito la sovrapposizione e il confronto tra segni differenti, generando composizioni in continua evoluzione.
+
+[LIVE PERFORMANCE - AIM INIZIALE SCENA 6]
+![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
+— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
+
+Nella scena 6 sono stati utilizzati linguaggi grafici distinti per ciascuna vela, derivati dalle precedenti sperimentazioni: linee verticali ravvicinate per Creonte, segni a raggiera organizzati in anelli concentrici per Edipo e movimenti circolari per Giocasta.
+
+[LIVE PERFORMANCE - SCENA 6 VELE]
+![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
+— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
+
+Nella scena 8, invece, il disegno si è concentrato sulla ripetizione ossessiva del motivo dell'occhio - simbolo della rivelazione e dello svelamento dell'identità del protagonista. La vicinanza delle tre “trappole di luce” ha inoltre permesso di costruire una composizione unitaria, all'interno della quale un'animazione circolare tremolante evocava la forma di una pupilla. L'effetto ricercato era quello di un grande occhio collettivo che osserva la scena e accompagna il momento culminante della presa di coscienza di Edipo. 
+
+[LIVE PERFORMANCE - SCENA 8 VELE]
+![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
+— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
+
+Oltre alle scene direttamente progettate dal gruppo, la componente digitale è stata messa a disposizione dell'intera produzione - contribuendo alla realizzazione degli interventi di live-drawing presenti anche nelle scene 3, 7, 9, 10 e 13.
 
 ### Risultati
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
