@@ -1,7 +1,7 @@
 ## Trappole di luce - Gruppo Veli
 
 ### Abstract 
-"Trappole di luce" è un'installazione scenografica per l’Edipo Re Tiranno al Teatro di Senigallia. Il sistema consta di tre vele: strutture organiche e leggere in filo di ferro e tessuto elastico, animate direttamente dai "movimentatori"[1] (performer). Superando il concetto di schermo tradizionale, queste membrane frammentano le proiezioni digitali generate dal vivo. La continua interazione tra corpi, luce e disegno digitale esplicita il concetto di svelamento della verità propri della tragedia, traducendo visivamente le tensioni interiori dei personaggi in un'esperienza immersiva per lo spettatore.  
+"Trappole di luce" è un'installazione scenografica per l’Edipo Re Tiranno[1] al Teatro di Senigallia. Il sistema consta di tre vele: strutture organiche e leggere in filo di ferro e tessuto elastico, animate direttamente dai "movimentatori"[2] (performer). Superando il concetto di schermo tradizionale, queste membrane frammentano le proiezioni digitali generate dal vivo. La continua interazione tra corpi, luce e disegno digitale esplicita il concetto di svelamento della verità propri della tragedia, traducendo visivamente le tensioni interiori dei personaggi in un'esperienza immersiva per lo spettatore.  
 
 ### Parole chiave
 `Svelamento`, `Tensione`, `Dinamismo`, `Frattura`
@@ -110,17 +110,21 @@ Questo percorso ha portato all'individuazione di alcuni riferimenti artistici fo
 
 — _Moodboard realizzata su Figma, ricerca segni e simboli grafici seconda parte_
 
-Le prime sperimentazioni pratiche sono state realizzate attraverso lo strumento Tagtool Pro[2] (versione per iPad) e si sono concentrate principalmente sull'utilizzo di linee rette e linee curve. Una prima applicazione è stata sviluppata per la scena 6, nella quale le tre "trappole di luce" rappresentavano il trivio narrativo e scenico costituito dalla presenza di Creonte, Edipo e Giocasta. A ciascun personaggio è stato associato un diverso linguaggio grafico: per Creonte sono state sperimentate linee rette verticali, corte e ravvicinate, capaci di trasmettere stabilità e fermezza; per Edipo è stato invece sviluppato un reticolo di linee sovrapposte e irregolari, volto a rappresentare il tentativo di ricostruire una verità frammentata; per Giocasta sono state esplorate linee curve e avvolgenti, organizzate in forme circolari che richiamavano sia la dimensione materna sia il tema del destino che ritorna.
+Le prime sperimentazioni pratiche sono state realizzate attraverso lo strumento Tagtool Pro[3] (versione per iPad) e si sono concentrate principalmente sull'utilizzo di linee rette e linee curve. Una prima applicazione è stata sviluppata per la scena 6, nella quale le tre "trappole di luce" rappresentavano il trivio narrativo e scenico costituito dalla presenza di Creonte, Edipo e Giocasta. A ciascun personaggio è stato associato un diverso linguaggio grafico: per Creonte sono state sperimentate linee rette verticali, corte e ravvicinate, capaci di trasmettere stabilità e fermezza; per Edipo è stato invece sviluppato un reticolo di linee sovrapposte e irregolari, volto a rappresentare il tentativo di ricostruire una verità frammentata; per Giocasta sono state esplorate linee curve e avvolgenti, organizzate in forme circolari che richiamavano sia la dimensione materna sia il tema del destino che ritorna.
 
-[SPERIMENTAZIONE SEGNI CREONTE, SEGNI EDIPO, SEGNI GIOCASTA]
-![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
-— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
+https://github.com/user-attachments/assets/2a89f33b-5d32-4eeb-8d13-3bc566fd2685
+
+https://github.com/user-attachments/assets/a8d9a8e3-78f3-425a-8602-b5ee1a726218
+
+https://github.com/user-attachments/assets/2644ac80-2c0d-4307-a217-c6c88eb83581
+
+— _Sperimentazione segni grafici rispettivamente per Creonte, Edipo e Giocasta nella scena 6_
 
 Successivamente la sperimentazione si è estesa alla scena 8, immaginando l'avvicinamento delle tre strutture fino a formare un'unica superficie di proiezione. In questo contesto sono stati testati segni maggiormente ispirati alla ricerca di Kandinsky - composti da cerchi, linee, connessioni e forme in movimento. Attraverso semplici animazioni, questi elementi cercavano di visualizzare il processo di ricomposizione dell'identità di Edipo, rappresentando frammenti che si attraggono, si allontanano e si ricongiungono secondo dinamiche circolari legate al tema del fato.
 
-[SPERIMENTAZIONE SEGNI SCENA 8]
-![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
-— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
+https://github.com/user-attachments/assets/f116f856-cb3a-47b7-b108-22bbf5c31219
+
+— _Sperimentazione segni grafici nella scena 8_
 
 Questa fase di sperimentazione ha costituito un passaggio fondamentale per la definizione del linguaggio visivo del progetto, fornendo le basi per le successive scelte grafiche adottate durante la performance dal vivo.
 
@@ -237,5 +241,6 @@ Nonostante queste criticità, il progetto ha dimostrato come elementi scenografi
 -------
 
 ## Note
-1. "Movimentatori", 
-2. Tagtool Pro, 
+1. Edipo Re Tiranno, 
+2. "Movimentatori", 
+3. Tagtool Pro, 
