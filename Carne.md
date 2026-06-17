@@ -10,7 +10,7 @@ Il progetto documenta la traduzione visiva dell'ossessione nell'Edipo Re [1] tra
 Giulia Biscetti (@[giuliabiscetti](https://github.com/giuliabiscetti)), Caterina Minelli (@[caterinaminelli](https://github.com/caterinaminelli)), Giacomo Zanardi (@[nickname GitHub](#url)), Filippo Zoja (@[filippozoja](https://github.com/filippozoja))
 
 ### Icona dell'intervento (simboleggia il concept)
-![Icon example](https://media3.giphy.com/media/26ufhUp00gyiOwdig/giphy.gif?cid=ecf05e473pnknnbvek77wa4qcdmhaccef8dws21wrfftrfaj&rid=giphy.gif&ct=g)
+![Icon example](https://github.com/user-attachments/assets/ccf1422d-05b2-43e6-8d06-2638cf8397cb)
 
 ### Immagine di copertina (narra il concept)
 ![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
