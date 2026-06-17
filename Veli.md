@@ -1,7 +1,7 @@
 ## Trappole di luce - Gruppo Veli
 
 ### Abstract 
-"Trappole di luce" è un'installazione scenografica per l’Edipo Re Tiranno al Teatro di Senigallia. Il sistema consta di tre vele: strutture organiche e leggere in filo di ferro e tessuto elastico, animate direttamente dai "movimentatori" (performer). Superando il concetto di schermo tradizionale, queste membrane frammentano le proiezioni digitali generate dal vivo. La continua interazione tra corpi, luce e disegno digitale esplicita il concetto di svelamento della verità propri della tragedia, traducendo visivamente le tensioni interiori dei personaggi in un'esperienza immersiva per lo spettatore.  
+"Trappole di luce" è un'installazione scenografica per l’Edipo Re Tiranno al Teatro di Senigallia. Il sistema consta di tre vele: strutture organiche e leggere in filo di ferro e tessuto elastico, animate direttamente dai "movimentatori"[1] (performer). Superando il concetto di schermo tradizionale, queste membrane frammentano le proiezioni digitali generate dal vivo. La continua interazione tra corpi, luce e disegno digitale esplicita il concetto di svelamento della verità propri della tragedia, traducendo visivamente le tensioni interiori dei personaggi in un'esperienza immersiva per lo spettatore.  
 
 ### Parole chiave
 `Svelamento`, `Tensione`, `Dinamismo`, `Frattura`
@@ -84,7 +84,7 @@ Una volta definito il ruolo narrativo dell'intervento, la ricerca si è concentr
 ![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
 — didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
 
-Lo sviluppo progettuale delle vele trae ispirazione dalle scenografie teatrali, in cui grandi teli bianchi e irregolari venivano impiegati per conferire profondità e carattere alla scena. Successivamente, è stato condotto uno studio approfondito sugli oggetti di scena utilizzati da attori e movimentatori, con l'obiettivo di adattare l'elemento della vela al contesto specifico.
+Lo sviluppo progettuale delle vele trae ispirazione dalle scenografie teatrali, in cui grandi teli bianchi e irregolari venivano impiegati per conferire profondità e carattere alla scena. Successivamente, è stato condotto uno studio approfondito sugli oggetti di scena utilizzati da attori e "movimentatori", con l'obiettivo di adattare l'elemento della vela al contesto specifico.
 
 Sono state così realizzate tre vele, ciascuna caratterizzata da una forma e da una struttura di sostegno differenti; le geometrie mantengono linee morbide che richiamano la figura circolare, pur diversificandosi tra loro.
 
@@ -110,7 +110,7 @@ Questo percorso ha portato all'individuazione di alcuni riferimenti artistici fo
 
 — _Moodboard realizzata su Figma, ricerca segni e simboli grafici seconda parte_
 
-Le prime sperimentazioni pratiche sono state realizzate attraverso lo strumento Tagtool Pro (versione per iPad) e si sono concentrate principalmente sull'utilizzo di linee rette e linee curve. Una prima applicazione è stata sviluppata per la scena 6, nella quale le tre "trappole di luce" rappresentavano il trivio narrativo e scenico costituito dalla presenza di Creonte, Edipo e Giocasta. A ciascun personaggio è stato associato un diverso linguaggio grafico: per Creonte sono state sperimentate linee rette verticali, corte e ravvicinate, capaci di trasmettere stabilità e fermezza; per Edipo è stato invece sviluppato un reticolo di linee sovrapposte e irregolari, volto a rappresentare il tentativo di ricostruire una verità frammentata; per Giocasta sono state esplorate linee curve e avvolgenti, organizzate in forme circolari che richiamavano sia la dimensione materna sia il tema del destino che ritorna.
+Le prime sperimentazioni pratiche sono state realizzate attraverso lo strumento Tagtool Pro[2] (versione per iPad) e si sono concentrate principalmente sull'utilizzo di linee rette e linee curve. Una prima applicazione è stata sviluppata per la scena 6, nella quale le tre "trappole di luce" rappresentavano il trivio narrativo e scenico costituito dalla presenza di Creonte, Edipo e Giocasta. A ciascun personaggio è stato associato un diverso linguaggio grafico: per Creonte sono state sperimentate linee rette verticali, corte e ravvicinate, capaci di trasmettere stabilità e fermezza; per Edipo è stato invece sviluppato un reticolo di linee sovrapposte e irregolari, volto a rappresentare il tentativo di ricostruire una verità frammentata; per Giocasta sono state esplorate linee curve e avvolgenti, organizzate in forme circolari che richiamavano sia la dimensione materna sia il tema del destino che ritorna.
 
 [SPERIMENTAZIONE SEGNI CREONTE, SEGNI EDIPO, SEGNI GIOCASTA]
 ![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
@@ -133,12 +133,12 @@ Il progetto consiste in un'installazione scenografica composta da tre trappole d
 L'obiettivo è creare uno spazio scenico dinamico in cui luce, immagini e performer interagiscono costantemente, generando configurazioni visive sempre differenti. Le trappole di luce diventano così un dispositivo capace di modificare la percezione della scena e supportare i temi di trasformazione, rivelazione e ambiguità presenti nella narrazione teatrale.
 
 ### Interazione
-Durante la performance i movimentatori manipolano le strutture nello spazio, modificandone posizione e orientamento. Le proiezioni si adattano alle superfici tessili, frammentandosi, sovrapponendosi e deformandosi in base alla configurazione delle trappole di luce.
+Durante la performance i "movimentatori" manipolano le strutture nello spazio, modificandone posizione e orientamento. Le proiezioni si adattano alle superfici tessili, frammentandosi, sovrapponendosi e deformandosi in base alla configurazione delle trappole di luce.
 I performer diventano parte integrante del sistema visivo, influenzando attraverso il movimento la composizione delle immagini e l'esperienza dello spettatore.
 
 ### Esperienza
 L'esperienza scenica si sviluppa attraverso una continua trasformazione dello spazio. Le trappole di luce vengono introdotte sulla scena come elementi sospesi che definiscono una prima configurazione spaziale. Con l'attivazione delle proiezioni, le superfici tessili iniziano ad accogliere immagini, texture e segni luminosi che ne modificano costantemente l'aspetto.
-Nel corso della performance le strutture vengono spostate, sovrapposte e ricomposte dai movimentatori, generando nuove relazioni tra spazio, luce e immagine. Ogni configurazione produce differenti effetti percettivi e livelli di profondità visiva, trasformando la scenografia in un sistema dinamico e in continua evoluzione.
+Nel corso della performance le strutture vengono spostate, sovrapposte e ricomposte dai "movimentatori", generando nuove relazioni tra spazio, luce e immagine. Ogni configurazione produce differenti effetti percettivi e livelli di profondità visiva, trasformando la scenografia in un sistema dinamico e in continua evoluzione.
 Lo spettatore assiste così a una costante alternanza tra riconoscibilità e astrazione, in cui corpi, ombre e proiezioni convivono nello stesso ambiente. Il dialogo tra elementi fisici e contenuti digitali crea un'esperienza immersiva, rendendo progressivamente più sfumato il confine tra materia, luce e immagine.
 
 ### Funzionalità
@@ -152,9 +152,9 @@ La scenografia è composta da tre trappole di luce di differenti dimensioni, rea
 
 Le forme organiche e irregolari delle trappole di luce richiamano membrane sospese o frammenti in continua trasformazione. A differenza di uno schermo tradizionale, le loro superfici non sono rigide né perfettamente piane, ma presentano curvature e tensioni differenti che modificano costantemente il comportamento della luce e delle immagini proiettate.
 
-Le strutture vengono sostenute e animate direttamente dai movimentatori che durante la performance ne controllano posizione, orientamento e configurazione nello spazio. Attraverso il movimento e la manipolazione degli elementi scenici, i performer modificano continuamente la forma percepita delle trappole di luce, creando assetti sempre differenti. Le strutture possono essere avvicinate, allontanate, sovrapposte o inclinate, dando origine a nuove composizioni spaziali e a superfici di proiezione in costante cambiamento.
+Le strutture vengono sostenute e animate direttamente dai "movimentatori" che durante la performance ne controllano posizione, orientamento e configurazione nello spazio. Attraverso il movimento e la manipolazione degli elementi scenici, i performer modificano continuamente la forma percepita delle trappole di luce, creando assetti sempre differenti. Le strutture possono essere avvicinate, allontanate, sovrapposte o inclinate, dando origine a nuove composizioni spaziali e a superfici di proiezione in costante cambiamento.
 
-Questa dinamica trasforma le trappole di luce in elementi performativi oltre che scenografici. I movimentatori non si limitano infatti a interagire con esse, ma ne diventano parte integrante, contribuendo attivamente alla costruzione dell'immagine scenica. Ogni variazione nella disposizione delle strutture genera nuove relazioni tra luce, corpo e proiezione, producendo configurazioni visive sempre diverse.
+Questa dinamica trasforma le trappole di luce in elementi performativi oltre che scenografici. I "movimentatori" non si limitano infatti a interagire con esse, ma ne diventano parte integrante, contribuendo attivamente alla costruzione dell'immagine scenica. Ogni variazione nella disposizione delle strutture genera nuove relazioni tra luce, corpo e proiezione, producendo configurazioni visive sempre diverse.
 
 Grazie alla loro leggerezza e flessibilità, le trappole di luce permettono quindi di trasformare continuamente lo spazio scenico, creando un ambiente dinamico in cui scenografia e azione performativa diventano un unico sistema espressivo.
 
@@ -188,9 +188,9 @@ Nella scena 8, invece, il disegno si è concentrato sulla ripetizione ossessiva 
 Oltre alle scene direttamente progettate dal gruppo, la componente digitale è stata messa a disposizione dell'intera produzione - contribuendo alla realizzazione degli interventi di live-drawing presenti anche nelle scene 3, 7, 9, 10 e 13.
 
 ### Risultati
-L'installazione "Trappole di luce" ha dimostrato come l'integrazione tra strutture fisiche e disegno dal vivo possa amplificare significativamente l'impatto drammaturgico di un'opera classica. Dal punto di vista materico, la Lycra ha risposto in modo eccellente alle esigenze tecniche: attraverso la retroproiezione, il tessuto ha trattenuto la luce in modo ottimale, restituendo immagini con un'ottima definizione. Al contempo, la conformazione delle strutture ha garantito la presenza in scena dei movimentatori, sebbene il mantenimento in sospensione dei supporti abbia richiesto loro un notevole sforzo fisico nel corso della performance.
+L'installazione "Trappole di luce" ha dimostrato come l'integrazione tra strutture fisiche e disegno dal vivo possa amplificare significativamente l'impatto drammaturgico di un'opera classica. Dal punto di vista materico, la Lycra ha risposto in modo eccellente alle esigenze tecniche: attraverso la retroproiezione, il tessuto ha trattenuto la luce in modo ottimale, restituendo immagini con un'ottima definizione. Al contempo, la conformazione delle strutture ha garantito la presenza in scena dei "movimentatori", sebbene il mantenimento in sospensione dei supporti abbia richiesto loro un notevole sforzo fisico nel corso della performance.
 
-Dal punto di vista visivo e narrativo, la differenziazione del linguaggio grafico sviluppata in fase di prototipazione si è confermata estremamente efficace sul palco. I codici visivi assegnati ai singoli personaggi sono risultati chiaramente leggibili per il pubblico, riuscendo a tradurre con successo le dinamiche di svelamento e le tensioni psicologiche insite nella tragedia. Particolarmente d'impatto è risultata la scena 8, in cui l'avvicinamento fisico delle vele ha generato un'unica grande tela dinamica. In questo frangente, la gestione spaziale da parte dei movimentatori è stata cruciale: è stato infatti necessario gestire i movimenti con precisione per evitare la sovrapposizione dei tessuti, scongiurando così la creazione di ombre reciproche che avrebbero compromesso la pulizia visiva dell'immagine.
+Dal punto di vista visivo e narrativo, la differenziazione del linguaggio grafico sviluppata in fase di prototipazione si è confermata estremamente efficace sul palco. I codici visivi assegnati ai singoli personaggi sono risultati chiaramente leggibili per il pubblico, riuscendo a tradurre con successo le dinamiche di svelamento e le tensioni psicologiche insite nella tragedia. Particolarmente d'impatto è risultata la scena 8, in cui l'avvicinamento fisico delle vele ha generato un'unica grande tela dinamica. In questo frangente, la gestione spaziale da parte dei "movimentatori" è stata cruciale: è stato infatti necessario gestire i movimenti con precisione per evitare la sovrapposizione dei tessuti, scongiurando così la creazione di ombre reciproche che avrebbero compromesso la pulizia visiva dell'immagine.
 
 
 -------
@@ -203,9 +203,10 @@ Dal punto di vista visivo e narrativo, la differenziazione del linguaggio grafic
 
 Il progetto ha permesso di esplorare il rapporto tra scenografia, luce e immagine digitale attraverso un sistema performativo capace di trasformare continuamente lo spazio scenico. Le trappole di luce si sono dimostrate strumenti efficaci per creare configurazioni visive mutevoli e per favorire l'interazione tra performer, proiezioni e pubblico.
 
-Durante la fase di sperimentazione sono emerse alcune criticità legate principalmente alla gestione fisica delle strutture. I movimentatori, dovendo sostenere le trappole di luce per periodi prolungati, sono soggetti a un progressivo affaticamento. 
+Durante la fase di sperimentazione sono emerse alcune criticità legate principalmente alla gestione fisica delle strutture. I "movimentatori", dovendo sostenere le trappole di luce per periodi prolungati, sono soggetti a un progressivo affaticamento. 
 Con un tempo di sviluppo maggiore sarebbe stato possibile progettare delle impugnature integrate nel perimetro delle strutture, migliorandone l'ergonomia e facilitandone la movimentazione durante la performance. Un ulteriore sviluppo avrebbe riguardato l'integrazione di elementi sonori all'interno delle trappole di luce, ispirati al funzionamento dei tamburelli, attraverso l'inserimento di piccoli componenti lungo il perimetro capaci di produrre suoni durante il movimento. Questa soluzione avrebbe arricchito l'esperienza performativa aggiungendo una dimensione sonora direttamente collegata all'azione scenica.
-Dal punto di vista strutturale, sarebbe stato inoltre interessante sviluppare supporti autoportanti dedicati a ciascuna trappola di luce, così da consentirne l'utilizzo anche in assenza dei movimentatori. Parallelamente, si sarebbe potuta progettare una struttura unica capace di sostenere contemporaneamente tutti e tre gli elementi, offrendo nuove possibilità compositive e facilitando l'allestimento della scena.
+
+Dal punto di vista strutturale, sarebbe stato inoltre interessante sviluppare supporti autoportanti dedicati a ciascuna trappola di luce, così da consentirne l'utilizzo anche in assenza dei "movimentatori". Parallelamente, si sarebbe potuta progettare una struttura unica capace di sostenere contemporaneamente tutti e tre gli elementi, offrendo nuove possibilità compositive e facilitando l'allestimento della scena.
 
 Nonostante queste criticità, il progetto ha dimostrato come elementi scenografici semplici e leggeri possano diventare dispositivi performativi complessi, capaci di generare un dialogo dinamico tra corpo, luce, immagine e spazio. Le possibili evoluzioni individuate rappresentano interessanti direzioni future per ampliare ulteriormente le potenzialità espressive e interattive del sistema.
 
@@ -236,6 +237,5 @@ Nonostante queste criticità, il progetto ha dimostrato come elementi scenografi
 -------
 
 ## Note
-1. Movimentatori, 
-2. Tagtool
-// 3. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. //
+1. "Movimentatori", 
+2. Tagtool Pro, 
