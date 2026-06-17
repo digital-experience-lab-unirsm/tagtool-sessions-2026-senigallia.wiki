@@ -1,4 +1,4 @@
-## Trappole di luce - veli
+## Trappole di luce - Gruppo Veli
 
 ### Abstract 
 "Trappole di luce" è un'installazione scenografica per l’Edipo Re Tiranno al Teatro di Senigallia. Il sistema consta di tre vele: strutture organiche e leggere in filo di ferro e tessuto elastico, animate direttamente dai "movimentatori" (performer). Superando il concetto di schermo tradizionale, queste membrane frammentano le proiezioni digitali generate dal vivo. La continua interazione tra corpi, luce e disegno digitale esplicita il concetto di svelamento della verità propri della tragedia, traducendo visivamente le tensioni interiori dei personaggi in un'esperienza immersiva per lo spettatore.  
@@ -14,7 +14,7 @@ Giulia Rutigliani (@[GiuliaRutigliani](https://github.com/GiuliaRutigliani)), Al
 
 
 
-### Immagine di copertina (narra il concept)
+### Immagine di copertina
 ![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
 — didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
 
@@ -36,7 +36,7 @@ Le prime riflessioni progettuali hanno portato all'elaborazione di un concept ba
 Nel corso delle revisioni con il docente, l'attenzione si è progressivamente concentrata sul concetto di svelamento, riconosciuto come il nucleo concettuale più significativo dell'intera ricerca. Per approfondire questa direzione è stato realizzato un primo Lotus Blossom, che ha consentito di esplorare temi legati alla dimensione fisica dello spazio, alla presenza scenica, all'arte povera, al dietro le quinte, alla catarsi, al sipario e alla trasparenza. Successivamente è stato sviluppato un secondo Lotus Blossom a partire dalle riflessioni condivise con docente e attori - organizzato attorno ai temi di attori, mood, testo, suono, invisibile, tecnologia, spazio/scenografia e fisico/movimento.
 
 [INSERIRE I 2 LOTUS BLOSSOM]
-![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
+<img width="1980" height="1270" alt="Gruppo VELI - Experience Design Lab-3" src="https://github.com/user-attachments/assets/0411d9c2-44c8-4f07-80b4-728b78950a7d" />
 — didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
 
 L'approfondimento condotto attraverso questi strumenti di progettazione ha fatto emergere il concetto di velo come elemento centrale della ricerca. Il velo è stato interpretato sia come dispositivo scenografico sia come metafora della conoscenza, trovando un importante riferimento teorico nel concetto del Velo di Maya di Schopenhauer.
@@ -112,7 +112,7 @@ Questa fase di sperimentazione ha costituito un passaggio fondamentale per la de
 
 -------
 
-## Il progetto finale Morte Oro: tagtool-sessions-2025-senigallia
+## Il progetto finale: Trappole di Luce
 
 ### Introduzione
 Il progetto consiste in un'installazione scenografica composta da tre trappole di luce: strutture leggere realizzate in tessuto elastico e filo di ferro che funzionano contemporaneamente come elementi scenici e superfici di proiezione.
