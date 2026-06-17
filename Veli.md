@@ -29,9 +29,10 @@ Il processo è iniziato con un'analisi approfondita del testo, dalla quale è st
 
 Le prime riflessioni progettuali hanno portato all'elaborazione di un concept basato sul tema della soglia e della rivelazione. Partendo dal paradosso centrale dell'opera - secondo cui “chi vede è in realtà cieco alla verità, mentre chi è cieco è in grado di riconoscerla” - è stata immaginata la presenza di un monolite al centro della scena, accompagnato da veli sospesi o drappeggi. Il monolite rappresentava una soglia simbolica che accompagna le trasformazioni del protagonista, mentre i veli si configuravano come elementi in grado di nascondere e progressivamente rivelare la verità.
 
-[PRIMI BOZZETTI]
-![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
-— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
+
+https://github.com/user-attachments/assets/97841616-2d8a-410a-b3d1-a7715be795ac
+
+— _Bozzetti delle prime proposte di intervento per le scene dell'opera realizzate con Gemini (AI), fase divergente_
 
 Nel corso delle revisioni con il docente, l'attenzione si è progressivamente concentrata sul concetto di svelamento, riconosciuto come il nucleo concettuale più significativo dell'intera ricerca. Per approfondire questa direzione è stato realizzato un primo Lotus Blossom, che ha consentito di esplorare temi legati alla dimensione fisica dello spazio, alla presenza scenica, all'arte povera, al dietro le quinte, alla catarsi, al sipario e alla trasparenza. Successivamente è stato sviluppato un secondo Lotus Blossom a partire dalle riflessioni condivise con docente e attori - organizzato attorno ai temi di attori, mood, testo, suono, invisibile, tecnologia, spazio/scenografia e fisico/movimento.
 
