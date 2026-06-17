@@ -1,13 +1,13 @@
-## Titolo intervento
+## Trappole di luce - veli
 
-### Abstract (tra 400 e 600 caratteri, spazi compresi, note tra parentesi quadre)
-Lorem ipsum[1] dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna[2], vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
+### Abstract 
+"Trappole di luce" è un'installazione scenografica per l’Edipo Re Tiranno al Teatro di Senigallia. Il sistema consta di tre vele: strutture organiche e leggere in filo di ferro e tessuto elastico, animate direttamente dai performer. Superando il concetto di schermo tradizionale, queste membrane frammentano le proiezioni digitali generate dal vivo. La continua interazione tra corpi, luce e disegno digitale esplicita il concetto di svelamento della verità propri della tragedia, traducendo visivamente le tensioni interiori dei personaggi in un'esperienza immersiva per lo spettatore.  
 
 ### Parole chiave (tra 2 e 5)
-`Lorem`, `Ipsum`, `Lorem ipsum`, `Lorem`
+`Svelamento`, `Tensione`, `Dinamismo`, `Frattura/`
 
 ### Crediti
-Nome Cognome (@[nickname GitHub](#url)), Nome Cognome (@[nickname GitHub](#url)), Nome Cognome (@[nickname GitHub](#url)), Nome Cognome (@[nickname GitHub](#url))
+Giulia Rutigliani (@[nickname GitHub](#url)), Nome Cognome (@[nickname GitHub](#url)), Nome Cognome (@[nickname GitHub](#url)), Nome Cognome (@[nickname GitHub](#url))
 
 ### Icona dell'intervento (simboleggia il concept)
 ![Icon example](https://media3.giphy.com/media/26ufhUp00gyiOwdig/giphy.gif?cid=ecf05e473pnknnbvek77wa4qcdmhaccef8dws21wrfftrfaj&rid=giphy.gif&ct=g)
