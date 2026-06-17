@@ -10,7 +10,7 @@ Il progetto interpreta il tema dei motivi come l’insieme di schemi culturali, 
 `Tagtool`, `TouchDesigner`, `Ripetizioni`, `Ciclicità`, `Simbolismo`
 
 ### Crediti
-Laura Pesenti (@[LP-ui](https://github.com/laurapesenti)), Camilla Pozzi (@[camillapozzi](https://github.com/camillapozzi)), Sofia Maggiani (@[maggiansss](https://github.com/maggiansss))
+Laura Pesenti (@[laurapesenti](https://github.com/laurapesenti)), Camilla Pozzi (@[camillapozzi](https://github.com/camillapozzi)), Sofia Maggiani (@[maggiansss](https://github.com/maggiansss))
 
 
 ### Immagine di copertina (narra il concept_cladni)
