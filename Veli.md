@@ -171,7 +171,7 @@ Per la componente digitale è stato utilizzato Tagtool Pro (versione per iPad), 
 
 Una delle principali criticità affrontate riguardava l'assenza di una mappatura fissa delle superfici di proiezione. Poiché le vele erano sostenute dai “movimentatori” e soggette a continui spostamenti e variazioni di tensione, una mappatura tradizionale sarebbe risultata inefficace. Per questo motivo è stata utilizzata la funzione AIM di Tagtool, che permette di individuare in tempo reale la posizione corretta del segno proiettato. Questo accorgimento ha consentito di mantenere il disegno all'interno delle superfici tessili, evitando dispersioni luminose e garantendo la sicurezza visiva del pubblico.
 
-Questa limitazione tecnica si è trasformata in una risorsa espressiva: il continuo aggiustamento del segno durante il disegno ha generato effetti visivi dinamici e imprevedibili che hanno contribuito a rafforzare il senso di instabilità e tensione emotiva presente nell'opera. La presenza simultanea di tre “tagtoolers” ha inoltre favorito la sovrapposizione e il confronto tra segni differenti, generando composizioni in continua evoluzione.
+Questa limitazione tecnica si è trasformata in una risorsa espressiva: il continuo aggiustamento del segno durante il disegno ha generato effetti visivi dinamici e imprevedibili che hanno contribuito a rafforzare il senso di instabilità e tensione emotiva presente nell'opera. La presenza simultanea di tre “tagtoolers”[4] ha inoltre favorito la sovrapposizione e il confronto tra segni differenti, generando composizioni in continua evoluzione.
 
 [LIVE PERFORMANCE - AIM INIZIALE SCENA 6]
 ![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
@@ -243,4 +243,5 @@ Nonostante queste criticità, il progetto ha dimostrato come elementi scenografi
 ## Note
 1. Edipo Re Tiranno, 
 2. "Movimentatori", 
-3. Tagtool Pro, 
+3. Tagtool Pro,
+4. “Tagtoolers”,
