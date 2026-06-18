@@ -47,11 +47,11 @@ L'approfondimento condotto attraverso questi strumenti di progettazione ha fatto
 
 Parallelamente sono state sviluppate due moodboard di ricerca. La prima era finalizzata all'analisi di riferimenti scenografici esistenti e all'approfondimento del rapporto tra luce, corpo e spazio, con particolare attenzione al tema del drappeggio e ai contributi teorici dello scenografo Adolphe Appia. La seconda, costruita a partire da materiali raccolti collettivamente, ha permesso di individuare alcuni nuclei visivi ricorrenti, tra cui fili, reticoli, rapporto uomo-spazio, luce come architettura e dialogo tra luci e ombre.
 
-<img width="934" height="655" alt="Prima Moodboard fase divergente - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/1c8e4e90-8f0b-43e1-bc28-f7881b32de2e" />
+<img width="850" height="600" alt="Prima Moodboard fase divergente - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/1c8e4e90-8f0b-43e1-bc28-f7881b32de2e" />
 
 — _Prima Moodboard realizzata su Figma, fase divergente_
 
-<img width="928" height="642" alt="Seconda Moodboard fase divergente - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/86255606-0bba-4f21-aa72-3145b86e226d" />
+<img width="850" height="500" alt="Seconda Moodboard fase divergente - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/86255606-0bba-4f21-aa72-3145b86e226d" />
 
 — _Seconda Moodboard realizzata su Figma, fase divergente_
 
@@ -62,7 +62,7 @@ La fase convergente ha avuto l'obiettivo di tradurre gli esiti della ricerca pre
 
 La ricerca si è concentrata inizialmente sull'individuazione di riferimenti visivi utili alla definizione della componente fisica dell'intervento. Tra le principali fonti di ispirazione sono emerse le strutture delle reti da pesca indonesiane, caratterizzate da leggerezza e tensione spaziale, i ventagli impiegati nel teatro orientale e, soprattutto, le opere dell'artista Ernesto Neto. Le sue installazioni scultoree, capaci di occupare lo spazio attraverso membrane tessili sospese e autoportanti, hanno rappresentato un riferimento significativo per immaginare una struttura scenica leggera e al tempo stesso capace di definire uno spazio narrativo.
 
-<img width="1329" height="560" alt="Moodboard riferimenti visivi citati - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/956254b2-40dc-4d80-8cc3-6a957929946c" />
+<img width="850" height="400" alt="Moodboard riferimenti visivi citati - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/956254b2-40dc-4d80-8cc3-6a957929946c" />
 
 — _Moodboard realizzata su Figma, riferimenti visivi citati_
 
@@ -70,7 +70,7 @@ Parallelamente è stata esplorata la possibilità di introdurre una componente d
 
 Per approfondire questa direzione sono state realizzate diverse moodboard dedicate allo studio delle proiezioni e dei possibili effetti visivi. La ricerca ha riguardato sia l'utilizzo della luce come elemento espressivo autonomo sia l'impiego di contenuti grafici e visuali in grado di amplificare la componente emotiva della narrazione. Attraverso queste esplorazioni è emersa con maggiore chiarezza l'idea dei veli come “trappole di luce”: strutture capaci non solo di catturare e modellare la luce nello spazio scenico, ma anche di rendere visibili emozioni, tensioni e stati interiori altrimenti invisibili.
 
-<img width="1099" height="679" alt="Moodboard materiali e forme vele - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/461db13e-47cc-493e-9382-1bed24d613ed" />
+<img width="850" height="500" alt="Moodboard materiali e forme vele - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/461db13e-47cc-493e-9382-1bed24d613ed" />
 
 — _Moodboard realizzata su Figma, riferimenti visivi per materiali e forme delle vele_
 
@@ -100,13 +100,13 @@ Di pari passo allo sviluppo delle "trappole di luce", il gruppo ha avviato una r
 
 La ricerca è stata avviata attraverso la costruzione di una moodboard visiva dedicata all'analisi del segno grafico e delle sue potenzialità espressive. Tra i principali riferimenti raccolti figuravano elementi della grafica tradizionale africana, caratterizzata dall'utilizzo di linee, curve e simboli essenziali, spesso costruiti attraverso forti contrasti tra fondo e segno. Si approfondiva inoltre il tema dell'espressività della linea, analizzando come differenti tipologie di segni possano evocare sensazioni, emozioni e significati diversi.
 
-<img width="1399" height="629" alt="Moodboard segni grafici parte 1 - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/0de57109-2a71-48d5-801c-4dbe0b4bafd4" />
+<img width="850" height="400" alt="Moodboard segni grafici parte 1 - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/0de57109-2a71-48d5-801c-4dbe0b4bafd4" />
 
 — _Moodboard realizzata su Figma, ricerca segni e simboli grafici prima parte_
 
 Questo percorso ha portato all'individuazione di alcuni riferimenti artistici fondamentali per lo sviluppo del progetto. In particolare, le ricerche di Jackson Pollock, Osvaldo Cavandoli e soprattutto Wassily Kandinsky hanno contribuito alla definizione delle prime sperimentazioni. Il testo teorico Punto, linea, superficie di Kandinsky si è rivelato particolarmente significativo, poiché interpreta il segno grafico come un elemento dotato di una propria forza espressiva e narrativa. Questa prospettiva ha offerto una base teorica utile per associare specifiche qualità visive a stati emotivi e caratteristiche dei personaggi.
 
-<img width="860" height="689" alt="Moodboard segni grafici parte 2 - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/4cb54359-b8f6-4255-9819-abee8d2349c6" />
+<img width="850" height="650" alt="Moodboard segni grafici parte 2 - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/4cb54359-b8f6-4255-9819-abee8d2349c6" />
 
 — _Moodboard realizzata su Figma, ricerca segni e simboli grafici seconda parte_
 
@@ -165,31 +165,39 @@ Grazie alla loro leggerezza e flessibilità, le trappole di luce permettono quin
 COMPONENTE DIGITALE:
 Per la componente digitale è stato utilizzato Tagtool Pro (versione per iPad), strumento che ha consentito la realizzazione di disegni e animazioni dal vivo successivamente retroproiettati sulle superfici tessili. La scelta della retroproiezione ha permesso di integrare il linguaggio grafico direttamente all'interno delle "trappole di luce", trasformandole in superfici narrative capaci di visualizzare emozioni, tensioni e processi di svelamento.
 
-[TAGTOOL PRO SCHERMATE]
-![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
-— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
-
 Una delle principali criticità affrontate riguardava l'assenza di una mappatura fissa delle superfici di proiezione. Poiché le vele erano sostenute dai “movimentatori” e soggette a continui spostamenti e variazioni di tensione, una mappatura tradizionale sarebbe risultata inefficace. Per questo motivo è stata utilizzata la funzione AIM di Tagtool, che permette di individuare in tempo reale la posizione corretta del segno proiettato. Questo accorgimento ha consentito di mantenere il disegno all'interno delle superfici tessili, evitando dispersioni luminose e garantendo la sicurezza visiva del pubblico.
 
 Questa limitazione tecnica si è trasformata in una risorsa espressiva: il continuo aggiustamento del segno durante il disegno ha generato effetti visivi dinamici e imprevedibili che hanno contribuito a rafforzare il senso di instabilità e tensione emotiva presente nell'opera. La presenza simultanea di tre “tagtoolers”[4] ha inoltre favorito la sovrapposizione e il confronto tra segni differenti, generando composizioni in continua evoluzione.
 
-https://vimeo.com/1202412910?fl=tl&fe=ec
+<img width="1200" height="600" alt="Screenshot 2026-06-18 alle 10 51 19" src="https://github.com/user-attachments/assets/9c13ce98-f516-4f7c-bdf0-856a0d2f9ffc" />
 
-— _Funzione AIM applicata alla scena 6, video delle prove_
+Link al video su Vimeo: https://vimeo.com/1202412910
+
+— _Funzione AIM Tagtool applicata alla prima parte della scena 6, foto e video delle prove_
 
 Nella scena 6 sono stati utilizzati linguaggi grafici distinti per ciascuna vela, derivati dalle precedenti sperimentazioni: linee verticali ravvicinate per Creonte, segni a raggiera organizzati in anelli concentrici per Edipo e movimenti circolari per Giocasta.
 
-[LIVE PERFORMANCE - SCENA 6 VELE]
-![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
-— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
+<img width="1200" height="600" alt="Screenshot 2026-06-18 alle 11 10 47" src="https://github.com/user-attachments/assets/31104336-6ed2-45e4-8131-502b067bc64c" />
+
+Link al video su Vimeo: https://vimeo.com/1202412962
+
+— _Tagtool applicato alla seconda parte della scena 6, foto e video delle prove_
 
 Nella scena 8, invece, il disegno si è concentrato sulla ripetizione ossessiva del motivo dell'occhio - simbolo della rivelazione e dello svelamento dell'identità del protagonista. La vicinanza delle tre “trappole di luce” ha inoltre permesso di costruire una composizione unitaria, all'interno della quale un'animazione circolare tremolante evocava la forma di una pupilla. L'effetto ricercato era quello di un grande occhio collettivo che osserva la scena e accompagna il momento culminante della presa di coscienza di Edipo. 
 
-[LIVE PERFORMANCE - SCENA 8 VELE]
-![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
-— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
+<img width="1200" height="600" alt="Screenshot 2026-06-18 alle 11 11 57" src="https://github.com/user-attachments/assets/4c0c5090-a267-4670-9dbd-ddff569fbb69" />
+
+Link al video su Vimeo: https://vimeo.com/1202412977
+
+— _Tagtool applicato alla scena 8, foto e video delle prove_
 
 Oltre alle scene direttamente progettate dal gruppo, la componente digitale è stata messa a disposizione dell'intera produzione - contribuendo alla realizzazione degli interventi di live-drawing presenti anche nelle scene 3, 7, 9, 10 e 13.
+
+<img width="1200" height="600" alt="Screenshot 2026-06-18 alle 11 13 10" src="https://github.com/user-attachments/assets/9e903288-1fbe-4129-bbac-0f59f6cf0654" />
+
+Link al video su Vimeo: https://vimeo.com/1202412989
+
+— _Tagtoolers scena 13, foto e video delle prove_
 
 ### Risultati
 L'installazione "Trappole di luce" ha dimostrato come l'integrazione tra strutture fisiche e disegno dal vivo possa amplificare significativamente l'impatto drammaturgico di un'opera classica. Dal punto di vista materico, la Lycra ha risposto in modo eccellente alle esigenze tecniche: attraverso la retroproiezione, il tessuto ha trattenuto la luce in modo ottimale, restituendo immagini con un'ottima definizione. Al contempo, la conformazione delle strutture ha garantito la presenza in scena dei "movimentatori", sebbene il mantenimento in sospensione dei supporti abbia richiesto loro un notevole sforzo fisico nel corso della performance.
