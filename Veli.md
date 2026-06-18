@@ -173,9 +173,9 @@ Una delle principali criticità affrontate riguardava l'assenza di una mappatura
 
 Questa limitazione tecnica si è trasformata in una risorsa espressiva: il continuo aggiustamento del segno durante il disegno ha generato effetti visivi dinamici e imprevedibili che hanno contribuito a rafforzare il senso di instabilità e tensione emotiva presente nell'opera. La presenza simultanea di tre “tagtoolers”[4] ha inoltre favorito la sovrapposizione e il confronto tra segni differenti, generando composizioni in continua evoluzione.
 
-[LIVE PERFORMANCE - AIM INIZIALE SCENA 6]
-![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
-— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
+https://vimeo.com/1202412910?fl=tl&fe=ec
+
+— _Funzione AIM applicata alla scena 6, video delle prove_
 
 Nella scena 6 sono stati utilizzati linguaggi grafici distinti per ciascuna vela, derivati dalle precedenti sperimentazioni: linee verticali ravvicinate per Creonte, segni a raggiera organizzati in anelli concentrici per Edipo e movimenti circolari per Giocasta.
 
