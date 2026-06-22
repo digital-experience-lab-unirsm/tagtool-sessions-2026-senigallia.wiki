@@ -89,13 +89,13 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 # Foto e video
 
 ### Prove preliminari
-<table style="border-collapse: collapse;">
+<table>
   <tr>
-    <td style="padding: 0; border: none;">
-      <img src="https://urlz.li/4e3d6497" width="100%" style="display: block; border: 0; padding: 0; margin: 0;"> <!-- _DSF4414.jpg -->
+    <td style="padding: 0;">
+      <img src="https://urlz.li/4e3d6497" width="100%"> <!-- _DSF4414.jpg -->
     </td>
-    <td style="padding: 0; border: none;">
-      <img src="https://urlz.li/a6812812" width="100%" style="display: block; border: 0; padding: 0; margin: 0;"> <!-- DSCF0269.jpg -->
+    <td style="padding: 0;">
+      <img src="https://urlz.li/a6812812" width="100%"> <!-- DSCF0269.jpg -->
     </td>
   </tr>
 </table>
