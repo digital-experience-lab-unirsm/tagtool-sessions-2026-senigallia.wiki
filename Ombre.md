@@ -1,7 +1,6 @@
 # Verità Opaca
 
-![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
-— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
+![Cover image](https://urlz.li/567b5e8e)
 
 <table>
   <tr>
@@ -14,7 +13,7 @@
   </tr>
 </table>
 
-###`frammentazione`, `inversione`, `mistica`, `distorsione`, `ombre`
+`frammentazione`, `inversione`, `mistica`, `distorsione`, `ombre`
 
 ### Crediti
 Miriana Briscese (@[mirianabriscese](#url)), Pierfrancesco Manfrin (@[Pierfrancesco Manfrin](https://github.com/manfriii)), Lorenzo Schillaci (@[SchillaciLorenzo](#url)), Gianmatteo Zerbini Marenzi (@[gianmatteozerbini](#url))
