@@ -146,7 +146,10 @@ Continuing with this work, I have developed a new augmented shadow device. The d
 ![alt](https://urlz.li/901efedc)
 ![alt](https://urlz.li/a60a25f5)
 
-## Prototipazione 
+## Prototipazione
+<table>
+<tr>
+<td>
 Fase Esecutiva: Sviluppo Morfologico
 Definito il concept generale, la fase esecutiva si è concentrata sullo studio pratico e sulla realizzazione delle sagome. Il gruppo ha sviluppato diverse tipologie di forme, progettate per integrarsi organicamente all'interno delle scene.
 Durante lo sviluppo, l'intero processo di design è stato rigorosamente vincolato a due direttive progettuali fondamentali per la corretta fruizione dello spettacolo:
@@ -158,6 +161,9 @@ Nel pieno rispetto di questi parametri, la progettazione visiva si è articolata
 * **Macerie**: Sagome che si intersecano tra loro creando scheletri di strutture non lineari, visivamente riconducibili a dei ruderi in rovina.
 * **Forme composte e libere**: Geometrie spigolose e astratte, prive di un significato apparente, progettate per lasciare spazio alla libera interpretazione dello spettatore durante il momento della proiezione.
 * **Forme mutabili:** Strutture visive dinamiche, capaci di trasformarsi in scena. Questa categoria comprende elementi architettonici (come archi e scenari cittadini) che mutano svelando figure umanoidi, affiancati a sagome che evocano ambienti boschivi e naturalistici.
+</td>
+</tr>
+</table>
 
 <img width="430" height="auto" src="https://urlz.li/bc33a158" />
 <img width="430" height="auto" src="https://urlz.li/8f811e0e" />
