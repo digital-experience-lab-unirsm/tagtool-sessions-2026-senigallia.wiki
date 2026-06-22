@@ -135,52 +135,16 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 <img width="290" height="auto" src="https://urlz.li/a6812812" />
 <img width="290" height="auto" src="https://urlz.li/501fcd7f" />
 
-<table style="margin: 0; padding: 0; border-collapse: collapse;">
-  <tr>
-    <td style="padding: 0;">
-      <img src="https://urlz.li/4e3d6497" width="100%" style="border-color: transparent;"> <!-- _DSF4414.jpg -->
-    </td>
-    <td style="padding: 0;">
-      <img src="https://urlz.li/a6812812" width="100%" style="border-color: transparent;"> <!-- DSCF0269.jpg -->
-    </td>
-    <td style="padding: 0;">
-      <img src="https://urlz.li/501fcd7f" width="100%" style="border-color: transparent;"> <!-- DSCF0276.jpg -->
-    </td>
-  </tr>
+<img width="290" height="auto" src="https://urlz.li/dc1b5149" />
+<img width="290" height="auto" src="https://urlz.li/c78d53ab" />
+<img width="290" height="auto" src="https://urlz.li/9b0306da" />
 
-  <tr>
-    <td style="padding: 0;">
-      <img src="https://urlz.li/dc1b5149" width="100%" style="border-color: transparent;"> <!-- DSCF0359.jpg -->
-    </td>
-    <td style="padding: 0;">
-      <img src="https://urlz.li/c78d53ab" width="100%" style="border-color: transparent;"> <!-- DSCF0364.jpg -->
-    </td>
-    <td style="padding: 0;">
-      <img src="https://urlz.li/9b0306da" width="100%" style="border-color: transparent;"> <!-- DSCF0379.jpg -->
-    </td>
-  </tr>
+<img width="290" height="auto" src="https://urlz.li/5ee17b6d" />
+<img width="290" height="auto" src="https://urlz.li/c6c3c86d" />
+<img width="290" height="auto" src="https://urlz.li/fdbc296e" />
 
-  <tr>
-    <td style="padding: 0;">
-      <img src="https://urlz.li/5ee17b6d" width="100%" style="border-color: transparent;"> <!-- DSCF0437.jpg -->
-    </td>
-    <td style="padding: 0;">
-      <img src="https://urlz.li/c6c3c86d" width="100%" style="border-color: transparent;"> <!-- DSCF0451.jpg -->
-    </td>
-    <td style="padding: 0;">
-      <img src="https://urlz.li/fdbc296e" width="100%" style="border-color: transparent;"> <!-- DSCF0459.jpg -->
-    </td>
-  </tr>
-
-  <tr>
-    <td style="padding: 0;">
-      <img src="https://urlz.li/a54d33b1" width="100%" style="border-color: transparent;"> <!-- DSCF0766.jpg -->
-    </td>
-    <td style="padding: 0;">
-      <img src="https://urlz.li/69546b53" width="100%" style="border-color: transparent;"> <!-- DSCF0451.jpg -->
-    </td>
-  </tr>
-</table>
+<img width="290" height="auto" src="https://urlz.li/a54d33b1" />
+<img width="290" height="auto" src="https://urlz.li/69546b53" />
 
 ### Spettacolo finale
 <table style="margin: 0; padding: 0; border-collapse: collapse;">
