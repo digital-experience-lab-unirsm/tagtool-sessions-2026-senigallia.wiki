@@ -20,13 +20,10 @@
 </table>
 
 #### A cura di:
-Miriana Briscese (@[mirianabriscese](#url))
-
-Pierfrancesco Manfrin (@[Pierfrancesco Manfrin](https://github.com/manfriii))
-
-Lorenzo Schillaci (@[SchillaciLorenzo](#url))
-
-Gianmatteo Zerbini Marenzi (@[gianmatteozerbini](#url))
+`Miriana Briscese (@[mirianabriscese](#url))`
+`Pierfrancesco Manfrin (@[Pierfrancesco Manfrin](https://github.com/manfriii))`
+`Lorenzo Schillaci (@[SchillaciLorenzo](#url))`
+`Gianmatteo Zerbini Marenzi (@[gianmatteozerbini](#url))`
 
 -------
 
