@@ -108,9 +108,9 @@ Nella Scena 11, assistiamo alla sintesi totale e al climax visivo (potenzialment
 
 
 
-<img width="250" height="250" alt="Screenshot 2026-05-23 at 14 36 27" src="https://github.com/user-attachments/assets/54470f71-cbf3-4bfa-8b2e-45fc84cf5532" />
-<img width="250" height="250" alt="Screenshot 2026-05-23 at 14 35 48" src="https://github.com/user-attachments/assets/cf20cddb-5679-4fa1-ae93-156f8a982df9" />
-<img width="250" height="250" alt="Screenshot 2026-05-23 at 14 36 52" src="https://github.com/user-attachments/assets/fbed2c10-e78c-4377-ad57-77efa2e586cc" />
+<img width="255" height="255" alt="Screenshot 2026-05-23 at 14 36 27" src="https://github.com/user-attachments/assets/54470f71-cbf3-4bfa-8b2e-45fc84cf5532" />
+<img width="255" height="255" alt="Screenshot 2026-05-23 at 14 35 48" src="https://github.com/user-attachments/assets/cf20cddb-5679-4fa1-ae93-156f8a982df9" />
+<img width="255" height="255" alt="Screenshot 2026-05-23 at 14 36 52" src="https://github.com/user-attachments/assets/fbed2c10-e78c-4377-ad57-77efa2e586cc" />
 
 
 
