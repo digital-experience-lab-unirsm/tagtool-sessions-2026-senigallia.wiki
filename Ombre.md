@@ -171,7 +171,7 @@ Nel pieno rispetto di questi parametri, la progettazione visiva si è articolata
 <img width="430" height="auto" src="https://urlz.li/6516dc97" />
 <img width="430" height="auto" src="https://urlz.li/c08b28d4" /> <blockquote><em>Prove sagome in piccola scala</em></blockquote>
 
-### Prototipazione e Dimensionamento
+### Dimensionamento
 Definita la morfologia, il passo successivo è stato determinare il dimensionamento fisico degli elementi scenici. I primi prototipi sono stati realizzati utilizzando del cartoncino di recupero, impostando un'altezza standard iniziale di circa un metro.
 L'idea preliminare prevedeva lo sviluppo di tre varianti per ogni sagoma. Tuttavia, effettuando i primi test pratici di proiezione tramite delle torce, il gruppo ha ricalibrato l'approccio: la grandezza degli oggetti non poteva essere standardizzata, ma doveva adattarsi alla specifica geometria della forma.
 Di conseguenza, le dimensioni finali degli elementi sono risultate eterogenee, con altezze variabili tra i 50 cm, 70 cm e 1 metro. Il dimensionamento definitivo è stato dettato unicamente dalla resa visiva di ciascun oggetto e dalla sua interazione ottica con la fonte luminosa.
@@ -179,9 +179,17 @@ Di conseguenza, le dimensioni finali degli elementi sono risultate eterogenee, c
 ![alt](https://urlz.li/1b4b1717)
 
 ## Collaborazione tra gruppi: Integrazione dei Pattern
-La fase di sviluppo si è arricchita grazie a una collaborazione mirata con il gruppo di lavoro "Pattern". L'obiettivo iniziale prevedeva l'integrazione diretta dei motivi grafici sviluppati da questo team all'interno delle sagome principali. Tuttavia, a fronte di specifici vincoli tecnici emersi in fase di test, l'approccio è stato ricalibrato verso la produzione di moduli fisici indipendenti, concepiti come vere e proprie mattonelle in cartonlegno. I pattern selezionati sono stati rielaborati e ottimizzati digitalmente per permetterne la lavorazione tramite taglio laser, tecnica necessaria per garantire un intaglio netto e preciso delle geometrie sul supporto rigido. L'impiego scenico di queste mattonelle ha trovato la sua massima espressione durante i momenti del coro: le strutture venivano manipolate e ruotate dinamicamente davanti alla sorgente luminosa per creare trame visive in movimento. In questo specifico frangente, il gruppo ha scelto di non nascondere l'interazione fisica, lasciando volutamente visibile l'ombra della mano dell'operatore in proiezione. Questo espediente visivo è stato adottato con un chiaro intento drammaturgico: svelare al pubblico la componente materica della performance e rivendicare la natura profondamente artigianale e manuale che ha caratterizzato l'intero lavoro scenografico.
+<table>
+  <tr>
+    <td style="padding: 10px;">
+      <img src="https://urlz.li/ed398d82" width="3000">
+    </td>
+    <td style="padding: 10px;">
+      <p>La fase di sviluppo si è arricchita grazie a una collaborazione mirata con il gruppo di lavoro "Pattern". L'obiettivo iniziale prevedeva l'integrazione diretta dei motivi grafici sviluppati da questo team all'interno delle sagome principali. Tuttavia, a fronte di specifici vincoli tecnici emersi in fase di test, l'approccio è stato ricalibrato verso la produzione di moduli fisici indipendenti, concepiti come vere e proprie mattonelle in cartonlegno. I pattern selezionati sono stati rielaborati e ottimizzati digitalmente per permetterne la lavorazione tramite taglio laser, tecnica necessaria per garantire un intaglio netto e preciso delle geometrie sul supporto rigido. L'impiego scenico di queste mattonelle ha trovato la sua massima espressione durante i momenti del coro: le strutture venivano manipolate e ruotate dinamicamente davanti alla sorgente luminosa per creare trame visive in movimento. In questo specifico frangente, il gruppo ha scelto di non nascondere l'interazione fisica, lasciando volutamente visibile l'ombra della mano dell'operatore in proiezione. Questo espediente visivo è stato adottato con un chiaro intento drammaturgico: svelare al pubblico la componente materica della performance e rivendicare la natura profondamente artigianale e manuale che ha caratterizzato l'intero lavoro scenografico.</p>
+    </td>
+  </tr>
+</table>
 
-![alt](https://urlz.li/ed398d82)
 -------
 
 # Il progetto finale
