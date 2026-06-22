@@ -198,7 +198,9 @@ Questo espediente visivo è stato adottato con un chiaro intento drammaturgico: 
 
 # Il progetto finale
 
-## Intro
+<table>
+<tr>
+<td>
 Analogico. ANALOGICO. A-NA-LO-GI-CO!!!
 
 Questa è stata la principale parola chiave che ha guidato lo sviluppo dei prototipi definitivi da utilizzare nello spettacolo dell'Edipo Re di Sofocle. Un'opera che non tratta "solo" di un incesto: trascende ciò che l'essere umano prova nel momento in cui si trova davanti alla crudele verità e al crudel fato. L'incertezza. Le paure. Le false speranze. La realizzazione.
@@ -206,6 +208,9 @@ Questa è stata la principale parola chiave che ha guidato lo sviluppo dei proto
 Parliamo di più facce dello stesso dado (non si può parlare di medaglia, avendo più di due lati). E l'ombra, in sé per sé, svolge sempre il compito di celare e rivelare più visioni dello stesso fenomeno. Dalla cultura orientale a quella occidentale, dal nord scandinavo al Sud Africa, l'ombra incute timore, un senso di minoranza e sottomissione, che spesso non siamo neanche in grado di padroneggiare, di percepire nel concreto.
 
 Da queste considerazioni, pertanto, il motivo per cui le ombre saranno mobili, trasformate, grandi e piccole, nitide ed opache. E da queste considerazioni, il motivo per cui è stato necessario utilizzarle per il 45% delle scene messe in atto. Dietro, in fondo al palcoscenico.
+</td>
+</tr>
+</table>
 
 ## Funzionalità
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
