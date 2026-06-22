@@ -91,8 +91,8 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 ### Prove preliminari
 <table>
   <tr>
-    <td><img src="https://urlz.li/4e3d6497" width="100%"></td>
-    <td><img src="https://urlz.li/a6812812" width="100%"></td>
+    <td><img src="https://urlz.li/4e3d6497" width="100%" border="0"></td> <!-- _DSF4414.jpg -->
+    <td><img src="https://urlz.li/a6812812" width="100%" border="0"></td> <!-- DSCF0269.jpg -->
   </tr>
 </table>
 
