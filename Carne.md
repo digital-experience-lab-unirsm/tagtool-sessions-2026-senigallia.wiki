@@ -40,7 +40,6 @@ Questo processo di clusterizzazione è stato fondamentale: l'esito di questo pas
 <img width="11248" height="auto" alt="foto_raggruppo2" src="https://github.com/user-attachments/assets/02b98f40-9a00-4953-a3b3-e65d416b7ded" />
 <img width="22528" height="auto" alt="foto_raggruppo3" src="https://github.com/user-attachments/assets/43e2ed40-c0b0-4629-b673-8c1dfa5bb58e" />
 <img width="24576" height="auto" alt="Frame 2" src="https://github.com/user-attachments/assets/246ff396-05b8-41ec-8949-0ced6d73e41e" />
-<img width="12240" height="auto" alt="ossessione" src="https://github.com/user-attachments/assets/388d98db-9876-4cd1-a971-f003712bbbe8" />
 
 #### Premessa e Percorso Concettuale
 Premessa: Edipo è un’identità costruita su strati falsi che, attraverso la rivelazione, si disgregano fino a riportarlo a una condizione umana primordiale.
@@ -52,7 +51,7 @@ Proposta A - Lo Spazio Stratificato: Il progetto indaga la progressiva erosione 
 
 Proposta B - Il Sistema dei Monoliti Stratificati: L’identità di Edipo viene rappresentata come un sistema di monoliti solidi, stabili e apparentemente eterni. Durante la narrazione, questi elementi si fratturano e si svuotano, rivelando una verità interna fragile. La scenografia si trasforma in un paesaggio mentale: nella prima fase il monolite è solido e monumentale (simbolo del potere), nella seconda diventa trasparente tramite retroproiezione (svelando ombre umane o macerie al suo interno) e nella terza diventa superficie d'interazione per il disegno digitale tramite Tagtool.
 
-<img width="1115" height="auto" alt=" ricerca_carne" src="https://github.com/user-attachments/assets/30476d57-0043-4403-afbd-ce92eceac7ad" />
+<img width="12240" height="auto" alt="ossessione" src="https://github.com/user-attachments/assets/388d98db-9876-4cd1-a971-f003712bbbe8" />
 
 Parallelamente alla progettazione spaziale, l'indagine si è focalizzata sul tema dell'Ossessione, analizzandone i riferimenti artistici, psicologici e sensoriali per popolare il board tematico di cluster.
 
@@ -61,8 +60,6 @@ Il Metodo Paranoico-Critico (Dalí): L'ossessione viene intesa come la capacità
 La Cecità Mentale e il Loop: L'ossessione di Edipo si sviluppa come un loop logico legato al bisogno patologico di rispondere agli enigmi e scoprire la propria identità. Questo cerchio concentrico trova riscontro visivo nelle scale di Escher e nei labirinti circolari, culminando nel voyeurismo dell'orrore (sguardi frammentati, lenti d'ingrandimento deformanti, lo spioncino della verità).
 
 Texture e ripetizioni: Si è ipotizzato l'utilizzo della ripetizione ossessiva di un singolo oggetto (es. mucchi di macerie ripetuti cento volte) per schiacciare lo spazio. Per l'ossessione del lato animale si è guardato a textures animalia non figurative (pelle che muta, squame, microscopia di tessuti organici) per rappresentare la fragilità della carne.
-
-<img width="1275" height="auto" alt="WhatsApp Image 2026-06-17 at 13 09 16" src="https://github.com/user-attachments/assets/b49bbd26-ef4e-4a17-8f28-a77ca41dce5a" />
 
 #### Esplorazione e co-design (fase convergente)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
