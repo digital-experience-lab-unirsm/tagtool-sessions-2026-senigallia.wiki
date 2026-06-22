@@ -100,7 +100,6 @@ La scelta del rivestimento ha richiesto una ricerca approfondita sui materiali, 
 <img width="1200" height="801" alt="PHOTO-2026-05-26-19-53-07" src="https://github.com/user-attachments/assets/4909f62d-3a20-4bdf-8fc2-6a9f37d451f2" />
 
 
-
 ### Sperimentazione del linguaggio grafico
 Di pari passo allo sviluppo delle "trappole di luce", il gruppo ha avviato una ricerca finalizzata all'individuazione di un linguaggio grafico capace di supportare il live-drawing[3] e di rendere visibili emozioni, stati d'animo e tensioni narrative dei personaggi presenti in scena. L'obiettivo non era quello di rappresentare gli eventi dell'opera in modo descrittivo, ma di costruire un sistema di segni in grado di tradurre visivamente le dinamiche interiori dei protagonisti e il progressivo processo di svelamento che caratterizza la tragedia.
 
