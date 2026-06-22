@@ -79,7 +79,11 @@ A conclusione di questo percorso convergente, il gruppo ha focalizzato l'output 
 
 
 ### Prototipazione 
-[parlare dei chladni fatti da lucinato]
+
+
+<img width="280" height="280" alt="pattern_01" src="https://github.com/user-attachments/assets/225bda47-1cd1-42b9-b886-29ce67e395c7" />
+<img width="280" height="280" alt="pattern_02" src="https://github.com/user-attachments/assets/26302e92-4357-42b1-8c9a-c08db52891aa" />
+<img width="280" height="280" alt="pattern_03" src="https://github.com/user-attachments/assets/7a6de310-5c7a-41a1-9d17-92e97003ccd0" />
 
 -------
 
@@ -99,7 +103,6 @@ L'intero intervento si sviluppa lungo la timeline dello spettacolo attraverso un
 Scena 3: L'Origine Analogica e la Materia dell'Ombra
 Il nostro ingresso nello spettacolo avviene in punta di piedi, abbracciando una dimensione intimista e ancestrale. In questa scena collaboriamo strettamente con il gruppo ombre, prediligendo un approccio totalmente low-tech e analogico. Abbiamo progettato e realizzato piccoli pannelli quadrati di cartone, lavorati tramite intaglio laser per riprodurre fedelmente le complesse geometrie delle figure di Chladni. Manipolati nello spazio, questi dispositivi materici intercettano fasci di luce proiettando i loro pattern geometrici direttamente sulla scena. Le ombre generate si fondono con i corpi dei performer e con le silhouette degli elementi naturali, creando un chiaroscuro profondo in cui la geometria si fa carne e l'artigianalità diventa il punto di partenza del racconto.
 
-[img cladhni ombre]
 	
 Scene 5 e 11: La Matrice Digitale e la Risoluzione dello Spazio
 Questi due momenti rappresentano la nascita e la successiva espansione del codice digitale puro all'interno dello spazio scenico, un'evoluzione geometrica gestita interamente tramite TouchDesigner. Nella Scena 5, l'approccio è minimale e architettonico. La tecnologia digitale fa la sua comparsa in modo discreto, configurandosi sullo schermo del teatro come una feritoia orizzontale, una linea d'orizzonte luminosa composta da una stringa modulare (disposta su una riga da 12 tasselli virtuali o su due file da 6). Il ritmo è sospeso e le figure di Chladni scorrono confinate in questo taglio di luce, suggerendo una complessità che sta per emergere. 
@@ -161,6 +164,7 @@ https://github.com/user-attachments/assets/08639156-a5c9-452b-8e84-4c38c9687ae7
 — _schizzo scena 11_
 
 ### Funzionalità
+
 La filosofia portante dell'intero impianto tecnico è l'estemporaneità. Abbiamo rifiutato categoricamente l'uso di contributi video pre-renderizzati per preservare l'autenticità e l'imprevedibilità dell'evento teatrale, costruendo un sistema flessibile capace di reagire istantaneamente agli impulsi del live.
 Le figure di Chladni non sono immagini fisse, ma la traduzione visiva di equazioni matematiche calcolate al millisecondo dal software. Questo motore matematico è stato mappato su un controller MIDI hardware, trasformando la console in un vero e proprio strumento musicale per le immagini.
 La Performance dei Pulsanti (Trigger): Ogni tasto fisico del controller è associato a una specifica mutazione algebrica o a una sequenza geometrica. Questo permette all'interaction designer di "suonare" le chladnis dal vivo, modulando la complessità morfologica dei pattern in perfetta sincronia con i picchi drammatici dello spettacolo.
@@ -203,15 +207,6 @@ Schermo di Retroproiezione del Teatro (8 x 5 metri): Il grande perimetro di visu
 Pannelli per il Teatro d'Ombre (Scena 3): Piccoli dispositivi quadrati fustellati in cartone tramite taglio laser, progettati ad hoc per garantire la massima nitidezza dei bordi geometrici durante la proiezione analogica delle ombre.
 
 
-<img width="300" height="300" alt="pattern_01" src="https://github.com/user-attachments/assets/225bda47-1cd1-42b9-b886-29ce67e395c7" />
-<img width="300" height="300" alt="pattern_02" src="https://github.com/user-attachments/assets/26302e92-4357-42b1-8c9a-c08db52891aa" />
-<img width="300" height="300" alt="pattern_03" src="https://github.com/user-attachments/assets/7a6de310-5c7a-41a1-9d17-92e97003ccd0" />
-
-
-
-### Risultati
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
-
 -------
 
 ## Live session 
@@ -232,6 +227,11 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 
 ### Commento e conclusioni
 
+Il filo che tiene insieme tutto il progetto è la ripetizione — non come espediente visivo, ma come struttura di senso. Le gabbie culturali dell'Edipo non si dichiarano, si accumulano. Era da lì che volevamo partire.
+
+L'aspetto che ci ha interessato di più è stato costruire un arco che attraversasse materiali e linguaggi diversi senza che la transizione sembrasse arbitraria. Si parte dal cartone intagliato a laser, dall'ombra proiettata fisicamente sulla scena e si arriva alla matrice digitale che occupa l'intero schermo nella Scena 11. In mezzo c'è lo scudo, che fa da cerniera: un oggetto che si ispira a un simbolo appartenente al contesto in cui è ambientata l'opera, disegnato da noi, animato in tempo reale con Tagtool, al quale abbiamo integrato i pattern estratti da TouchDesigner. Questo passaggio graduale rispecchia la traiettoria del testo: la scenografia si espande e si impone man mano che il destino di Edipo si chiude. Non era decorativo, era narrativo.
+
+L'altra scelta è stata il rifiuto del pre-renderizzato: volevamo un sistema che reagisse diversamente in ogni scena, non uno che si ripetesse identico a se stesso. Sia il controller MIDI che Tagtool esistono per mantenere una presenza umana e in tempo reale dentro il flusso visivo.
 ....
 
 -------
