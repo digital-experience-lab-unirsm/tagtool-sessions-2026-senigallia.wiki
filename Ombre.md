@@ -103,7 +103,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 # Foto e video
 
 ### Prove preliminari
-<table>
+<table style="margin: 0; padding: 0; border-collapse: collapse;">
   <tr>
     <td style="padding: 0;">
       <img src="https://urlz.li/4e3d6497" width="100%" style="border-color: transparent;"> <!-- _DSF4414.jpg -->
@@ -115,9 +115,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
       <img src="https://urlz.li/501fcd7f" width="100%" style="border-color: transparent;"> <!-- DSCF0276.jpg -->
     </td>
   </tr>
-</table>
 
-<table>
   <tr>
     <td style="padding: 0;">
       <img src="https://urlz.li/dc1b5149" width="100%" style="border-color: transparent;"> <!-- DSCF0359.jpg -->
@@ -129,9 +127,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
       <img src="https://urlz.li/9b0306da" width="100%" style="border-color: transparent;"> <!-- DSCF0379.jpg -->
     </td>
   </tr>
-</table>
 
-<table>
   <tr>
     <td style="padding: 0;">
       <img src="https://urlz.li/5ee17b6d" width="100%" style="border-color: transparent;"> <!-- DSCF0437.jpg -->
