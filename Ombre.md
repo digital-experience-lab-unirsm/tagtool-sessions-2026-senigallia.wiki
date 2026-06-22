@@ -46,10 +46,7 @@ A seguito dell'incontro, la classe dell'UniRSM ha condotto un secondo brainstorm
 
 Selezionate le parole chiave emerse dal brainstorming (sangue, misticismo, oppressione, frammentazione, dualismo), il gruppo ha progettato dei modelli espositivi in grado di tradurre scenicamente queste sensazioni.
 Da questo studio sono state delineate quattro macro-proposte iniziali:
-####  1 Monolite
-#### 2 Ombre
-####  3 Veli
-####  4 Specchi
+`1 Monolite` `2 Ombre` `3 Veli` `4 Specchi`
 
 ![alt](https://urlz.li/84cd94f0)
 ![alt](https://urlz.li/621f68c7)
