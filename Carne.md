@@ -35,11 +35,9 @@ Questo processo di clusterizzazione è stato fondamentale: l'esito di questo pas
 
 <blockquote><em>board cluster collettiva</em></blockquote>
 
-<img width="24576" height="auto" alt="del-2026-opening+convergente" src="https://github.com/user-attachments/assets/213ba5b3-0e3c-4662-81d4-05589cffb96d" />
 <img width="11248" height="auto" alt="foto_raggruppo" src="https://github.com/user-attachments/assets/7c595503-20d2-43d4-8114-7b837ccd3798" />
 <img width="11248" height="auto" alt="foto_raggruppo2" src="https://github.com/user-attachments/assets/02b98f40-9a00-4953-a3b3-e65d416b7ded" />
 <img width="22528" height="auto" alt="foto_raggruppo3" src="https://github.com/user-attachments/assets/43e2ed40-c0b0-4629-b673-8c1dfa5bb58e" />
-<img width="24576" height="auto" alt="Frame 2" src="https://github.com/user-attachments/assets/246ff396-05b8-41ec-8949-0ced6d73e41e" />
 
 #### Premessa e Percorso Concettuale
 Premessa: Edipo è un’identità costruita su strati falsi che, attraverso la rivelazione, si disgregano fino a riportarlo a una condizione umana primordiale.
@@ -52,6 +50,7 @@ Proposta A - Lo Spazio Stratificato: Il progetto indaga la progressiva erosione 
 Proposta B - Il Sistema dei Monoliti Stratificati: L’identità di Edipo viene rappresentata come un sistema di monoliti solidi, stabili e apparentemente eterni. Durante la narrazione, questi elementi si fratturano e si svuotano, rivelando una verità interna fragile. La scenografia si trasforma in un paesaggio mentale: nella prima fase il monolite è solido e monumentale (simbolo del potere), nella seconda diventa trasparente tramite retroproiezione (svelando ombre umane o macerie al suo interno) e nella terza diventa superficie d'interazione per il disegno digitale tramite Tagtool.
 
 <img width="12240" height="auto" alt="ossessione" src="https://github.com/user-attachments/assets/388d98db-9876-4cd1-a971-f003712bbbe8" />
+<blockquote><em>analisi visiva sulla tematica dell'ossessione</em></blockquote>
 
 Parallelamente alla progettazione spaziale, l'indagine si è focalizzata sul tema dell'Ossessione, analizzandone i riferimenti artistici, psicologici e sensoriali per popolare il board tematico di cluster.
 
@@ -63,6 +62,11 @@ Texture e ripetizioni: Si è ipotizzato l'utilizzo della ripetizione ossessiva d
 
 #### Esplorazione e co-design (fase convergente)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
+
+<img width="24576" height="auto" alt="del-2026-opening+convergente" src="https://github.com/user-attachments/assets/213ba5b3-0e3c-4662-81d4-05589cffb96d" />
+
+<img width="24576" height="auto" alt="Frame 2" src="https://github.com/user-attachments/assets/246ff396-05b8-41ec-8949-0ced6d73e41e" />
+
 
 <img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 21-gif-manuale" src="https://github.com/user-attachments/assets/211511b6-10f3-458c-b55e-d5c9feb061b2" />
 <img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 21 (1)-gif-manuale" src="https://github.com/user-attachments/assets/7f4c38dd-c1a1-40af-9bec-8f64b7f3bf65" />
