@@ -6,7 +6,7 @@
 <table>
   <tr>
     <td style="padding: 10px;">
-      <img src="https://urlz.li/e31e7059" width="200">
+      <img src="https://urlz.li/e31e7059" width="500">
     </td>
     <td style="padding: 10px;">
       <p>In occasione del 10° anniversario della collaborazione tra l'Università degli Studi della Repubblica di San Marino (Unirsm) e il Liceo Classico "G. Perticari" di Senigallia, la messa in scena dell'Edipo Re ha fatto da sfondo al lavoro del gruppo "Ombre", focalizzato sul superamento dell'uso statico e bidimensionale dello schermo di proiezione. L'idea cardine è stata quella di sollevare lo schermo bianco durante lo spettacolo. Questa azione coreografica della macchina scenica ha permesso al pubblico di vedere direttamente il dietro le quinte e il retropalco. Svelando i volumi nascosti e l'architettura nuda del teatro, il progetto ha trasformato lo spazio tecnico in un elemento drammaturgico attivo, animato dalle ombre create da installazioni artigianali e oggetti già presenti in scena.</p>
