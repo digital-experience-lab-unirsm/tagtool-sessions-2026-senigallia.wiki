@@ -39,7 +39,13 @@ Da questo studio sono state delineate quattro macro-proposte iniziali:
 #### Esplorazione e co-design (fase convergente)
 
 ![alt](https://urlz.li/e1521974)
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
+
+Tra i concept generati, l'opzione che ha suscitato maggiore interesse prevedeva proprio l'uso di ombre sullo sfondo, mantenendo lo schermo superiore parzialmente attivo.
+Definita questa disposizione spaziale di massima, è iniziata la fase di ricerca tecnica. Lo studio si è concentrato su due fronti principali:
+* **Generazione visiva:** le tipologie di ombre e le tecniche pratiche e materiche per generarle.
+* **Integrazione spaziale:** l'interazione tra le ombre stesse e le videoproiezioni, sfruttando lo spazio scenico liberato dallo schermo sollevato.
+
+![alt](https://urlz.li/c0ace5bb)
 
 ### Prototipazione 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
