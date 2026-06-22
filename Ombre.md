@@ -14,13 +14,13 @@
 
   <tr>
     <td style="padding: 10px;">
+      <p>Miriana Briscese (@[mirianabriscese](#url)), Pierfrancesco Manfrin (@[Pierfrancesco Manfrin](https://github.com/manfriii)), Lorenzo Schillaci (@[SchillaciLorenzo](#url)), Gianmatteo Zerbini Marenzi (@[gianmatteozerbini](#url))</p>
+    </td>
+    <td style="padding: 10px;">
       <p>`frammentazione`, `inversione`, `mistica`, `distorsione`, `ombre`</p>
     </td>
   </tr>
 </table>
-
-### Crediti
-Miriana Briscese (@[mirianabriscese](#url)), Pierfrancesco Manfrin (@[Pierfrancesco Manfrin](https://github.com/manfriii)), Lorenzo Schillaci (@[SchillaciLorenzo](#url)), Gianmatteo Zerbini Marenzi (@[gianmatteozerbini](#url))
 
 -------
 
