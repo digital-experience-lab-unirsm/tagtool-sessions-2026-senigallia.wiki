@@ -54,7 +54,13 @@ A seguito dell'incontro, la classe dell'UniRSM ha condotto un secondo brainstorm
 Selezionate le parole chiave emerse dal brainstorming (sangue, misticismo, oppressione, frammentazione, dualismo), il gruppo ha progettato dei modelli espositivi in grado di tradurre scenicamente queste sensazioni.
 
 Da questo studio sono state delineate quattro macro-proposte iniziali:
-`1 Monolite` `2 Ombre` `3 Veli` `4 Specchi`
+`1 Monolite`
+
+`2 Ombre`
+
+`3 Veli`
+
+`4 Specchi`
 
 ![alt](https://urlz.li/84cd94f0)
 ![alt](https://urlz.li/621f68c7)
@@ -86,7 +92,9 @@ Questa sezione illustra la ricerca visiva volta a definire l'identità e l'impro
 Un passaggio cruciale di questa fase è stata la transizione dal concept teorico allo sviluppo pratico per la messa in scena. Si è proceduto ad analizzare la struttura dell'opera, valutando
 
 `Le tempistiche e le necessità di ogni singola scena`
+
 `I materiali ottimali da impiegare`
+
 `La cinetica e la movimentazione delle ombre sul palco`
 
 Questo processo ha richiesto una pianificazione rigorosa dello spazio di lavoro, costringendo il gruppo ad affrontare una notevole criticità progettuale: la necessità di calibrare e definire l'intero intervento alla cieca, senza aver mai potuto effettuare un sopralluogo preventivo all'interno del teatro.
