@@ -58,9 +58,7 @@ La Cecità Mentale e il Loop: L'ossessione di Edipo si sviluppa come un loop log
 
 Texture e ripetizioni: Si è ipotizzato l'utilizzo della ripetizione ossessiva di un singolo oggetto (es. mucchi di macerie ripetuti cento volte) per schiacciare lo spazio. Per l'ossessione del lato animale si è guardato a textures animalia non figurative (pelle che muta, squame, microscopia di tessuti organici) per rappresentare la fragilità della carne.
 
-Subito dopo aver concluso le nostre ricerche individuali, abbiamo unito e condiviso tutte le immagini che ognuno di noi aveva raccolto. Questa operazione è avvenuta in modo molto rapido e istintivo: abbiamo accostato i diversi riferimenti visivi posizionandoli l'uno di fianco all'altro secondo criteri di assonanza immediata.
-
-Alcuni collegamenti sono nati per l'affinità di un determinato tema, altri per coerenza cromatica o di colore, e altri ancora per analogie concettuali o di atmosfera. Questo processo di accostamento veloce ha permesso alle diverse ricerche individuali di fondersi visivamente, facendo emergere in pochissimo tempo i primi veri e propri cluster visivi e le connessioni formali che avrebbero poi guidato lo sviluppo del progetto.
+Subito dopo aver concluso le nostre ricerche individuali, abbiamo unito e condiviso tutte le immagini che ognuno di noi aveva raccolto. Questa operazione è avvenuta in modo molto rapido e istintivo: abbiamo accostato i diversi riferimenti visivi posizionandoli l'uno di fianco all'altro secondo criteri di assonanza immediata. Alcuni collegamenti sono nati per l'affinità di un determinato tema, altri per coerenza cromatica o di colore, e altri ancora per analogie concettuali o di atmosfera. Questo processo di accostamento veloce ha permesso alle diverse ricerche individuali di fondersi visivamente, facendo emergere in pochissimo tempo i primi veri e propri cluster visivi e le connessioni formali che avrebbero poi guidato lo sviluppo del progetto.
 
 <img width="11248" height="auto" alt="foto_raggruppo" src="https://github.com/user-attachments/assets/7c595503-20d2-43d4-8114-7b837ccd3798" />
 
@@ -84,11 +82,33 @@ Questa tematica ha catalizzato l'attenzione del gruppo perché riusciva a sintet
 
 
 #### Esplorazione e co-design (fase convergente)
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
+Una volta individuata e isolata la macro-tematica principale, il lavoro del gruppo è passato da una fase di esplorazione a una fase di convergenza. Abbiamo ristretto il campo per concentrarci nello specifico su tre elementi viscerali e concettuali ben definiti, uniti dalla volontà di utilizzare una visione iper-ravvicinata e ingrandita (l'aspetto "macro") per realizzare i giochi visivi in tempo reale.
+
+Le tre direttrici specifiche su cui ci siamo focalizzati sono:
+
+La Carne e l'Identità Umana: l'interesse per la carne nasce dall'intenzione di demistificare la figura del protagonista. Edipo compie un percorso di caduta in cui, da sovrano semidio, viene riportato alla condizione di essere umano comune. Mostrare i tessuti interni, i muscoli e i tendini serve a svelare che il suo interno è identico al nostro: un espediente visivo per dimostrare allo spettatore che, sotto lo status e il mito, ognuno di noi è in realtà Edipo.
+
+Il Lato Animale (Le Piume e le Ali): questo elemento esplora il legame profondo con la Sfinge, che rappresenta la parte bestiale, istintiva e parassitaria nascosta sotto la pelle del Re. Per tradurre visivamente questa sottomissione della razionalità all'istinto primordiale, ci siamo concentrati sullo studio macro di elementi zoologici non figurativi, come la cheratina, le textures delle scaglie e la stratificazione delle piume.
+
+La Muffa e la Decomposizione: la muffa interviene nella timeline dello spettacolo in corrispondenza del climax narrativo, ovvero nel momento in cui Edipo scopre la verità su se stesso. La proliferazione dei miceli e delle spore biologiche diventa la metafora visiva del suo "io" e delle sue certezze che vanno a sgretolarsi, mostrando la decomposizione psicologica e morale del personaggio attraverso una corruzione della materia scenica.
+
+L'idea di base per legare insieme questi tre elementi è stata fin da subito l'utilizzo dell'aspetto macro. Ci affascinava l'approccio metodologico di utilizzare visivamente l'effetto del microscopio per esplorare in profondità questi dettagli biologici, trasformandoli in textures e bio-architetture dinamiche capaci di reagire live durante l'azione teatrale. 
+
+<img width="24576" height="auto" alt="Frame 2" src="https://github.com/user-attachments/assets/246ff396-05b8-41ec-8949-0ced6d73e41e" />
+
+<blockquote><em>individuazioni tematiche all'interno del nostro nucleo</em></blockquote>
+
+Dopo aver verticalizzato la ricerca su questi tre elementi specifici, siamo ritornati sulla nostra timeline comune per tradurre l'analisi teorica in una struttura scenica concreta. Abbiamo così posizionato le tre tematiche all'interno delle scene in cui il loro significato simbolico e visivo risultava più coerente con l'andamento del dramma:
+
+Scena 1 (Il Lato Animale): Inserimento della texture macro delle piume e delle ali in concomitanza con l'apertura dello spettacolo, introducendo fin da subito il legame latente con la Sfinge e l'istinto animale che abita lo spazio.
+
+Scena 4 (La Muffa e la Decomposizione): Posizionamento dello sviluppo della muffa e dei miceli nel momento in cui iniziano a sorgere i primi dubbi profondi. La proliferazione biologica diventa la metafora visiva delle certezze del re che iniziano a intaccarsi e a marcire dall'interno.
+
+Scena 12 (La Carne): Collocazione dei tessuti viscerali, muscolari e dei tendini nel climax finale del dramma. È il momento della rivelazione distruttiva in cui il mito cade definitivamente, l'io si spoglia di ogni corona e lo schermo svela la verità più cruda: Edipo è un essere umano comune, fatto della nostra stessa identica carne.
 
 <img width="24576" height="auto" alt="del-2026-opening+convergente" src="https://github.com/user-attachments/assets/213ba5b3-0e3c-4662-81d4-05589cffb96d" />
 
-<img width="24576" height="auto" alt="Frame 2" src="https://github.com/user-attachments/assets/246ff396-05b8-41ec-8949-0ced6d73e41e" />
+<blockquote><em>timeline finale</em></blockquote>
 
 
 <img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 21-gif-manuale" src="https://github.com/user-attachments/assets/211511b6-10f3-458c-b55e-d5c9feb061b2" />
