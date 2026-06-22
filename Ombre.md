@@ -37,6 +37,8 @@ Da questo studio sono state delineate quattro macro-proposte iniziali:
 ![alt](https://urlz.li/6634fd4a)
 
 #### Esplorazione e co-design (fase convergente)
+
+![alt](https://urlz.li/e1521974)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
 
 ### Prototipazione 
