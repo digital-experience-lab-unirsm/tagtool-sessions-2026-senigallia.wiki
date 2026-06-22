@@ -8,7 +8,9 @@
       <img src="https://urlz.li/e31e7059" width="3000">
     </td>
     <td style="padding: 10px;">
-      <p>In occasione del 10° anniversario della collaborazione tra l'Università degli Studi della Repubblica di San Marino (Unirsm) e il Liceo Classico "G. Perticari" di Senigallia, la messa in scena dell'Edipo Re ha fatto da sfondo al lavoro del gruppo "Ombre", focalizzato sul superamento dell'uso statico e bidimensionale dello schermo di proiezione. L'idea cardine è stata quella di sollevare lo schermo bianco durante lo spettacolo. Questa azione coreografica della macchina scenica ha permesso al pubblico di vedere direttamente il dietro le quinte e il retropalco. Svelando i volumi nascosti e l'architettura nuda del teatro, il progetto ha trasformato lo spazio tecnico in un elemento drammaturgico attivo, animato dalle ombre create da installazioni artigianali e oggetti già presenti in scena.</p>
+      <p>In occasione del 10° anniversario della collaborazione tra l'Università degli Studi della Repubblica di San Marino (Unirsm) e il Liceo Classico "G. Perticari" di Senigallia, la messa in scena dell'Edipo Re ha fatto da sfondo al lavoro del gruppo "Ombre", focalizzato sul superamento dell'uso statico e bidimensionale dello schermo di proiezione.
+
+L'idea cardine è stata quella di sollevare lo schermo bianco durante lo spettacolo. Questa azione coreografica della macchina scenica ha permesso al pubblico di vedere direttamente il dietro le quinte e il retropalco. Svelando i volumi nascosti e l'architettura nuda del teatro, il progetto ha trasformato lo spazio tecnico in un elemento drammaturgico attivo, animato dalle ombre create da installazioni artigianali e oggetti già presenti in scena.</p>
     </td>
   </tr>
 </table>
@@ -37,6 +39,7 @@ Gianmatteo Zerbini Marenzi (@[gianmatteozerbini](#url))
 <tr>
 <td>
 Il processo ha preso avvio dall'incontro con il regista e gli studenti-attori del liceo Classico, passaggio fondamentale per inquadrare il tema e la direzione artistica che si intendeva dare allo spettacolo.
+
 Nella stessa giornata, un brainstorming congiunto tra gli studenti universitari e il gruppo teatrale ha permesso di sintetizzare le prime proposte progettuali. È proprio durante questa sessione collaborativa che è emerso per la prima volta il concept chiave del gruppo: le ombre.
 </td>
 </tr>
@@ -49,6 +52,7 @@ A seguito dell'incontro, la classe dell'UniRSM ha condotto un secondo brainstorm
 ![alt](https://urlz.li/4786b789) <blockquote><em>Branistorming chart realizzata in classe e su Figma</em></blockquote>
 
 Selezionate le parole chiave emerse dal brainstorming (sangue, misticismo, oppressione, frammentazione, dualismo), il gruppo ha progettato dei modelli espositivi in grado di tradurre scenicamente queste sensazioni.
+
 Da questo studio sono state delineate quattro macro-proposte iniziali:
 `1 Monolite` `2 Ombre` `3 Veli` `4 Specchi`
 
@@ -65,6 +69,7 @@ Da questo studio sono state delineate quattro macro-proposte iniziali:
     </td>
     <td style="padding: 10px;">
       <p>Tra i concept generati, l'opzione che ha suscitato maggiore interesse prevedeva proprio l'uso di ombre sullo sfondo, mantenendo lo schermo superiore parzialmente attivo.
+
 Definita questa disposizione spaziale di massima, è iniziata la fase di ricerca tecnica. Lo studio si è concentrato su due fronti principali:
 * **Generazione visiva:** le tipologie di ombre e le tecniche pratiche e materiche per generarle.
 * **Integrazione spaziale:** l'interazione tra le ombre stesse e le videoproiezioni, sfruttando lo spazio scenico liberato dallo schermo sollevato.</p>
@@ -77,22 +82,31 @@ Definita questa disposizione spaziale di massima, è iniziata la fase di ricerca
 ![alt](https://urlz.li/ce1503f1)
 
 Questa sezione illustra la ricerca visiva volta a definire l'identità e l'impronta stilistica delle ombre. L'obiettivo è stato trasformare l'ombra in uno strumento narrativo in grado di immergere totalmente lo spettatore nello spettacolo, utilizzandola per veicolare in modo preciso il mood e le sensazioni richieste da ogni singola scena.
-Un passaggio cruciale di questa fase è stata la transizione dal concept teorico allo sviluppo pratico per la messa in scena. Si è proceduto ad analizzare la struttura dell'opera, valutando:
-Le tempistiche e le necessità di ogni singola scena.
-I materiali ottimali da impiegare.
-La cinetica e la movimentazione delle ombre sul palco.
+
+Un passaggio cruciale di questa fase è stata la transizione dal concept teorico allo sviluppo pratico per la messa in scena. Si è proceduto ad analizzare la struttura dell'opera, valutando
+
+`Le tempistiche e le necessità di ogni singola scena`
+`I materiali ottimali da impiegare`
+`La cinetica e la movimentazione delle ombre sul palco`
+
 Questo processo ha richiesto una pianificazione rigorosa dello spazio di lavoro, costringendo il gruppo ad affrontare una notevole criticità progettuale: la necessità di calibrare e definire l'intero intervento alla cieca, senza aver mai potuto effettuare un sopralluogo preventivo all'interno del teatro.
 
 ### Casi Studio
 
 #### <em>Moun - Teatro Gioco Vita</em>
-"Ai genitori di Moun il loro paese, in preda alla follia della guerra, sembra ormai non offrire nessun futuro. Con un atto disperato decidono di abbandonare al mare l’unica figlia, nella speranza che, lontano dalla guerra, avrà una possibilità di salvezza. Moun attraversa l’oceano dentro una scatola di bambù e arriva “al di là” del mare, dove su una spiaggia un’altra coppia la trova, la porta in salvo e l’adotta. Moun cresce così in una famiglia che la ama, circondata da fratelli e sorelle. Arriva però il giorno in cui le sono rivelate le sue vere origini e Moun si trova a fare i conti con la propria storia… ”Moun è una storia che nonostante tratti temi forti come l’abbandono, l’adozione, la nostalgia e la costruzione di sé, trasmette un senso di grande serenità. La sua forza consiste proprio nel contrasto tra la gravità dei temi trattati e la grande leggerezza con cui sono enunciati. Questa leggerezza poetica è resa sulla scena da immagini d’ombra dai toni pastello, acquerellati, e da ritmi calmi e distesi, che donano un’atmosfera di pace che informa tutta l’azione scenica e anche la recitazione" (https://www.teatrogiocovita.it/ombre/).
+"Ai genitori di Moun il loro paese, in preda alla follia della guerra, sembra ormai non offrire nessun futuro. Con un atto disperato decidono di abbandonare al mare l’unica figlia, nella speranza che, lontano dalla guerra, avrà una possibilità di salvezza. Moun attraversa l’oceano dentro una scatola di bambù e arriva “al di là” del mare, dove su una spiaggia un’altra coppia la trova, la porta in salvo e l’adotta. Moun cresce così in una famiglia che la ama, circondata da fratelli e sorelle.
+
+Arriva però il giorno in cui le sono rivelate le sue vere origini e Moun si trova a fare i conti con la propria storia… ”Moun è una storia che nonostante tratti temi forti come l’abbandono, l’adozione, la nostalgia e la costruzione di sé, trasmette un senso di grande serenità. La sua forza consiste proprio nel contrasto tra la gravità dei temi trattati e la grande leggerezza con cui sono enunciati. Questa leggerezza poetica è resa sulla scena da immagini d’ombra dai toni pastello, acquerellati, e da ritmi calmi e distesi, che donano un’atmosfera di pace che informa tutta l’azione scenica e anche la recitazione" (https://www.teatrogiocovita.it/ombre/).
 
 <img width="290" height="auto" src="https://urlz.li/8018613b" />
 <img width="290" height="auto" src="https://urlz.li/afcc168d" />
 
 #### <em>Piccolo Asmodeo - Teatro Gioco Vita</em>
-"Sotto sotto, nelle viscere della terra, dove la luce del sole non arriva mai e dove i merli non cantano sugli alberi, abita Piccolo Asmodeo. Asmodeo è buono, troppo buono per poter vivere tranquillamente nel mondo dei Fuochi e dei Sospiri. Essere cattivo proprio non gli riesce e nemmeno gli interessa e questo, per la sua famiglia, è un grande problema. Per riparare a questo Asmodeo viene sottoposto ad una vera prova e mandato nel mondo della Luce e della Terra. Ignaro dell’uomo e delle sue abitudini, assolutamente inconsapevole di quello che lo aspetta, da quel momento Asmodeo si trova coinvolto in una girandola d’incontri di ogni tipo. Piccolo Asmodeo è una favola sul bene e sul male di Ulf Stark, uno dei più affermati scrittori contemporanei per ragazzi. Con sottile ironia ma anche con delicata poesia, con momenti di sana comicità ma anche con acuta problematicità, l’autore ci racconta, senza mai cadere in facili moralismi, di un novello Mefistofele alla ricerca del suo Faust" (https://www.teatrogiocovita.it/ombre/).
+"Sotto sotto, nelle viscere della terra, dove la luce del sole non arriva mai e dove i merli non cantano sugli alberi, abita Piccolo Asmodeo. Asmodeo è buono, troppo buono per poter vivere tranquillamente nel mondo dei Fuochi e dei Sospiri. Essere cattivo proprio non gli riesce e nemmeno gli interessa e questo, per la sua famiglia, è un grande problema.
+
+Per riparare a questo Asmodeo viene sottoposto ad una vera prova e mandato nel mondo della Luce e della Terra. Ignaro dell’uomo e delle sue abitudini, assolutamente inconsapevole di quello che lo aspetta, da quel momento Asmodeo si trova coinvolto in una girandola d’incontri di ogni tipo. Piccolo Asmodeo è una favola sul bene e sul male di Ulf Stark, uno dei più affermati scrittori contemporanei per ragazzi.
+
+Con sottile ironia ma anche con delicata poesia, con momenti di sana comicità ma anche con acuta problematicità, l’autore ci racconta, senza mai cadere in facili moralismi, di un novello Mefistofele alla ricerca del suo Faust" (https://www.teatrogiocovita.it/ombre/).
 
 <img width="290" height="auto" src="https://urlz.li/7394d4e8" />
 <img width="290" height="auto" src="https://urlz.li/61b90948" />
@@ -100,7 +114,9 @@ Questo processo ha richiesto una pianificazione rigorosa dello spazio di lavoro,
 #### <em>Circoluna - Teatro Gioco Vita</em>
 "Benvenuti a CIRCOLUNA!! …l’unico, il solo, l’autentico circo d’ombre al mondo. Un circo dove tutti gli artisti sono ombre e fanno magie! acrobazie! trasformazioni!
 
-Circoluna è uno spettacolo d’ombre e di luci che parla dell’ombra e della luce utilizzando un linguaggio ironico e leggero, basato sul piacere della sorpresa, dell’incantamento e della meraviglia. A condurre i bambini sono Lucetta, la rappresentatrice, e Achille, il domatore d’ombre, le sole presenze in carne ed ossa in questo magico mondo circense: sono loro a tradurre lo strano linguaggio degli “ombraristi” in espressioni verbali giocose e irriverenti, sono loro a dipanare i fili di una storia, allo stesso tempo semplice e drammatica, che intrecciandosi con il normale svolgersi dei numeri del circo tiene il piccolo spettatore in suspense fino alla fine. Circoluna è infatti anche un’avventura straordinaria: qualcosa di “terribile” interromperà improvvisamente lo spettacolo… che potrà proseguire solo se i nostri piccoli spettatori non ci negheranno il loro aiuto…" (https://www.teatrogiocovita.it/ombre/).
+Circoluna è uno spettacolo d’ombre e di luci che parla dell’ombra e della luce utilizzando un linguaggio ironico e leggero, basato sul piacere della sorpresa, dell’incantamento e della meraviglia. A condurre i bambini sono Lucetta, la rappresentatrice, e Achille, il domatore d’ombre, le sole presenze in carne ed ossa in questo magico mondo circense: sono loro a tradurre lo strano linguaggio degli “ombraristi” in espressioni verbali giocose e irriverenti, sono loro a dipanare i fili di una storia, allo stesso tempo semplice e drammatica, che intrecciandosi con il normale svolgersi dei numeri del circo tiene il piccolo spettatore in suspense fino alla fine.
+
+Circoluna è infatti anche un’avventura straordinaria: qualcosa di “terribile” interromperà improvvisamente lo spettacolo… che potrà proseguire solo se i nostri piccoli spettatori non ci negheranno il loro aiuto…" (https://www.teatrogiocovita.it/ombre/).
 
 <img width="290" height="auto" src="https://urlz.li/7320bae5" />
 <img width="290" height="auto" src="https://urlz.li/1de728df" />
@@ -108,7 +124,9 @@ Circoluna è uno spettacolo d’ombre e di luci che parla dell’ombra e della l
 
 #### <em>Augmented Shadow: Chasing Stars in Shadow - Joon Moon</em>
 "“Chasing Stars in Shadow” is a story about shadow kids who come and go between 2D and 3D. In conjunction with the story, Augmented Shadow technique creates an optical illusion, making the flat shadows appear three-dimensional to the viewer. This original illusion is used in a unique way of storytelling.
+
 The viewer’s light moves the shades and shadows of an entire room, within the immersive environment made by the walls filled with virtual image projections. It’s an interactive narrative in which the story progresses to next stages when the viewer finds and approaches the shadows who call him here and there. The total viewing time is about 14 minutes. The story was written so that all interfaces such as the viewer's light, the shadows, the optical illusion, and the immersive environment could be incorporated into the narrative. It intended the viewer to be engaged completely in the narrative.
+
 The room was installed without any openings not only for surround projection, but also for the beginning of the story. Shadow kids are stuck in this room. They are flat shadows, but they become three-dimensional as the story progresses. Fishes jump out of the plane of the floor and swim in the air. In this optical illusion, the viewer deeply engages with the kids who make eye contact and take a light from the viewer’s hand. Using the light, the kids draw new shades and three-dimensional space. Doors open on the wall, and the kids explore the space hidden behind the room. Between 2D and 3D, they draw a pleasant story that the optical illusion creates" (https://joonmoon.net/Chasing-Stars-in-Shadow).
 
 <img width="290" height="auto" src="https://urlz.li/dd387ec0" />
@@ -152,7 +170,9 @@ Continuing with this work, I have developed a new augmented shadow device. The d
 <td>
 Fase Esecutiva: Sviluppo Morfologico
 Definito il concept generale, la fase esecutiva si è concentrata sullo studio pratico e sulla realizzazione delle sagome. Il gruppo ha sviluppato diverse tipologie di forme, progettate per integrarsi organicamente all'interno delle scene.
+
 Durante lo sviluppo, l'intero processo di design è stato rigorosamente vincolato a due direttive progettuali fondamentali per la corretta fruizione dello spettacolo:
+
 * **Astrazione formale**: Pur partendo da concetti definiti, ogni forma è stata progettata per non risultare mai troppo esplicita o didascalica. Mantenere un calibrato grado di astrazione era necessario per lasciare al pubblico totale libertà interpretativa.
 * **Gestione del carico visivo:** Le strutture, e di conseguenza le ombre proiettate, sono state concepite per non risultare pesanti o visivamente invadenti. L'obiettivo primario era preservare la gerarchia e la leggibilità della scena, mantenendo il focus dello spettatore fisso sugli attori e sull'azione teatrale, evitando che il fondale si trasformasse in un elemento di distrazione.
 
@@ -173,7 +193,9 @@ Nel pieno rispetto di questi parametri, la progettazione visiva si è articolata
 
 ### Dimensionamento
 Definita la morfologia, il passo successivo è stato determinare il dimensionamento fisico degli elementi scenici. I primi prototipi sono stati realizzati utilizzando del cartoncino di recupero, impostando un'altezza standard iniziale di circa un metro.
+
 L'idea preliminare prevedeva lo sviluppo di tre varianti per ogni sagoma. Tuttavia, effettuando i primi test pratici di proiezione tramite delle torce, il gruppo ha ricalibrato l'approccio: la grandezza degli oggetti non poteva essere standardizzata, ma doveva adattarsi alla specifica geometria della forma.
+
 Di conseguenza, le dimensioni finali degli elementi sono risultate eterogenee, con altezze variabili tra i 50 cm, 70 cm e 1 metro. Il dimensionamento definitivo è stato dettato unicamente dalla resa visiva di ciascun oggetto e dalla sua interazione ottica con la fonte luminosa.
 
 ![alt](https://urlz.li/1b4b1717)
@@ -219,7 +241,10 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 
 ### Progettazione Illuminotecnica: Scelte Tecniche e Setup
 La gestione dell'illuminazione ha rappresentato una delle sfide tecniche più complesse, fortemente vincolata dalle imponenti dimensioni architettoniche del Teatro La Fenice di Senigallia. Il retropalco presentava infatti un'altezza compresa tra i 12 e i 15 metri, rendendo necessario uno studio accurato per riuscire a proiettare ombre sufficientemente definite su una superficie verticale di tale ampiezza. Il problema principale ha riguardato la potenza effettiva e la tipologia delle sorgenti luminose, le cui specifiche tecniche non erano sempre riportate con esattezza nelle forniture. Attraverso una serie di collaudi empirici, il gruppo ha stabilito che la potenza minima necessaria per garantire una resa visiva adeguata doveva assestarsi in un range compreso tra i 650 e gli 800 lumen.
-Durante i test è emersa inoltre la necessità imprescindibile di impiegare esclusivamente fonti a LED singolo diretto. L'uso di fari da cantiere, caratterizzati da LED disposti a griglia, causava infatti una frammentazione dell'ombra e una drastica perdita di definizione sul muro finale. Un ulteriore requisito tecnico ha riguardato il controllo dell'ottica: le torce utilizzate dovevano obbligatoriamente possedere un fascio luminoso regolabile per permettere agli operatori di calibrare in tempo reale la messa a fuoco e la nitidezza delle proiezioni. Sulla base di questi stringenti parametri, il setup definitivo ha previsto l'utilizzo di due torce principali da 800 lumen, affiancate da una terza torcia da 1000 lumen con funzione di riserva tecnica. A questo equipaggiamento sono stati infine aggiunti due faretti a luce diffusa, impiegati in modo strategico per le scene di apertura: azionati al momento del sollevamento dello schermo, questi fari generavano volutamente un effetto visivo di sfocatura estrema, essenziale per impedire al pubblico di decifrare immediatamente la conformazione del retropalco e preservare così la magia scenica.
+
+Durante i test è emersa inoltre la necessità imprescindibile di impiegare esclusivamente fonti a LED singolo diretto. L'uso di fari da cantiere, caratterizzati da LED disposti a griglia, causava infatti una frammentazione dell'ombra e una drastica perdita di definizione sul muro finale. Un ulteriore requisito tecnico ha riguardato il controllo dell'ottica: le torce utilizzate dovevano obbligatoriamente possedere un fascio luminoso regolabile per permettere agli operatori di calibrare in tempo reale la messa a fuoco e la nitidezza delle proiezioni. Sulla base di questi stringenti parametri, il setup definitivo ha previsto l'utilizzo di due torce principali da 800 lumen, affiancate da una terza torcia da 1000 lumen con funzione di riserva tecnica.
+
+A questo equipaggiamento sono stati infine aggiunti due faretti a luce diffusa, impiegati in modo strategico per le scene di apertura: azionati al momento del sollevamento dello schermo, questi fari generavano volutamente un effetto visivo di sfocatura estrema, essenziale per impedire al pubblico di decifrare immediatamente la conformazione del retropalco e preservare così la magia scenica.
 
 
 ## Risultati
