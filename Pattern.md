@@ -1,7 +1,6 @@
 ## Gabbie Culturali
 
 <img width="400" height="300" alt="DEF_pattern_2" src="https://github.com/user-attachments/assets/1cdaec93-d503-4e67-ba4d-929af79dc8b1"/>
-<img alt="DSCF0498" src="https://github.com/user-attachments/assets/f74c2a12-e4cd-4205-b093-c2b5813ff7b1" />
 
 ### Abstract 
 Il progetto interpreta il tema dei motivi come l’insieme di schemi culturali, religiosi e sociali che si ripetono nel tempo fino a diventare strutture invisibili ma pervasive. In Edipo Re Tiranno, tali pattern si manifestano come gabbie culturali che influenzano il pensiero e il destino degli individui. La scenografia esplora quindi il rapporto tra ripetizione e trasformazione: i motivi non rimangono immutabili, ma vengono continuamente alterati, sovrapposti e riscritti, evocando il tentativo di mettere in discussione le strutture ereditate e di superare i limiti che esse impongono.
@@ -15,7 +14,8 @@ Laura Pesenti (@[LP-ui](https://github.com/laurapesenti)), Camilla Pozzi (@[cami
 
 
 ### Immagine di copertina (narra il concept_cladni)
-[COVER IMG]
+
+<img alt="DSCF0498" src="https://github.com/user-attachments/assets/f74c2a12-e4cd-4205-b093-c2b5813ff7b1" />
 -------
 
 ### Concept design
