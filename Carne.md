@@ -14,8 +14,7 @@ Giulia Biscetti (@[giuliabiscetti](https://github.com/giuliabiscetti)), Caterina
 
 ### Immagine di copertina (narra il concept)
 ![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
-— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
-> *Giovanni De Gara, Eldorado, 2022, chiese per l'Italia*
+> *didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)*
 -------
 
 ### Concept design
@@ -24,7 +23,7 @@ Giulia Biscetti (@[giuliabiscetti](https://github.com/giuliabiscetti)), Caterina
 Subito dopo la lettura approfondita della stesura dell'Edipo Re, il primo passo concreto del gruppo è stato quello di mappare l'andamento del dramma attraverso la creazione di una timeline collettiva. Questa operazione è servita a stabilire una struttura solida di riferimento, unendo la progressione narrativa della storia ai vincoli dello spazio scenico. All'interno di questa timeline abbiamo inserito e coordinato tutti gli elementi chiave necessari allo sviluppo dello spettacolo. La stesura di questa timeline iniziale è stata indispensabile: ha permesso a ciascuno di noi di avere una visione d'insieme chiara e condivisa dello spettacolo. Solo dopo aver definito questa griglia strutturale, ognuno di noi ha potuto iniziare a portare e sviluppare le macro-tematiche da ripetere nelle varie scene, aprendo la strada alla successiva fase di brainstorming e alla creazione del board dei cluster.
 
 <img width="24576" height="auto" alt="timeline" src="https://github.com/user-attachments/assets/6d1f9bb7-67a0-4884-9408-692949263beb" />
-— prima timeline collettiva
+> *prima timeline collettiva*
 
 -------
 
