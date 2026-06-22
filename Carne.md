@@ -23,6 +23,7 @@ Giulia Biscetti (@[giuliabiscetti](https://github.com/giuliabiscetti)), Caterina
 Subito dopo la lettura approfondita della stesura dell'Edipo Re, il primo passo concreto del gruppo è stato quello di mappare l'andamento del dramma attraverso la creazione di una timeline collettiva. Questa operazione è servita a stabilire una struttura solida di riferimento, unendo la progressione narrativa della storia ai vincoli dello spazio scenico. All'interno di questa timeline abbiamo inserito e coordinato tutti gli elementi chiave necessari allo sviluppo dello spettacolo. La stesura di questa timeline iniziale è stata indispensabile: ha permesso a ciascuno di noi di avere una visione d'insieme chiara e condivisa dello spettacolo. Solo dopo aver definito questa griglia strutturale, ognuno di noi ha potuto iniziare a portare e sviluppare le macro-tematiche da ripetere nelle varie scene, aprendo la strada alla successiva fase di brainstorming e alla creazione del board dei cluster.
 
 <img width="24576" height="auto" alt="timeline" src="https://github.com/user-attachments/assets/6d1f9bb7-67a0-4884-9408-692949263beb" />
+
 > *prima timeline collettiva*
 -------
 
