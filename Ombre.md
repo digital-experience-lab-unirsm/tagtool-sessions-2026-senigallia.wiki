@@ -91,9 +91,8 @@ Nel pieno rispetto di questi parametri, la progettazione visiva si è articolata
 ![alt](https://urlz.li/8f811e0e)
 ![alt](https://urlz.li/6516dc97)
 ![alt](https://urlz.li/c08b28d4)
-### Lorem ipsum
 
-### ### Prototipazione e Dimensionamento
+### Prototipazione e Dimensionamento
 Definita la morfologia, il passo successivo è stato determinare il dimensionamento fisico degli elementi scenici. I primi prototipi sono stati realizzati utilizzando del cartoncino di recupero, impostando un'altezza standard iniziale di circa un metro.
 L'idea preliminare prevedeva lo sviluppo di tre varianti per ogni sagoma. Tuttavia, effettuando i primi test pratici di proiezione tramite delle torce, il gruppo ha ricalibrato l'approccio: la grandezza degli oggetti non poteva essere standardizzata, ma doveva adattarsi alla specifica geometria della forma.
 Di conseguenza, le dimensioni finali degli elementi sono risultate eterogenee, con altezze variabili tra i 50 cm, 70 cm e 1 metro. Il dimensionamento definitivo è stato dettato unicamente dalla resa visiva di ciascun oggetto e dalla sua interazione ottica con la fonte luminosa.
