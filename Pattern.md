@@ -14,9 +14,7 @@ Laura Pesenti (@[LP-ui](https://github.com/laurapesenti)), Camilla Pozzi (@[cami
 
 
 ### Immagine di copertina (narra il concept_cladni)
-![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
-— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
-
+[COVER IMG]
 -------
 
 ### Concept design
@@ -24,25 +22,25 @@ Laura Pesenti (@[LP-ui](https://github.com/laurapesenti)), Camilla Pozzi (@[cami
 #### Prime lavorazioni e proposte
 La fase iniziale di ideazione del concept è partita da un'analisi approfondita di Edipo Re, finalizzata a individuare non soltanto gli eventi narrativi dell'opera, ma soprattutto gli strati tematici e simbolici che la attraversano. Da questa prima lettura sono emersi concetti quali destino, fede, colpa, identità, percezione, trasformazione e rapporto tra uomo e divino, intesi come possibili chiavi interpretative della tragedia. Ogni gruppo ha inoltre realizzato un lotus blossom iniziale per esplorare più a fondo ciò che l'opera poteva offrire.
 
-<img width="550" height="500" alt="lb1" src="https://github.com/user-attachments/assets/bee5cafc-211d-4e0f-b487-167ca5c2061d" />
+<img alt="lb1" src="https://github.com/user-attachments/assets/bee5cafc-211d-4e0f-b487-167ca5c2061d" />
 
 — _lotus blossom iniziale 1_
 
-<img width="665" height="445" alt="Screenshot 2026-06-06 170855" src="https://github.com/user-attachments/assets/375c9807-c696-49d2-b181-6b01f4dc2443" />
+<img  alt="Screenshot 2026-06-06 170855" src="https://github.com/user-attachments/assets/375c9807-c696-49d2-b181-6b01f4dc2443" />
 
 — _lotus blossom iniziale 2_
 
-<img width="665" height="445" alt="MOODBOARD" src="https://github.com/user-attachments/assets/1321f660-42ef-4cf1-9925-f9d7ff5eabe0" />
+<img alt="MOODBOARD" src="https://github.com/user-attachments/assets/1321f660-42ef-4cf1-9925-f9d7ff5eabe0" />
 
 — _moodboard iniziale_
 
 A partire da questi temi è stata avviata una ricerca visiva esplorativa, raccogliendo riferimenti provenienti da differenti ambiti del design, dell’arte e delle arti performative. L’obiettivo era comprendere come ciascun concetto potesse essere tradotto attraverso linguaggi, materiali, forme e atmosfere differenti. Successivamente la ricerca si è ampliata, assumendo un carattere più aperto e associativo: sono stati raccolti immagini, installazioni, spettacoli teatrali, locandine, opere artistiche, riferimenti musicali e sonori, oltre a parole chiave e suggestioni legate sia all’universo di *Edipo Re* sia al linguaggio teatrale contemporaneo.
 
-<img width="665" height="445" alt="blossom" src="https://github.com/user-attachments/assets/c43d1635-5e4a-42b8-a664-49c4f5a8a9aa" />
+<img alt="blossom" src="https://github.com/user-attachments/assets/c43d1635-5e4a-42b8-a664-49c4f5a8a9aa" />
 
 — _lotus blossom divergente collettivo_
 
-<img width="665" height="545" alt="img" src="https://github.com/user-attachments/assets/ed4e66f4-08ae-4e52-abdd-c88725de06a6" />
+<img alt="img" src="https://github.com/user-attachments/assets/ed4e66f4-08ae-4e52-abdd-c88725de06a6" />
 
 — _moodboard divergente collettivo_
 
@@ -50,7 +48,7 @@ A partire da questi temi è stata avviata una ricerca visiva esplorativa, raccog
 Una volta organizzato e clusterizzato il materiale raccolto, è emersa una ricorrenza inattesa. Molti dei riferimenti individuati, pur appartenendo a contesti molto diversi tra loro, condividevano la presenza di strutture ripetitive: forme che si moltiplicano, elementi modulari, trame, rituali, sequenze, gesti reiterati e ritmi sonori basati sulla ripetizione. Anche alcuni riferimenti musicali, in particolare quelli legati alla musica elettronica e techno, evidenziavano come la reiterazione di pattern sonori potesse generare significato, tensione e coinvolgimento.
 Questa osservazione ha portato a riconoscere la ripetizione come un tema trasversale capace di connettere molti degli immaginari emersi durante la ricerca e da questa intuizione è nato il percorso che ha guidato lo sviluppo successivo della scenografia.
  
-<img width="665" height="545" alt="pattern" src="https://github.com/user-attachments/assets/f707d80f-0367-40e0-847d-0a3e180a056d" />
+<img alt="pattern" src="https://github.com/user-attachments/assets/f707d80f-0367-40e0-847d-0a3e180a056d" />
 
 — _moodboard pattern_
 
@@ -60,19 +58,19 @@ La fase convergente ha rappresentato il punto di svolta in cui le riflessioni in
  
 **- Il Confessionale e i Pattern Geometrici nelle Religioni**: L'indagine sulle "gabbie culturali" ha spinto il gruppo a esplorare l'architettura dello spazio sacro e le sue geometrie costrittive. Lo studio si è focalizzato sul confessionale come luogo di riconciliazione e isolamento. In seguito, la ricerca visiva si è quindi estesa ai pattern geometrici presenti nelle diverse religioni e manufatti storici, rintracciando trame ricorsive simili nelle ceramiche a figure nere in stile Tanagra, negli idoli preellenici "a campana" decorati con motivi geometrici e nelle fibule in bronzo della Beozia. Queste textures del sacro offrono la base per uno spazio scenico reticolare, capace di evocare visivamente i vincoli e i tabù che imprigionano i corpi dei personaggi.
 
-<img width="761" height="465" alt="Screenshot 2026-06-07 155352" src="https://github.com/user-attachments/assets/5626dad7-2b47-4440-ac6f-d1dcf85e6d57" />
+<img alt="Screenshot 2026-06-07 155352" src="https://github.com/user-attachments/assets/5626dad7-2b47-4440-ac6f-d1dcf85e6d57" />
 
 — _inspo pattern religiosi_
 
 **- Le Figure di Chladni**: Il legame profondo tra vibrazione invisibile e motivo decorativo ha trovato la sua chiave di volta nello studio delle figure di Chladni. Generate dalla reazione della materia alle frequenze acustiche su una superficie, queste forme d'onda traducono la vibrazione e la risonanza in geometrie perfettamente simmetriche. L'ispirazione estetica ha dialogato con le tassellazioni e i ritmi geometrici trovati in natura e nell'arte: dai cristalli mutanti delle formazioni di ghiaccio di Ryota Kajita ai pattern minimalisti dello Studio Kapitza (per mt masking tape), fino ai rigidi schemi matematici giapponesi degli anni '30 di Mizuki Heitaro e alle trasparenze geometriche del vetro di Katai Taglas. Dopo una prima fase di sketching manuale e autonomo, il gruppo ha scelto di digitalizzare questo processo matematico. Utilizzando l'equazione d'onda implementata sul software TouchDesigner (ispirandosi al lavoro di Paul Bourke e all'estetica visivo-digitale di Ryoji Ikeda), le figure di Chladni sono state trasformate in tassellazioni proiettate in tempo reale, controllabili live tramite un controller MIDI durante la performance.
 
-<img width="962" height="452" alt="Screenshot 2026-06-07 155928" src="https://github.com/user-attachments/assets/45c5e335-bce2-4845-83a3-26627f17dcd3" />
+<img alt="Screenshot 2026-06-07 155928" src="https://github.com/user-attachments/assets/45c5e335-bce2-4845-83a3-26627f17dcd3" />
 
 — _inspo Chladni_
 
 **- Lo Scudo Beotico come Icona Identitaria**: La ricerca sul territorio della Beozia, regione a nord del monte Citerone dove sorge la Tebe di Sofocle, ha portato all'isolamento dello Scudo Beotico, l'elemento visivo più iconico e identitario della Lega Beotica fin dal VI secolo a.C., storicamente impresso sulla monetazione locale. Caratterizzato da una forma ovale con due caratteristiche tacche semicircolari ai lati, questo scudo è stato destrutturato dal gruppo attraverso prove grafiche manuali. Il collettivo ha rielaborato l'archetipo bellico e protettivo per dar vita a un'icona proprietaria contemporanea. Al suo interno sono state innestate le stesse figure di Chladnis generate su TouchDesigner e stilizzate al suo interno. Questo scudo mutante è stato pensato per essere animato live sulla scena tramite il software Tagtool, permettendo al gruppo di stratificare, aggiungere e togliere livelli grafici in tempo reale a seconda dell'evoluzione drammatica del testo.
 
-<img width="480" height="471" alt="beotico" src="https://github.com/user-attachments/assets/d48634a9-c0d5-472e-9f61-60e1d0542e36" />
+<img alt="beotico" src="https://github.com/user-attachments/assets/d48634a9-c0d5-472e-9f61-60e1d0542e36" />
 
 — _scudo beotico_
 
@@ -113,7 +111,18 @@ Nella Scena 11, assistiamo alla sintesi totale e al climax visivo (potenzialment
 Scene 7 e 9: Il Simbolo Rituale e la Stratificazione Dinamica
 In questa fase centrale, l'interazione si sposta su un piano simbolico e performativo, dove il ritmo si fa più serrato, rituale e focalizzato sull'azione coreografica. Il fulcro visivo è uno Scudo scenografico che abbiamo interamente disegnato e costruito affinché diventasse un catalizzatore visivo sul palco. Al suo interno abbiamo innestato diverse texture e pattern geometrici precedentemente estratti dal motore di TouchDesigner. Durante lo svolgimento delle scene 7 e 9, questo scudo cessa di essere un oggetto statico e viene animato in tempo reale attraverso Tagtool. L'operatore interviene live aggiungendo e sottraendo livelli visivi, maschere e contrasti cromatici, assecondando il gesto dei performer e trasformando lo scudo in un oggetto magico, un'estensione dinamica del corpo dell'attore.
 
-[img prove tagtool]
+<img alt="scena7" src="https://github.com/user-attachments/assets/e067f58f-a41c-4de5-a509-cbd0b4d634a3" />
+
+https://github.com/user-attachments/assets/8be38a41-0b6b-40ec-b75d-660a9c65fd6e
+
+— _Tagtool scena 7_
+
+
+https://github.com/user-attachments/assets/08639156-a5c9-452b-8e84-4c38c9687ae7
+
+— _Tagtool scena 9_
+
+
 
 ### Schizzi
 
@@ -121,19 +130,19 @@ In questa fase centrale, l'interazione si sposta su un piano simbolico e perform
 
 — _schizzo scena 3_
 
-<img width="686" height="487" alt="Screenshot 2026-06-07 152554" src="https://github.com/user-attachments/assets/d8b18b1a-7cb9-4324-8569-550f68a973b1" />
+<img alt="Screenshot 2026-06-07 152554" src="https://github.com/user-attachments/assets/d8b18b1a-7cb9-4324-8569-550f68a973b1" />
 
 — _schizzo scena 5_
 
-<img width="686" height="487" alt="Screenshot 2026-06-07 152608" src="https://github.com/user-attachments/assets/5cbd8d0a-7a38-46b1-ba6c-3a475deefa4c" />
+<img alt="Screenshot 2026-06-07 152608" src="https://github.com/user-attachments/assets/5cbd8d0a-7a38-46b1-ba6c-3a475deefa4c" />
 
 — _schizzo scena 7_
 
-<img width="686" height="487" alt="Screenshot 2026-06-07 152615" src="https://github.com/user-attachments/assets/d59d60e1-c048-4f43-a9ad-5fdd6bd147a5" />
+<img  alt="Screenshot 2026-06-07 152615" src="https://github.com/user-attachments/assets/d59d60e1-c048-4f43-a9ad-5fdd6bd147a5" />
 
 — _schizzo scena 9_
 
-<img width="686" height="487" alt="Screenshot 2026-06-07 152621" src="https://github.com/user-attachments/assets/12829a40-6084-4f65-b078-c4ee15262161" />
+<img alt="Screenshot 2026-06-07 152621" src="https://github.com/user-attachments/assets/12829a40-6084-4f65-b078-c4ee15262161" />
 
 — _schizzo scena 11_
 
@@ -153,7 +162,10 @@ TouchDesigner: Utilizzato come motore di calcolo computazionale per l'elaborazio
 
 Tagtool: Impiegato come ambiente di live-painting e animazione estemporanea per le scene 7 e 9, fondamentale per la gestione della stratificazione dei livelli grafici proiettati sullo scudo scenografico.
 
-[img]
+<img alt="scena9" src="https://github.com/user-attachments/assets/835a1ec9-e6e4-410e-b3a1-6ddbf9fc4d44" />
+
+— _Interfaccia Tagtool scena 9_
+
 	
 **Hardware**
 
