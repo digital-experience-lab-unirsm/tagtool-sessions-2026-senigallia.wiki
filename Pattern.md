@@ -79,7 +79,8 @@ A conclusione di questo percorso convergente, il gruppo ha focalizzato l'output 
 
 
 ### Prototipazione 
-
+Abbiamo realizzato delle lastre in carton vegetale come componente analogica del progetto, per evitare che l’intero sistema restasse esclusivamente digitale e per introdurre una dimensione fisica e manipolabile. Le lastrine, tagliate al laser a partire dai pattern derivati dalle figure di Chladni, ci hanno permesso di portare il linguaggio visivo nello spazio reale.
+Sono stati realizzati in modo da utilizzarli per generare ombre e sagome da proiettare sullo sfondo scenico, trasformando i pattern in immagini vive e variabili. In questo modo sono diventate interfacce tra corpo, luce e proiezione, capaci di attivare una dimensione ibrida tra scena fisica e apparato digitale.
 
 https://github.com/user-attachments/assets/658c9061-d6e5-4506-b5ca-e584c5d747a2
 
