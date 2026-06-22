@@ -15,6 +15,7 @@
   <tr>
     <td style="padding: 10px;">
       <p>`frammentazione`, `inversione`, `mistica`, `distorsione`, `ombre`</p>
+    </td>
   </tr>
 </table>
 
