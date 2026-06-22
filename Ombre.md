@@ -1,5 +1,12 @@
 # Verità Opaca
 
+### Immagine di copertina (narra il concept)
+![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
+— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
+
+### Icona dell'intervento (simboleggia il concept)
+<img width="400" height="400" alt="DEF_pattern_2" src="https://urlz.li/e31e7059"/>
+
 ## Abstract 
 In occasione del 10° anniversario della collaborazione tra l'Università degli Studi della Repubblica di San Marino (Unirsm) e il Liceo Classico "G. Perticari" di Senigallia, la messa in scena dell'Edipo Re ha fatto da sfondo al lavoro del gruppo "Ombre", focalizzato sul superamento dell'uso statico e bidimensionale dello schermo di proiezione. L'idea cardine è stata quella di sollevare lo schermo bianco durante lo spettacolo. Questa azione coreografica della macchina scenica ha permesso al pubblico di vedere direttamente il dietro le quinte e il retropalco. Svelando i volumi nascosti e l'architettura nuda del teatro, il progetto ha trasformato lo spazio tecnico in un elemento drammaturgico attivo, animato dalle ombre create da installazioni artigianali e oggetti già presenti in scena.
 
@@ -8,13 +15,6 @@ In occasione del 10° anniversario della collaborazione tra l'Università degli 
 
 ### Crediti
 Miriana Briscese (@[mirianabriscese](#url)), Pierfrancesco Manfrin (@[Pierfrancesco Manfrin](https://github.com/manfriii)), Lorenzo Schillaci (@[SchillaciLorenzo](#url)), Gianmatteo Zerbini Marenzi (@[gianmatteozerbini](#url))
-
-### Icona dell'intervento (simboleggia il concept)
-<img width="400" height="400" alt="DEF_pattern_2" src="https://urlz.li/e31e7059"/>
-
-### Immagine di copertina (narra il concept)
-![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
-— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
 
 -------
 
