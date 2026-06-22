@@ -54,6 +54,7 @@ A seguito dell'incontro, la classe dell'UniRSM ha condotto un secondo brainstorm
 Selezionate le parole chiave emerse dal brainstorming (sangue, misticismo, oppressione, frammentazione, dualismo), il gruppo ha progettato dei modelli espositivi in grado di tradurre scenicamente queste sensazioni.
 
 Da questo studio sono state delineate quattro macro-proposte iniziali:
+
 `1 Monolite`
 
 `2 Ombre`
@@ -243,7 +244,20 @@ Da queste considerazioni, pertanto, il motivo per cui le ombre saranno mobili, t
 </table>
 
 ## Funzionalità
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
+#### Scene 2 e 3
+Con passo felpato, due figure misteriose sorreggono due torce, con luce diffusa. Camminano e raggiungono due posizioni, quasi che sembra siano in ritardo. Uno dei due copre il proiettore.
+
+Compare una figura indistinta. Poi ne compare una seconda. No, è una a composta. Ancora no, sono due figure che si sovrappongono. Una si ingrandisce e una rimpicciolisce, quasi che fanno venire mal di testa questi cambi di nitidezza.
+
+Si va avanti ad oltranza, fino a che, con dei movimenti indistinti, un'ombra sparisce, il proiettore scoperto nuovamente, e di nuovo, vuoto sullo sfondo.
+
+#### Scena 7
+Questa volta le ombre sono molto più indistinte, sembrano delle linee sfumate, contorte.
+
+Dietro le quinte in realtà sono utilizzati due pattern, realizzati seguendo il modello dei Chaldni.
+
+#### Scene 9, 10, 10bis, 11
+Ed ecco che ritornano quelle figure di prima. In quest'occasione però cambia un poco il movimento delle due fonti di luce, segue il tenore della storia. Una delle due sta ruotando! Fa un giro di 180 gradi e... non ci sono più palazzi ma alberi! Anche l'altra ombre muta forma!
 
 ## Tecnologia
 
