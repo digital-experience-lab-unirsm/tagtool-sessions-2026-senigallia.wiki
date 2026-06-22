@@ -98,7 +98,19 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
       <img src="https://urlz.li/a6812812" width="100%" style="border-color: transparent;"> <!-- DSCF0269.jpg -->
     </td>
     <td style="padding: 0;">
-      <img src="https://urlz.li/501fcd7f" width="100%" style="border-color: transparent;"> <!-- DSCF0269.jpg -->
+      <img src="https://urlz.li/501fcd7f" width="100%" style="border-color: transparent;"> <!-- DSCF0276.jpg -->
+    </td>
+  </tr>
+
+  <tr>
+    <td style="padding: 0;">
+      <img src="https://urlz.li/dc1b5149" width="100%" style="border-color: transparent;"> <!-- DSCF0359.jpg -->
+    </td>
+    <td style="padding: 0;">
+      <img src="https://urlz.li/c78d53ab" width="100%" style="border-color: transparent;"> <!-- DSCF0364.jpg -->
+    </td>
+    <td style="padding: 0;">
+      <img src="https://urlz.li/9b0306da" width="100%" style="border-color: transparent;"> <!-- DSCF0379.jpg -->
     </td>
   </tr>
 </table>
