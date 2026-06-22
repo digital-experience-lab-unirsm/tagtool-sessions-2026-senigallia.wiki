@@ -13,7 +13,7 @@ Giulia Biscetti (@[giuliabiscetti](https://github.com/giuliabiscetti)), Caterina
 ![Icon example](https://github.com/user-attachments/assets/ccf1422d-05b2-43e6-8d06-2638cf8397cb)
 
 ### Immagine di copertina (narra il concept)
-![Cover image]<img width="4680" height="auto" alt="DSCF0871" src="https://github.com/user-attachments/assets/99ddf13d-fec2-4102-9084-f458f88e60d2" />
+<img width="4680" height="auto" alt="DSCF0871" src="https://github.com/user-attachments/assets/99ddf13d-fec2-4102-9084-f458f88e60d2" />
 > *Edipo re, Teatro di Senigallia "La Fenice"*
 -------
 
@@ -35,9 +35,29 @@ Questo processo di clusterizzazione è stato fondamentale: l'esito di questo pas
 
 <blockquote><em>board cluster collettiva</em></blockquote>
 
+Subito dopo aver concluso le nostre ricerche individuali, abbiamo unito e condiviso tutte le immagini che ognuno di noi aveva raccolto. Questa operazione è avvenuta in modo molto rapido e istintivo: abbiamo accostato i diversi riferimenti visivi posizionandoli l'uno di fianco all'altro secondo criteri di assonanza immediata.
+
+Alcuni collegamenti sono nati per l'affinità di un determinato tema, altri per coerenza cromatica o di colore, e altri ancora per analogie concettuali o di atmosfera. Questo processo di accostamento veloce ha permesso alle diverse ricerche individuali di fondersi visivamente, facendo emergere in pochissimo tempo i primi veri e propri cluster visivi e le connessioni formali che avrebbero poi guidato lo sviluppo del progetto.
+
 <img width="11248" height="auto" alt="foto_raggruppo" src="https://github.com/user-attachments/assets/7c595503-20d2-43d4-8114-7b837ccd3798" />
+
+<blockquote><em>raggruppamento immagini condivise</em></blockquote>
+
+Questo processo di accostamento veloce ci ha permesso, in un secondo momento, di analizzare e suddividere nel profondo tutte le immagini raccolte. Abbiamo iniziato a organizzare i riferimenti in gruppi simili tra loro, cercando di capire se anche attraverso il puro linguaggio visivo potessero emergere e crearsi nuove categorie concettuali a cui non avevamo pensato inizialmente.
+
+Questo metodo di raggruppamento visivo ha svelato connessioni inaspettate: l'estetica di certe trame e atmosfere ha dato una forma concreta a concetti astratti, aiutandoci a definire meglio i confini delle nostre macro-tematiche e a strutturare i successivi cluster con una coerenza visiva molto più forte.
+
 <img width="11248" height="auto" alt="foto_raggruppo2" src="https://github.com/user-attachments/assets/02b98f40-9a00-4953-a3b3-e65d416b7ded" />
+
+<blockquote><em>creazione di macro-tematiche</em></blockquote>
+
+Dall'analisi approfondita di questi gruppi di immagini e dal confronto tra le diverse categorie, è emerso chiaramente che una macro-tematica spiccava su tutte le altre per forza visiva e coerenza concettuale. Abbiamo deciso di isolare questo nucleo specifico e di nominarlo formalmente "macro" / "carne".
+
+Questa tematica ha catalizzato l'attenzione del gruppo perché riusciva a sintetizzare perfettamente l'evoluzione drammaturgica dello spettacolo: la transizione dell'identità del re da una dimensione monumentale e distaccata a una condizione puramente biologica e vulnerabile. L'estetica viscerale e ravvicinata della carne, emersa prepotentemente attraverso il raggruppamento delle immagini, è diventata così il fulcro visivo ed espressivo da sviluppare nell'installazione finale.
+
 <img width="22528" height="auto" alt="foto_raggruppo3" src="https://github.com/user-attachments/assets/43e2ed40-c0b0-4629-b673-8c1dfa5bb58e" />
+
+<blockquote><em>nucleo individuato</em></blockquote>
 
 #### Premessa e Percorso Concettuale
 Premessa: Edipo è un’identità costruita su strati falsi che, attraverso la rivelazione, si disgregano fino a riportarlo a una condizione umana primordiale.
