@@ -61,6 +61,8 @@ Definita questa disposizione spaziale di massima, è iniziata la fase di ricerca
 * **Generazione visiva:** le tipologie di ombre e le tecniche pratiche e materiche per generarle.
 * **Integrazione spaziale:** l'interazione tra le ombre stesse e le videoproiezioni, sfruttando lo spazio scenico liberato dallo schermo sollevato.
 
+###Moodboard
+
 ![alt](https://urlz.li/ce1503f1)
 
 Questa sezione illustra la ricerca visiva volta a definire l'identità e l'impronta stilistica delle ombre. L'obiettivo è stato trasformare l'ombra in uno strumento narrativo in grado di immergere totalmente lo spettatore nello spettacolo, utilizzandola per veicolare in modo preciso il mood e le sensazioni richieste da ogni singola scena.
@@ -70,7 +72,11 @@ I materiali ottimali da impiegare.
 La cinetica e la movimentazione delle ombre sul palco.
 Questo processo ha richiesto una pianificazione rigorosa dello spazio di lavoro, costringendo il gruppo ad affrontare una notevole criticità progettuale: la necessità di calibrare e definire l'intero intervento alla cieca, senza aver mai potuto effettuare un sopralluogo preventivo all'interno del teatro.
 
+###Casi Studio
+
 ![alt](https://urlz.li/aceb00fa)
+
+###Altre considerazioni di riferimento
 ![alt](https://urlz.li/901efedc)
 ![alt](https://urlz.li/a60a25f5)
 
