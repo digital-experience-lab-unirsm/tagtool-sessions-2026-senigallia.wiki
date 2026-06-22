@@ -7,7 +7,7 @@ In occasione del 10° anniversario della collaborazione tra l'Università degli 
 `Lorem`, `Ipsum`, `Lorem ipsum`, `Lorem`
 
 ### Crediti
-Miriana Briscese (@[nickname GitHub](#url)), Pier Francesco Manfrii (@[nickname GitHub](#url)), Lorenzo Schillaci (@[nickname GitHub](#url)), Gianmatteo Zerbini Marenzi (@[nickname GitHub](#url))
+Miriana Briscese (@[nickname GitHub](#url)), Pier Francesco Manfrii (@[[Pierfrancesco Manfrin](https://github.com/manfriii)](#url)), Lorenzo Schillaci (@[nickname GitHub](#url)), Gianmatteo Zerbini Marenzi (@[nickname GitHub](#url))
 
 ### Icona dell'intervento (simboleggia il concept)
 ![Icon example](https://media3.giphy.com/media/26ufhUp00gyiOwdig/giphy.gif?cid=ecf05e473pnknnbvek77wa4qcdmhaccef8dws21wrfftrfaj&rid=giphy.gif&ct=g)
