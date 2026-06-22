@@ -142,7 +142,23 @@ Durante le prove reali con il microscopio, ci siamo resi conto che le immagini e
 ### Sperimentazione tra Tagtool e Stream Diffusion
 L'introduzione di Tagtool ha aperto ufficialmente la fase di sviluppo tecnico del sistema interattivo. Abbiamo collegato l'output del disegno live a Stream Diffusion, un motore di intelligenza artificiale real-time operante all'interno di TouchDesigner.
 
-In questo modo, il gesto grafico digitale eseguito sul touch screen ha smesso di essere un semplice tratto bidimensionale ed è diventato il canale di input, l'impalcatura strutturale, per la generazione guidata dell'IA. Durante le prime sessioni di sperimentazione congiunta tra i due software, il sistema ha iniziato a rispondere con precisione ai nostri input: i tratti semplici e controllati disegnati live venivano istantaneamente elaborati e tradotti dall'algoritmo, che vi proiettava sopra le morfologie organiche desiderate. Con questa pipeline siamo riusciti a ottenere i primi risultati visivi concreti, vedendo finalmente materializzarsi sullo schermo quelle textures di piume, muffe e tessuti viscerali che cercavamo fin dall'inizio del progetto.
+In questo modo, il gesto grafico digitale eseguito sul touch screen ha smesso di essere un semplice tratto bidimensionale ed è diventato il canale di input, l'impalcatura strutturale, per la generazione guidata dell'IA. 
+L’obiettivo non era soltanto produrre immagini decorative, ma verificare come il gesto manuale potesse attivare e trasformare texture visive coerenti con l’evoluzione narrativa di Edipo Re: dalla presenza enigmatica della Sfinge alla contaminazione progressiva, fino alla rivelazione e alla disgregazione finale dell’identità di Edipo.
+
+Sono stati esplorati diversi segni, pattern e prompt, osservando la relazione tra qualità del tratto, densità del disegno, movimento e immagini generate. In particolare, sono stati selezionati tre immaginari principali: piume, muffe e carne. Le immagini di riferimento sono state sviluppate attraverso prompt dedicati, orientati rispettivamente alla formazione di piume realistiche in movimento, alla crescita microscopica di muffe giallo-ocra e a una materia organica composta da muscoli e tendini.
+
+Il primo prototipo è stato progettato per la scena 1, associata alla Sfinge. A partire da segni disegnati live, il sistema genera un campo visivo di piume che progressivamente riempie l’intero schermo. Le piume vengono animate e successivamente rimpicciolite, lasciando spazio a un nuovo ciclo di formazione: un loop che richiama l’enigma, il movimento e la natura ambigua della figura della Sfinge.
+
+Il secondo prototipo è stato sviluppato per la scena 4, nel momento in cui Edipo comincia ad avvicinarsi alla verità. In questo caso il segno attiva una crescita di muffe, pensata come processo di contaminazione lenta e inarrestabile. La texture si espande e si addensa fino a occupare la superficie, per poi dissolversi in uno schermo nero. La scomparsa dell’immagine anticipa visivamente la frattura della certezza e l’emergere di una verità ancora non pienamente visibile.
+
+Il terzo prototipo riguarda la scena 12, quando Edipo scopre definitivamente la verità. È stata scelta una materia viscerale composta da carne, muscoli e tendini, che formano un'architettura oscura, immagine utilizzata come metafora della perdita del ruolo regale e del ritorno a una condizione umana, fragile e organica. A differenza degli altri due video, l’immagine parte già a schermo pieno: la materia viene poi cancellata lentamente attraverso il gesto, fino a lasciare il nero. Questa sottrazione progressiva diventa un segno di disgregazione, spoliazione e annullamento dell’identità costruita.
+
+L’intero processo ha quindi permesso di testare Tagtool non solo come strumento di disegno live, ma come dispositivo performativo capace di trasformare il segno in materia scenica dinamica. L'obiettivo è stato quello di poter gestire e variare in live la scenografia. La prototipazione ha reso possibile definire una grammatica visiva fatta di accumulo, crescita, ripetizione, cancellazione e vuoto, collegando direttamente l’azione del performer alla progressiva trasformazione psicologica e narrativa di Edipo.
+
+https://vimeo.com/1203551798?share=copy&fl=sv&fe=ci
+https://vimeo.com/1203551883?share=copy&fl=sv&fe=ci
+https://vimeo.com/1203551917?share=copy&fl=sv&fe=ci
+
 
 <img width="268" height="auto" alt="WhatsApp Video 2026-06-22 at 16 39 43-gif-manuale" src="https://github.com/user-attachments/assets/a426f737-42cd-481d-8242-b54f21082fe6" />
 <img width="270" height="auto" alt="WhatsApp Video 2026-06-22 at 16 39 45-gif-manuale" src="https://github.com/user-attachments/assets/d99f0326-1fcd-41c6-9524-ba93e0e5b765" />
