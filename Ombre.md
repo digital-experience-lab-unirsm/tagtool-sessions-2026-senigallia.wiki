@@ -47,6 +47,17 @@ Definita questa disposizione spaziale di massima, è iniziata la fase di ricerca
 
 ![alt](https://urlz.li/ce1503f1)
 
+Questa sezione illustra la ricerca visiva volta a definire l'identità e l'impronta stilistica delle ombre. L'obiettivo è stato trasformare l'ombra in uno strumento narrativo in grado di immergere totalmente lo spettatore nello spettacolo, utilizzandola per veicolare in modo preciso il mood e le sensazioni richieste da ogni singola scena.
+Un passaggio cruciale di questa fase è stata la transizione dal concept teorico allo sviluppo pratico per la messa in scena. Si è proceduto ad analizzare la struttura dell'opera, valutando:
+Le tempistiche e le necessità di ogni singola scena.
+I materiali ottimali da impiegare.
+La cinetica e la movimentazione delle ombre sul palco.
+Questo processo ha richiesto una pianificazione rigorosa dello spazio di lavoro, costringendo il gruppo ad affrontare una notevole criticità progettuale: la necessità di calibrare e definire l'intero intervento alla cieca, senza aver mai potuto effettuare un sopralluogo preventivo all'interno del teatro.
+
+![alt](https://urlz.li/ce1503f1)
+![alt](https://urlz.li/901efedc)
+![alt](https://urlz.li/a60a25f5)
+
 ## Prototipazione 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
 
