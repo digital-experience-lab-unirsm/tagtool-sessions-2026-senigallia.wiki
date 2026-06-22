@@ -108,15 +108,15 @@ Nella Scena 11, assistiamo alla sintesi totale e al climax visivo (potenzialment
 
 
 
-<img width="300" height="300" alt="Screenshot 2026-05-23 at 14 36 27" src="https://github.com/user-attachments/assets/54470f71-cbf3-4bfa-8b2e-45fc84cf5532" />
-<img width="300" height="300" alt="Screenshot 2026-05-23 at 14 35 48" src="https://github.com/user-attachments/assets/cf20cddb-5679-4fa1-ae93-156f8a982df9" />
-<img width="300" height="300" alt="Screenshot 2026-05-23 at 14 36 52" src="https://github.com/user-attachments/assets/fbed2c10-e78c-4377-ad57-77efa2e586cc" />
+<img width="260" height="260" alt="Screenshot 2026-05-23 at 14 36 27" src="https://github.com/user-attachments/assets/54470f71-cbf3-4bfa-8b2e-45fc84cf5532" />
+<img width="260" height="260" alt="Screenshot 2026-05-23 at 14 35 48" src="https://github.com/user-attachments/assets/cf20cddb-5679-4fa1-ae93-156f8a982df9" />
+<img width="260" height="260" alt="Screenshot 2026-05-23 at 14 36 52" src="https://github.com/user-attachments/assets/fbed2c10-e78c-4377-ad57-77efa2e586cc" />
 
 
-<img width="1100" height="824" alt="Screenshot 2026-06-22 at 17 51 16" src="https://github.com/user-attachments/assets/2fa4f158-e776-4a5c-a2d3-b6d63c55c9d4" />
-<img width="1122" height="840" alt="Screenshot 2026-06-22 at 17 50 12" src="https://github.com/user-attachments/assets/9270f03f-1eb9-4788-8a46-b102de706e03" />
-<img width="1122" height="840" alt="Screenshot 2026-06-22 at 17 48 14" src="https://github.com/user-attachments/assets/8b0341e5-cd91-4ed1-a4e3-9ece96fd7e72" />
-<img width="1122" height="840" alt="Screenshot 2026-06-22 at 17 51 16" src="https://github.com/user-attachments/assets/eae62c27-9911-4574-b19e-8e83198a5166" />
+<img width="800" height="599" alt="Screenshot 2026-06-22 at 17 51 16" src="https://github.com/user-attachments/assets/2fa4f158-e776-4a5c-a2d3-b6d63c55c9d4" />
+<img width="800" height="599" alt="Screenshot 2026-06-22 at 17 50 12" src="https://github.com/user-attachments/assets/9270f03f-1eb9-4788-8a46-b102de706e03" />
+<img width="800" height="599" alt="Screenshot 2026-06-22 at 17 48 14" src="https://github.com/user-attachments/assets/8b0341e5-cd91-4ed1-a4e3-9ece96fd7e72" />
+<img width="800" height="599" alt="Screenshot 2026-06-22 at 17 51 16" src="https://github.com/user-attachments/assets/eae62c27-9911-4574-b19e-8e83198a5166" />
 
 
 Scene 7 e 9: Il Simbolo Rituale e la Stratificazione Dinamica
