@@ -225,7 +225,7 @@ Dal punto di vista visivo e narrativo, la differenziazione del linguaggio grafic
 
 
 <img width="1200" height="auto" alt="DSCF0991" src="https://github.com/user-attachments/assets/1259719e-f609-492b-88d4-c840eab870d1" />
-<img width="6240" height="4160" alt="DSCF0991" src="https://github.com/user-attachments/assets/1259719e-f609-492b-88d4-c840eab870d1" />
+
 
 
 
