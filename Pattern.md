@@ -105,14 +105,24 @@ Il nostro ingresso nello spettacolo avviene in punta di piedi, abbracciando una 
 Scene 5 e 11: La Matrice Digitale e la Risoluzione dello Spazio
 Questi due momenti rappresentano la nascita e la successiva espansione del codice digitale puro all'interno dello spazio scenico, un'evoluzione geometrica gestita interamente tramite TouchDesigner. Nella Scena 5, l'approccio è minimale e architettonico. La tecnologia digitale fa la sua comparsa in modo discreto, configurandosi sullo schermo del teatro come una feritoia orizzontale, una linea d'orizzonte luminosa composta da una stringa modulare (disposta su una riga da 12 tasselli virtuali o su due file da 6). Il ritmo è sospeso e le figure di Chladni scorrono confinate in questo taglio di luce, suggerendo una complessità che sta per emergere. 
 Nella Scena 11, assistiamo alla sintesi totale e al climax visivo (potenzialmente privo di supporto audio per dare massimo risalto all'impatto visivo). Quel confine orizzontale crolla: lo schermo del teatro viene occupato interamente, svelando una monumentale matrice quadrata da 36 tasselli (6 righe per 6). Le equazioni matematiche esplodono sull'intera superficie in un gioco sincopato di scomposizioni, variazioni di scala, pieni e vuoti digitali, avvolgendo lo spazio in un'architettura di pura luce generativa.
+<br>
+<br>
+
+<img alt="Screenshot 2026-05-23 at 14 36 27" src="https://github.com/user-attachments/assets/54470f71-cbf3-4bfa-8b2e-45fc84cf5532" />
+<img alt="Screenshot 2026-05-23 at 14 35 48" src="https://github.com/user-attachments/assets/cf20cddb-5679-4fa1-ae93-156f8a982df9" />
+<img alt="Screenshot 2026-05-23 at 14 36 52" src="https://github.com/user-attachments/assets/fbed2c10-e78c-4377-ad57-77efa2e586cc" />
+
+<br>
+<br>
 
 
-
-<img width="280" height="280" alt="Screenshot 2026-05-23 at 14 36 27" src="https://github.com/user-attachments/assets/54470f71-cbf3-4bfa-8b2e-45fc84cf5532" />
-<img width="280" height="280" alt="Screenshot 2026-05-23 at 14 35 48" src="https://github.com/user-attachments/assets/cf20cddb-5679-4fa1-ae93-156f8a982df9" />
-<img width="280" height="280" alt="Screenshot 2026-05-23 at 14 36 52" src="https://github.com/user-attachments/assets/fbed2c10-e78c-4377-ad57-77efa2e586cc" />
-
-
+<img alt="Screenshot 2026-06-22 at 17 49 28" src="https://github.com/user-attachments/assets/6b769424-20b8-42e3-b24e-25d49b339051" />
+<br>
+<img alt="Screenshot 2026-06-22 at 17 50 00" src="https://github.com/user-attachments/assets/7e4d28c7-8f8a-48bc-bc18-750f1cc4cd52" />
+<br>
+<img width="1122" height="840" alt="Screenshot 2026-06-22 at 17 48 14" src="https://github.com/user-attachments/assets/087c8e10-4f99-497a-b272-925219cb6505" />
+<br>
+<br>
 
 
 
