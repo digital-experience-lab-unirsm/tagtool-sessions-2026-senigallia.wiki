@@ -7,7 +7,7 @@ In occasione del 10° anniversario della collaborazione tra l'Università degli 
 `frammentazione`, `inversione`, `mistica`, `distorsione`, `ombre`
 
 ### Crediti
-Miriana Briscese (@[mirianabriscese](#url)), Pier Francesco Manfrii (@[Pierfrancesco Manfrin](https://github.com/manfriii)), Lorenzo Schillaci (@[SchillaciLorenzo](#url)), Gianmatteo Zerbini Marenzi (@[nickname GitHub](#url))
+Miriana Briscese (@[mirianabriscese](#url)), Pier Francesco Manfrii (@[Pierfrancesco Manfrin](https://github.com/manfriii)), Lorenzo Schillaci (@[SchillaciLorenzo](#url)), Gianmatteo Zerbini Marenzi (@[gianmatteozerbini](#url))
 
 ### Icona dell'intervento (simboleggia il concept)
 ![Icon example](https://media3.giphy.com/media/26ufhUp00gyiOwdig/giphy.gif?cid=ecf05e473pnknnbvek77wa4qcdmhaccef8dws21wrfftrfaj&rid=giphy.gif&ct=g)
