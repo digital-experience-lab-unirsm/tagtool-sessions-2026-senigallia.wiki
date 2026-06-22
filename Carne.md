@@ -13,8 +13,8 @@ Giulia Biscetti (@[giuliabiscetti](https://github.com/giuliabiscetti)), Caterina
 ![Icon example](https://github.com/user-attachments/assets/ccf1422d-05b2-43e6-8d06-2638cf8397cb)
 
 ### Immagine di copertina (narra il concept)
-![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
-> *didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)*
+![Cover image]<img width="4680" height="auto" alt="DSCF0871" src="https://github.com/user-attachments/assets/99ddf13d-fec2-4102-9084-f458f88e60d2" />
+> *Edipo re, Teatro di Senigallia "La Fenice"*
 -------
 
 ### Concept design
@@ -137,7 +137,6 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 <img width="4680" height="auto" alt="DSCF0889" src="https://github.com/user-attachments/assets/fc049414-d3c1-4764-833d-838fbb01e75c" />
 <img width="4680" height="auto" alt="DSCF0883" src="https://github.com/user-attachments/assets/2dcc12e3-5ccc-44fb-a765-d3c7c7dd4b50" />
 <img width="4680" height="auto" alt="DSCF0874" src="https://github.com/user-attachments/assets/532a8754-f5aa-4c12-8d30-a472eedbe85f" />
-<img width="4680" height="auto" alt="DSCF0871" src="https://github.com/user-attachments/assets/99ddf13d-fec2-4102-9084-f458f88e60d2" />
 
 
 ### Commento e conclusioni
