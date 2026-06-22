@@ -32,11 +32,13 @@ Gianmatteo Zerbini Marenzi (@[gianmatteozerbini](#url))
 
 -------
 
-## Concept design
-
-### Prime lavorazioni e proposte (fase divergente)
+## Concept design - Prime lavorazioni e proposte (fase divergente)
+<table>
+<tr>
 Il processo ha preso avvio dall'incontro con il regista e gli studenti-attori del liceo Classico, passaggio fondamentale per inquadrare il tema e la direzione artistica che si intendeva dare allo spettacolo.
 Nella stessa giornata, un brainstorming congiunto tra gli studenti universitari e il gruppo teatrale ha permesso di sintetizzare le prime proposte progettuali. È proprio durante questa sessione collaborativa che è emerso per la prima volta il concept chiave del gruppo: le ombre.
+</tr>
+</table>
 
 ![alt](https://urlz.li/2188a750) <blockquote><em>Post it realizzati dagli studenti</em></blockquote>
 
