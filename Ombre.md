@@ -65,7 +65,7 @@ Da questo studio sono state delineate quattro macro-proposte iniziali:
 <table>
   <tr>
     <td style="padding: 10px;">
-      <img src="https://urlz.li/bc30d624" width="1500">
+      <img src="https://urlz.li/bc30d624" width="300">
     </td>
     <td style="padding: 10px;">
       <p>Tra i concept generati, l'opzione che ha suscitato maggiore interesse prevedeva proprio l'uso di ombre sullo sfondo, mantenendo lo schermo superiore parzialmente attivo.
