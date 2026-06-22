@@ -131,9 +131,9 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 
 ### Prove preliminari
 
-<img width="280" height="auto" src="https://urlz.li/4e3d6497" />
-<img width="280" height="auto" src="https://urlz.li/a6812812" />
-<img width="280" height="auto" src="https://urlz.li/501fcd7f" />
+<img width="290" height="auto" src="https://urlz.li/4e3d6497" />
+<img width="290" height="auto" src="https://urlz.li/a6812812" />
+<img width="290" height="auto" src="https://urlz.li/501fcd7f" />
 
 <table style="margin: 0; padding: 0; border-collapse: collapse;">
   <tr>
