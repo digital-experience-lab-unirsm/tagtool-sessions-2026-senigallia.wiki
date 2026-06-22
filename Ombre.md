@@ -59,8 +59,22 @@ Questo processo ha richiesto una pianificazione rigorosa dello spazio di lavoro,
 ![alt](https://urlz.li/a60a25f5)
 
 ## Prototipazione 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
+Fase Esecutiva: Sviluppo Morfologico
+Definito il concept generale, la fase esecutiva si è concentrata sullo studio pratico e sulla realizzazione delle sagome. Il gruppo ha sviluppato diverse tipologie di forme, progettate per integrarsi organicamente all'interno delle scene.
+Durante lo sviluppo, l'intero processo di design è stato rigorosamente vincolato a due direttive progettuali fondamentali per la corretta fruizione dello spettacolo:
+* **Astrazione formale**: Pur partendo da concetti definiti, ogni forma è stata progettata per non risultare mai troppo esplicita o didascalica. Mantenere un calibrato grado di astrazione era necessario per lasciare al pubblico totale libertà interpretativa.
+* **Gestione del carico visivo:** Le strutture, e di conseguenza le ombre proiettate, sono state concepite per non risultare pesanti o visivamente invadenti. L'obiettivo primario era preservare la gerarchia e la leggibilità della scena, mantenendo il focus dello spettatore fisso sugli attori e sull'azione teatrale, evitando che il fondale si trasformasse in un elemento di distrazione.
 
+Nel pieno rispetto di questi parametri, la progettazione visiva si è articolata in tre macro-categorie principali:
+
+* **Macerie**: Sagome che si intersecano tra loro creando scheletri di strutture non lineari, visivamente riconducibili a dei ruderi in rovina.
+* **Forme composte e libere**: Geometrie spigolose e astratte, prive di un significato apparente, progettate per lasciare spazio alla libera interpretazione dello spettatore durante il momento della proiezione.
+* **Forme mutabili:** Strutture visive dinamiche, capaci di trasformarsi in scena. Questa categoria comprende elementi architettonici (come archi e scenari cittadini) che mutano svelando figure umanoidi, affiancati a sagome che evocano ambienti boschivi e naturalistici.
+
+![alt](https://urlz.li/bc33a158)
+![alt](https://urlz.li/8f811e0e)
+![alt](https://urlz.li/6516dc97)
+![alt](https://urlz.li/c08b28d4)
 ### Lorem ipsum
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
 
