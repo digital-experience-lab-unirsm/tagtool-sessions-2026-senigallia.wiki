@@ -84,8 +84,8 @@ In parallelo alla ricerca formale e visiva, il gruppo ha lavorato all'individuaz
 Una volta definito il ruolo narrativo dell'intervento, la ricerca si è concentrata sulla definizione delle forme, dei materiali e delle caratteristiche strutturali delle “trappole di luce”, aprendo la strada alle successive attività di prototipazione e sperimentazione tecnica che avrebbero portato alla realizzazione finale del progetto.
 
 ### Prototipazione 
-![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
-— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
+
+<img width="850" height="600" alt="IMG_5619 copia" src="https://github.com/user-attachments/assets/96543f88-c91e-44b4-a09b-b26240991e6b" />
 
 Lo sviluppo progettuale delle vele trae ispirazione dalle scenografie teatrali, in cui grandi teli bianchi e irregolari venivano impiegati per conferire profondità e carattere alla scena. Successivamente, è stato condotto uno studio approfondito sugli oggetti di scena utilizzati da attori e "movimentatori", con l'obiettivo di adattare l'elemento della vela al contesto specifico.
 
@@ -95,7 +95,7 @@ L'uso delle vele è stato concepito sia in funzione riflettente sia come "trappo
 
 La scelta del rivestimento ha richiesto una ricerca approfondita sui materiali, mirata a individuare un tessuto che riflettesse la luce, fosse elastico e, al contempo, permettesse una retroproiezione ottimale senza arrecare disturbo visivo agli spettatori. La scelta è ricaduta sulla Lycra, materiale che soddisfa pienamente tutti i requisiti tecnici. Il tessuto è stato infine ancorato al filo di ferro attraverso una cucitura continua, con punti distanziati di circa 0,5 cm l'uno dall'altro.
 
-<img width="850" height="600" alt="IMG_5619 copia" src="https://github.com/user-attachments/assets/96543f88-c91e-44b4-a09b-b26240991e6b" />
+<img width="1200" height="801" alt="PHOTO-2026-05-25-18-39-00" src="https://github.com/user-attachments/assets/db805072-623e-4bac-a0bb-356a48f5b499" />
 
 
 ### Sperimentazione del linguaggio grafico
