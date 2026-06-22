@@ -92,10 +92,10 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 <table>
   <tr>
     <td style="padding: 0;">
-      <img src="https://urlz.li/4e3d6497" width="100%"> <!-- _DSF4414.jpg -->
+      <img src="https://urlz.li/4e3d6497" width="100%" style="border-color: transparent;"> <!-- _DSF4414.jpg -->
     </td>
     <td style="padding: 0;">
-      <img src="https://urlz.li/a6812812" width="100%"> <!-- DSCF0269.jpg -->
+      <img src="https://urlz.li/a6812812" width="100%" style="border-color: transparent;"> <!-- DSCF0269.jpg -->
     </td>
   </tr>
 </table>
