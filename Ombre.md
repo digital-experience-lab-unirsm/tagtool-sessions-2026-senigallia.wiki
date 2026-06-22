@@ -78,6 +78,17 @@ Questo processo ha richiesto una pianificazione rigorosa dello spazio di lavoro,
 
 ### Casi Studio
 
+#### Moun - Teatro Gioco Vita
+"Ai genitori di Moun il loro paese, in preda alla follia della guerra, sembra ormai non offrire nessun futuro. Con un atto disperato decidono di abbandonare al mare l’unica figlia, nella speranza che, lontano dalla guerra, avrà una possibilità di salvezza. Moun attraversa l’oceano dentro una scatola di bambù e arriva “al di là” del mare, dove su una spiaggia un’altra coppia la trova, la porta in salvo e l’adotta. Moun cresce così in una famiglia che la ama, circondata da fratelli e sorelle. Arriva però il giorno in cui le sono rivelate le sue vere origini e Moun si trova a fare i conti con la propria storia… ”Moun è una storia che nonostante tratti temi forti come l’abbandono, l’adozione, la nostalgia e la costruzione di sé, trasmette un senso di grande serenità. La sua forza consiste proprio nel contrasto tra la gravità dei temi trattati e la grande leggerezza con cui sono enunciati. Questa leggerezza poetica è resa sulla scena da immagini d’ombra dai toni pastello, acquerellati, e da ritmi calmi e distesi, che donano un’atmosfera di pace che informa tutta l’azione scenica e anche la recitazione" ().
+
+#### Piccolo Asmodeo - Teatro Gioco Vita
+"Sotto sotto, nelle viscere della terra, dove la luce del sole non arriva mai e dove i merli non cantano sugli alberi, abita Piccolo Asmodeo. Asmodeo è buono, troppo buono per poter vivere tranquillamente nel mondo dei Fuochi e dei Sospiri. Essere cattivo proprio non gli riesce e nemmeno gli interessa e questo, per la sua famiglia, è un grande problema. Per riparare a questo Asmodeo viene sottoposto ad una vera prova e mandato nel mondo della Luce e della Terra. Ignaro dell’uomo e delle sue abitudini, assolutamente inconsapevole di quello che lo aspetta, da quel momento Asmodeo si trova coinvolto in una girandola d’incontri di ogni tipo. Piccolo Asmodeo è una favola sul bene e sul male di Ulf Stark, uno dei più affermati scrittori contemporanei per ragazzi. Con sottile ironia ma anche con delicata poesia, con momenti di sana comicità ma anche con acuta problematicità, l’autore ci racconta, senza mai cadere in facili moralismi, di un novello Mefistofele alla ricerca del suo Faust" ().
+
+#### Circoluna - Teatro Gioco Vita
+"Benvenuti a CIRCOLUNA!! …l’unico, il solo, l’autentico circo d’ombre al mondo. Un circo dove tutti gli artisti sono ombre e fanno magie! acrobazie! trasformazioni!
+
+Circoluna è uno spettacolo d’ombre e di luci che parla dell’ombra e della luce utilizzando un linguaggio ironico e leggero, basato sul piacere della sorpresa, dell’incantamento e della meraviglia. A condurre i bambini sono Lucetta, la rappresentatrice, e Achille, il domatore d’ombre, le sole presenze in carne ed ossa in questo magico mondo circense: sono loro a tradurre lo strano linguaggio degli “ombraristi” in espressioni verbali giocose e irriverenti, sono loro a dipanare i fili di una storia, allo stesso tempo semplice e drammatica, che intrecciandosi con il normale svolgersi dei numeri del circo tiene il piccolo spettatore in suspense fino alla fine. Circoluna è infatti anche un’avventura straordinaria: qualcosa di “terribile” interromperà improvvisamente lo spettacolo… che potrà proseguire solo se i nostri piccoli spettatori non ci negheranno il loro aiuto…" ().
+
 ![alt](https://urlz.li/aceb00fa)
 
 ### Altre considerazioni di riferimento
