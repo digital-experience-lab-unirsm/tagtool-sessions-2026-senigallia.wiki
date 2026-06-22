@@ -1,6 +1,6 @@
-## Titolo intervento
+# Titolo intervento
 
-### Abstract 
+## Abstract 
 In occasione del 10° anniversario della collaborazione tra l'Università degli Studi della Repubblica di San Marino (Unirsm) e il Liceo Classico "G. Perticari" di Senigallia, la messa in scena dell'Edipo Re ha fatto da sfondo al lavoro del gruppo "Ombre", focalizzato sul superamento dell'uso statico e bidimensionale dello schermo di proiezione. L'idea cardine è stata quella di sollevare lo schermo bianco durante lo spettacolo. Questa azione coreografica della macchina scenica ha permesso al pubblico di vedere direttamente il dietro le quinte e il retropalco. Svelando i volumi nascosti e l'architettura nuda del teatro, il progetto ha trasformato lo spazio tecnico in un elemento drammaturgico attivo, animato dalle ombre create da installazioni artigianali e oggetti già presenti in scena.
 
 ### Parole chiave
@@ -18,25 +18,25 @@ Miriana Briscese (@[mirianabriscese](#url)), Pier Francesco Manfrii (@[Pierfranc
 
 -------
 
-### Concept design
+## Concept design
 
-#### Prime lavorazioni e proposte (fase divergente)
+### Prime lavorazioni e proposte (fase divergente)
 Il processo ha preso avvio dall'incontro con il regista e gli studenti-attori del liceo Classico, passaggio fondamentale per inquadrare il tema e la direzione artistica che si intendeva dare allo spettacolo.
 Nella stessa giornata, un brainstorming congiunto tra gli studenti universitari e il gruppo teatrale ha permesso di sintetizzare le prime proposte progettuali. È proprio durante questa sessione collaborativa che è emerso per la prima volta il concept chiave del gruppo: le ombre.![alt](https://urlz.li/2188a750)
 A seguito dell'incontro, i soli studenti Unirsm del gruppo hanno condotto un secondo brainstorming interno per effettuare una scrematura mirata delle informazioni e definire l'impronta del progetto. Questo passaggio ha segnato l'inizio della prima fase di ricerca.
 ![alt](https://urlz.li/4786b789)
 Selezionate le parole chiave emerse dal brainstorming (sangue, misticismo, oppressione, frammentazione, dualismo), il gruppo ha progettato dei modelli espositivi in grado di tradurre scenicamente queste sensazioni.
 Da questo studio sono state delineate quattro macro-proposte iniziali:
-###  1 Monolite
-###  2 Ombre
-###  3 Veli
-###  4 Specchi
+####  1 Monolite
+#### 2 Ombre
+####  3 Veli
+####  4 Specchi
 
 ![alt](https://urlz.li/84cd94f0)
 ![alt](https://urlz.li/621f68c7)
 ![alt](https://urlz.li/6634fd4a)
 
-#### Esplorazione e co-design (fase convergente)
+## Esplorazione e co-design (fase convergente)
 
 ![alt](https://urlz.li/e1521974)
 
@@ -47,7 +47,7 @@ Definita questa disposizione spaziale di massima, è iniziata la fase di ricerca
 
 ![alt](https://urlz.li/ce1503f1)
 
-### Prototipazione 
+## Prototipazione 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
 
 ### Lorem ipsum
@@ -55,25 +55,31 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 
 -------
 
-## Il progetto finale Morte Oro: tagtool-sessions-2025-senigallia
+# Il progetto finale
 
-### Intro
+## Intro
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
 
-### Funzionalità
+## Funzionalità
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
 
-### Tecnologia
+## Tecnologia
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
 
-### Risultati
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
+## Risultati
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem.
 
 -------
 
-## Live session 
+# Foto e video
 
-### Foto e video
+### Prototipi realizzati 
+
+## Parte Finale
+
+### Prove preliminari
+
+### Spettacolo finale
 
 ### Commento e conclusioni
 
