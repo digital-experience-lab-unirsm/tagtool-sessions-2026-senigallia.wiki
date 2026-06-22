@@ -183,9 +183,8 @@ TouchDesigner: Utilizzato come motore di calcolo computazionale per l'elaborazio
 <img alt="Screenshot 2026-06-22 at 17 56 24" src="https://github.com/user-attachments/assets/7a659993-f145-485a-b745-4710c8a2c938" />
 <img alt="Screenshot 2026-06-22 at 18 01 55" src="https://github.com/user-attachments/assets/0c3822b1-9152-43b3-ac05-60ec31e15b33" />
 
-<br>
 — _Interfaccia della Patch di Touchdesigner_
-<br>
+<br><br><br>
 Tagtool: Impiegato come ambiente di live-painting e animazione estemporanea per le scene 7 e 9, fondamentale per la gestione della stratificazione dei livelli grafici proiettati sullo scudo scenografico.
 
 <img alt="scena9" src="https://github.com/user-attachments/assets/835a1ec9-e6e4-410e-b3a1-6ddbf9fc4d44" />
