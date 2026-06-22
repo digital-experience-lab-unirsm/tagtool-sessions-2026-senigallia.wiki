@@ -87,11 +87,11 @@ Nel pieno rispetto di questi parametri, la progettazione visiva si è articolata
 * **Forme composte e libere**: Geometrie spigolose e astratte, prive di un significato apparente, progettate per lasciare spazio alla libera interpretazione dello spettatore durante il momento della proiezione.
 * **Forme mutabili:** Strutture visive dinamiche, capaci di trasformarsi in scena. Questa categoria comprende elementi architettonici (come archi e scenari cittadini) che mutano svelando figure umanoidi, affiancati a sagome che evocano ambienti boschivi e naturalistici.
 
-<img width="340" height="auto" src="https://urlz.li/bc33a158" />
-<img width="340" height="auto" src="https://urlz.li/8f811e0e" />
+<img width="370" height="auto" src="https://urlz.li/bc33a158" />
+<img width="370" height="auto" src="https://urlz.li/8f811e0e" />
 
-<img width="340" height="auto" src="https://urlz.li/6516dc97" />
-<img width="340" height="auto" src="https://urlz.li/c08b28d4" />
+<img width="370" height="auto" src="https://urlz.li/6516dc97" />
+<img width="370" height="auto" src="https://urlz.li/c08b28d4" />
 
 ### Prototipazione e Dimensionamento
 Definita la morfologia, il passo successivo è stato determinare il dimensionamento fisico degli elementi scenici. I primi prototipi sono stati realizzati utilizzando del cartoncino di recupero, impostando un'altezza standard iniziale di circa un metro.
