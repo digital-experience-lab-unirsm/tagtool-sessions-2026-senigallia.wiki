@@ -24,7 +24,8 @@ Subito dopo la lettura approfondita della stesura dell'Edipo Re, il primo passo 
 
 <img width="24576" height="auto" alt="timeline" src="https://github.com/user-attachments/assets/6d1f9bb7-67a0-4884-9408-692949263beb" />
 
-> *prima timeline collettiva*
+<blockquote><em>prima timeline collettiva</em></blockquote>
+
 -------
 
 In seguito alla lettura approfondita della stesura dell’Edipo Re, il gruppo ha avviato una fase di ricerca e brainstorming divergente per esplorare le macro-tematiche e le loro possibili traduzioni spaziali. Il lavoro si è concentrato inizialmente sulla scomposizione concettuale del dramma, identificando una premessa e un percorso evolutivo della figura di Edipo. Il gruppo si è aperto a un confronto collettivo in cui ciascun membro ha proposto delle macro-tematiche specifiche, pensate per potersi ripetere e sviluppare in modo coerente lungo più scene dello spettacolo. Per espandere la ricerca ed evitare di tralasciare sfumature importanti, abbiamo sentito l'esigenza di verificare se vi fossero altre tematiche latenti non ancora emerse nel primo brainstorming. A questo scopo abbiamo realizzato una sessione di mappatura approfondita costruendo un tabellone collettivo.
