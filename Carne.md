@@ -22,6 +22,16 @@ Giulia Biscetti (@[giuliabiscetti](https://github.com/giuliabiscetti)), Caterina
 
 #### Prime lavorazioni e proposte (fase divergente)
 In seguito alla lettura approfondita della stesura dell’Edipo Re, il gruppo ha avviato una fase di ricerca e brainstorming divergente per esplorare le macro-tematiche e le loro possibili traduzioni spaziali. Il lavoro si è concentrato inizialmente sulla scomposizione concettuale del dramma, identificando una premessa e un percorso evolutivo della figura di Edipo. 
+
+<img width="24576" height="auto" alt="board cluster" src="https://github.com/user-attachments/assets/5dae9de3-db0f-4a72-a636-0ed163aee336" />
+<img width="24576" height="auto" alt="del-2026-opening+convergente" src="https://github.com/user-attachments/assets/213ba5b3-0e3c-4662-81d4-05589cffb96d" />
+<img width="11248" height="auto" alt="foto_raggruppo" src="https://github.com/user-attachments/assets/7c595503-20d2-43d4-8114-7b837ccd3798" />
+<img width="11248" height="auto" alt="foto_raggruppo2" src="https://github.com/user-attachments/assets/02b98f40-9a00-4953-a3b3-e65d416b7ded" />
+<img width="22528" height="auto" alt="foto_raggruppo3" src="https://github.com/user-attachments/assets/43e2ed40-c0b0-4629-b673-8c1dfa5bb58e" />
+<img width="24576" height="auto" alt="Frame 2" src="https://github.com/user-attachments/assets/246ff396-05b8-41ec-8949-0ced6d73e41e" />
+<img width="12240" height="auto" alt="ossessione" src="https://github.com/user-attachments/assets/388d98db-9876-4cd1-a971-f003712bbbe8" />
+<img width="24576" height="auto" alt="timeline" src="https://github.com/user-attachments/assets/6d1f9bb7-67a0-4884-9408-692949263beb" />
+
 #### Premessa e Percorso Concettuale
 Premessa: Edipo è un’identità costruita su strati falsi che, attraverso la rivelazione, si disgregano fino a riportarlo a una condizione umana primordiale.
 Il Percorso Evolutivo: Costruzione → Illusione → Contaminazione → Frattura → Rivelazione → Spoliazione
@@ -47,8 +57,16 @@ Texture e ripetizioni: Si è ipotizzato l'utilizzo della ripetizione ossessiva d
 #### Esplorazione e co-design (fase convergente)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
 
+
+
 ### Prototipazione 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
+
+<img width="268" height="auto" alt="WhatsApp Video 2026-06-22 at 16 39 43-gif-manuale" src="https://github.com/user-attachments/assets/a426f737-42cd-481d-8242-b54f21082fe6" />
+<img width="270" height="auto" alt="WhatsApp Video 2026-06-22 at 16 39 45-gif-manuale" src="https://github.com/user-attachments/assets/d99f0326-1fcd-41c6-9524-ba93e0e5b765" />
+<img width="270" height="auto" alt="WhatsApp Video 2026-06-22 at 16 39 41-gif-manuale" src="https://github.com/user-attachments/assets/a7d2c4b5-4ce8-4797-802e-4618070d6eb1" />
+<img width="270" height="auto" alt="WhatsApp Video 2026-06-22 at 16 39 44-gif-manuale" src="https://github.com/user-attachments/assets/813516c9-cc96-40bd-8ede-7048667e7700" />
+
 
 ### Lorem ipsum
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
