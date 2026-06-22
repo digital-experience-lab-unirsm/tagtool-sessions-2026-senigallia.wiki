@@ -76,7 +76,14 @@ Nel pieno rispetto di questi parametri, la progettazione visiva si è articolata
 ![alt](https://urlz.li/6516dc97)
 ![alt](https://urlz.li/c08b28d4)
 ### Lorem ipsum
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
+
+### ### Prototipazione e Dimensionamento
+Definita la morfologia, il passo successivo è stato determinare il dimensionamento fisico degli elementi scenici. I primi prototipi sono stati realizzati utilizzando del cartoncino di recupero, impostando un'altezza standard iniziale di circa un metro.
+L'idea preliminare prevedeva lo sviluppo di tre varianti per ogni sagoma. Tuttavia, effettuando i primi test pratici di proiezione tramite delle torce, il gruppo ha ricalibrato l'approccio: la grandezza degli oggetti non poteva essere standardizzata, ma doveva adattarsi alla specifica geometria della forma.
+Di conseguenza, le dimensioni finali degli elementi sono risultate eterogenee, con altezze variabili tra i 50 cm, 70 cm e 1 metro. Il dimensionamento definitivo è stato dettato unicamente dalla resa visiva di ciascun oggetto e dalla sua interazione ottica con la fonte luminosa.
+
+![alt](https://urlz.li/1b4b1717)
+
 
 -------
 
@@ -89,7 +96,11 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
 
 ## Tecnologia
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
+
+### Progettazione Illuminotecnica: Scelte Tecniche e Setup
+La gestione dell'illuminazione ha rappresentato una delle sfide tecniche più complesse, fortemente vincolata dalle imponenti dimensioni architettoniche del Teatro La Fenice di Senigallia. Il retropalco presentava infatti un'altezza compresa tra i 12 e i 15 metri, rendendo necessario uno studio accurato per riuscire a proiettare ombre sufficientemente definite su una superficie verticale di tale ampiezza. Il problema principale ha riguardato la potenza effettiva e la tipologia delle sorgenti luminose, le cui specifiche tecniche non erano sempre riportate con esattezza nelle forniture. Attraverso una serie di collaudi empirici, il gruppo ha stabilito che la potenza minima necessaria per garantire una resa visiva adeguata doveva assestarsi in un range compreso tra i 650 e gli 800 lumen.
+Durante i test è emersa inoltre la necessità imprescindibile di impiegare esclusivamente fonti a LED singolo diretto. L'uso di fari da cantiere, caratterizzati da LED disposti a griglia, causava infatti una frammentazione dell'ombra e una drastica perdita di definizione sul muro finale. Un ulteriore requisito tecnico ha riguardato il controllo dell'ottica: le torce utilizzate dovevano obbligatoriamente possedere un fascio luminoso regolabile per permettere agli operatori di calibrare in tempo reale la messa a fuoco e la nitidezza delle proiezioni. Sulla base di questi stringenti parametri, il setup definitivo ha previsto l'utilizzo di due torce principali da 800 lumen, affiancate da una terza torcia da 1000 lumen con funzione di riserva tecnica. A questo equipaggiamento sono stati infine aggiunti due faretti a luce diffusa, impiegati in modo strategico per le scene di apertura: azionati al momento del sollevamento dello schermo, questi fari generavano volutamente un effetto visivo di sfocatura estrema, essenziale per impedire al pubblico di decifrare immediatamente la conformazione del retropalco e preservare così la magia scenica.
+
 
 ## Risultati
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem.
