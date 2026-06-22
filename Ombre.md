@@ -182,7 +182,7 @@ Di conseguenza, le dimensioni finali degli elementi sono risultate eterogenee, c
 <table>
   <tr>
     <td style="padding: 10px;">
-      <img src="https://urlz.li/ed398d82" width="10000">
+      <img src="https://urlz.li/ed398d82" width="6000">
     </td>
     <td style="padding: 10px;">
       <p>La fase di sviluppo si è arricchita grazie a una collaborazione mirata con il gruppo di lavoro "Pattern". L'obiettivo iniziale prevedeva l'integrazione diretta dei motivi grafici sviluppati da questo team all'interno delle sagome principali.
