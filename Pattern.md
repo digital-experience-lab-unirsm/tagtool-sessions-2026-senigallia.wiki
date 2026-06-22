@@ -81,6 +81,9 @@ A conclusione di questo percorso convergente, il gruppo ha focalizzato l'output 
 ### Prototipazione 
 
 
+https://github.com/user-attachments/assets/658c9061-d6e5-4506-b5ca-e584c5d747a2
+
+
 <img width="280" height="280" alt="pattern_01" src="https://github.com/user-attachments/assets/225bda47-1cd1-42b9-b886-29ce67e395c7" />
 <img width="280" height="280" alt="pattern_02" src="https://github.com/user-attachments/assets/26302e92-4357-42b1-8c9a-c08db52891aa" />
 <img width="280" height="280" alt="pattern_03" src="https://github.com/user-attachments/assets/7a6de310-5c7a-41a1-9d17-92e97003ccd0" />
