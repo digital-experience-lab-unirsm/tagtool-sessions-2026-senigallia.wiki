@@ -13,10 +13,8 @@ Il progetto interpreta il tema dei motivi come l’insieme di schemi culturali, 
 Laura Pesenti (@[LP-ui](https://github.com/laurapesenti)), Camilla Pozzi (@[camillapozzi](https://github.com/camillapozzi)), Sofia Maggiani (@[maggiansss](https://github.com/maggiansss))
 
 
-### Immagine di copertina (narra il concept_cladni)
-
 <img alt="DSCF0498" src="https://github.com/user-attachments/assets/f74c2a12-e4cd-4205-b093-c2b5813ff7b1" />
--------
+
 
 ### Concept design
 
