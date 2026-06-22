@@ -97,6 +97,9 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
     <td style="padding: 0;">
       <img src="https://urlz.li/a6812812" width="100%" style="border-color: transparent;"> <!-- DSCF0269.jpg -->
     </td>
+    <td style="padding: 0;">
+      <img src="https://urlz.li/501fcd7f" width="100%" style="border-color: transparent;"> <!-- DSCF0269.jpg -->
+    </td>
   </tr>
 </table>
 
