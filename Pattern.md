@@ -108,9 +108,11 @@ Nella Scena 11, assistiamo alla sintesi totale e al climax visivo (potenzialment
 <br>
 <br>
 
-<img alt="Screenshot 2026-05-23 at 14 36 27" src="https://github.com/user-attachments/assets/54470f71-cbf3-4bfa-8b2e-45fc84cf5532" />
-<img alt="Screenshot 2026-05-23 at 14 35 48" src="https://github.com/user-attachments/assets/cf20cddb-5679-4fa1-ae93-156f8a982df9" />
-<img alt="Screenshot 2026-05-23 at 14 36 52" src="https://github.com/user-attachments/assets/fbed2c10-e78c-4377-ad57-77efa2e586cc" />
+<img width="250" height="250" alt="Screenshot 2026-05-23 at 14 36 27" src="https://github.com/user-attachments/assets/54470f71-cbf3-4bfa-8b2e-45fc84cf5532" />
+<img width="250" height="250" alt="Screenshot 2026-05-23 at 14 35 48" src="https://github.com/user-attachments/assets/cf20cddb-5679-4fa1-ae93-156f8a982df9" />
+<img width="250" height="250" alt="Screenshot 2026-05-23 at 14 36 16" src="https://github.com/user-attachments/assets/c3b60276-3eeb-4402-b025-657526cdd963" />
+
+
 
 <br>
 <br>
@@ -120,7 +122,7 @@ Nella Scena 11, assistiamo alla sintesi totale e al climax visivo (potenzialment
 <br>
 <img alt="Screenshot 2026-06-22 at 17 50 00" src="https://github.com/user-attachments/assets/7e4d28c7-8f8a-48bc-bc18-750f1cc4cd52" />
 <br>
-<img width="1122" height="840" alt="Screenshot 2026-06-22 at 17 48 14" src="https://github.com/user-attachments/assets/087c8e10-4f99-497a-b272-925219cb6505" />
+<img alt="Screenshot 2026-06-22 at 17 48 14" src="https://github.com/user-attachments/assets/087c8e10-4f99-497a-b272-925219cb6505" />
 <br>
 <br>
 
