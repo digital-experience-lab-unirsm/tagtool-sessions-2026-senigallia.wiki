@@ -182,7 +182,7 @@ Di conseguenza, le dimensioni finali degli elementi sono risultate eterogenee, c
 <table>
   <tr>
     <td style="padding: 10px;">
-      <img src="https://urlz.li/ed398d82" width="3000">
+      <img src="https://urlz.li/ed398d82" width="6000">
     </td>
     <td style="padding: 10px;">
       <p>La fase di sviluppo si è arricchita grazie a una collaborazione mirata con il gruppo di lavoro "Pattern". L'obiettivo iniziale prevedeva l'integrazione diretta dei motivi grafici sviluppati da questo team all'interno delle sagome principali. Tuttavia, a fronte di specifici vincoli tecnici emersi in fase di test, l'approccio è stato ricalibrato verso la produzione di moduli fisici indipendenti, concepiti come vere e proprie mattonelle in cartonlegno. I pattern selezionati sono stati rielaborati e ottimizzati digitalmente per permetterne la lavorazione tramite taglio laser, tecnica necessaria per garantire un intaglio netto e preciso delle geometrie sul supporto rigido. L'impiego scenico di queste mattonelle ha trovato la sua massima espressione durante i momenti del coro: le strutture venivano manipolate e ruotate dinamicamente davanti alla sorgente luminosa per creare trame visive in movimento. In questo specifico frangente, il gruppo ha scelto di non nascondere l'interazione fisica, lasciando volutamente visibile l'ombra della mano dell'operatore in proiezione. Questo espediente visivo è stato adottato con un chiaro intento drammaturgico: svelare al pubblico la componente materica della performance e rivendicare la natura profondamente artigianale e manuale che ha caratterizzato l'intero lavoro scenografico.</p>
