@@ -91,7 +91,7 @@ Nel pieno rispetto di questi parametri, la progettazione visiva si è articolata
 <img width="430" height="auto" src="https://urlz.li/8f811e0e" />
 
 <img width="430" height="auto" src="https://urlz.li/6516dc97" />
-<img width="430" height="auto" src="https://urlz.li/c08b28d4" />
+<img width="430" height="auto" src="https://urlz.li/c08b28d4" /> <blockquote><em>Prove sagome in piccola scala</em></blockquote>
 
 ### Prototipazione e Dimensionamento
 Definita la morfologia, il passo successivo è stato determinare il dimensionamento fisico degli elementi scenici. I primi prototipi sono stati realizzati utilizzando del cartoncino di recupero, impostando un'altezza standard iniziale di circa un metro.
