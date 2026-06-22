@@ -173,10 +173,12 @@ Il Controllo Spaziale degli Slider (Fader): I potenziometri lineari gestiscono l
 
 ### Ecosistema Tecnologico: Software e Hardware
 
+L'infrastruttura tecnologica che sostiene il progetto fa dialogare la precisione del calcolo computazionale con la matericità della performance dal vivo.
+
+
 <img alt="DSCF0282" src="https://github.com/user-attachments/assets/7b77f591-634c-48c3-877e-e61d00d1e8ef" />
 
 
-L'infrastruttura tecnologica che sostiene il progetto fa dialogare la precisione del calcolo computazionale con la matericità della performance dal vivo.
 	
 **Software**
 
