@@ -70,7 +70,7 @@ La fase convergente ha rappresentato il punto di svolta in cui le riflessioni in
 
 **- Lo Scudo Beotico come Icona Identitaria**: La ricerca sul territorio della Beozia, regione a nord del monte Citerone dove sorge la Tebe di Sofocle, ha portato all'isolamento dello Scudo Beotico, l'elemento visivo più iconico e identitario della Lega Beotica fin dal VI secolo a.C., storicamente impresso sulla monetazione locale. Caratterizzato da una forma ovale con due caratteristiche tacche semicircolari ai lati, questo scudo è stato destrutturato dal gruppo attraverso prove grafiche manuali. Il collettivo ha rielaborato l'archetipo bellico e protettivo per dar vita a un'icona proprietaria contemporanea. Al suo interno sono state innestate le stesse figure di Chladnis generate su TouchDesigner e stilizzate al suo interno. Questo scudo mutante è stato pensato per essere animato live sulla scena tramite il software Tagtool, permettendo al gruppo di stratificare, aggiungere e togliere livelli grafici in tempo reale a seconda dell'evoluzione drammatica del testo.
 
-<img alt="beotico" src="https://github.com/user-attachments/assets/d48634a9-c0d5-472e-9f61-60e1d0542e36" />
+<img width="400" height="400" alt="beotico" src="https://github.com/user-attachments/assets/d48634a9-c0d5-472e-9f61-60e1d0542e36" />
 
 — _scudo beotico_
 
