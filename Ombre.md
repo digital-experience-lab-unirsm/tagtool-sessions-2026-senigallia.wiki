@@ -130,6 +130,9 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 ## Foto
 
 ### Prove preliminari
+
+<img width="268" height="auto" src="https://urlz.li/4e3d6497" />
+
 <table style="margin: 0; padding: 0; border-collapse: collapse;">
   <tr>
     <td style="padding: 0;">
