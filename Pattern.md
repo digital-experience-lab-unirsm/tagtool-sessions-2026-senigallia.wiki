@@ -108,9 +108,9 @@ Nella Scena 11, assistiamo alla sintesi totale e al climax visivo (potenzialment
 <br>
 <br>
 
-<img width="250" height="250" alt="Screenshot 2026-05-23 at 14 36 27" src="https://github.com/user-attachments/assets/54470f71-cbf3-4bfa-8b2e-45fc84cf5532" />
-<img width="250" height="250" alt="Screenshot 2026-05-23 at 14 35 48" src="https://github.com/user-attachments/assets/cf20cddb-5679-4fa1-ae93-156f8a982df9" />
-<img width="250" height="250" alt="Screenshot 2026-05-23 at 14 36 16" src="https://github.com/user-attachments/assets/c3b60276-3eeb-4402-b025-657526cdd963" />
+<img width="280" height="280" alt="Screenshot 2026-05-23 at 14 36 27" src="https://github.com/user-attachments/assets/54470f71-cbf3-4bfa-8b2e-45fc84cf5532" />
+<img width="280" height="280" alt="Screenshot 2026-05-23 at 14 35 48" src="https://github.com/user-attachments/assets/cf20cddb-5679-4fa1-ae93-156f8a982df9" />
+<img width="280" height="280" alt="Screenshot 2026-05-23 at 14 36 16" src="https://github.com/user-attachments/assets/c3b60276-3eeb-4402-b025-657526cdd963" />
 
 
 
@@ -179,6 +179,11 @@ L'infrastruttura tecnologica che sostiene il progetto fa dialogare la precisione
 **Software**
 
 TouchDesigner: Utilizzato come motore di calcolo computazionale per l'elaborazione in tempo reale delle equazioni generatrici di Chladni, per il mapping dei segnali MIDI in ingresso e per la gestione della logica dei tasselli visivi.
+<br>
+<img alt="Screenshot 2026-06-22 at 17 56 24" src="https://github.com/user-attachments/assets/495243f3-36ae-41f0-8d92-070d4711d5ee" />
+
+<img alt="Screenshot 2026-06-22 at 18 01 55" src="https://github.com/user-attachments/assets/49d1fbfc-1bd4-44fe-900e-5bee5ea1cc33" />
+<br>
 
 Tagtool: Impiegato come ambiente di live-painting e animazione estemporanea per le scene 7 e 9, fondamentale per la gestione della stratificazione dei livelli grafici proiettati sullo scudo scenografico.
 
