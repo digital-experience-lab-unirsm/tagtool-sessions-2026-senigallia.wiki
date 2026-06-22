@@ -74,25 +74,25 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 ## Live session 
 
 ### Foto e video
-<img width="4680" height="3120" alt="DSCF2580" src="https://github.com/user-attachments/assets/85f5ae31-f144-4d6c-a263-18bffaef5101" />
-<img width="4680" height="3120" alt="DSCF0834" src="https://github.com/user-attachments/assets/fc446630-0c8a-4cad-ac67-e2b117b01344" />
-<img width="4680" height="3120" alt="DSCF0733" src="https://github.com/user-attachments/assets/9513c99b-a6b0-442d-84f3-1b83e2e5b9a5" />
-<img width="4680" height="3120" alt="DSCF0632" src="https://github.com/user-attachments/assets/733babb7-b0b7-460b-87e4-4986169aa1bb" />
-<img width="4680" height="3120" alt="DSCF0295" src="https://github.com/user-attachments/assets/37dac35b-9ab6-49db-90e7-fc5cc20bf7a3" />
-<img width="4680" height="3120" alt="DSCF0282" src="https://github.com/user-attachments/assets/c254014d-7269-43cd-a4c5-00f6f5f505c6" />
-<img width="4680" height="3120" alt="_DSF4342" src="https://github.com/user-attachments/assets/bc06b43d-2445-4ae2-83b5-1b1e78020191" />
-<img width="4680" height="3120" alt="_DSF4312" src="https://github.com/user-attachments/assets/84f45770-32bc-46dd-ade6-c7f3474df228" />
-<img width="4680" height="3120" alt="DSCF1179" src="https://github.com/user-attachments/assets/2870f378-4750-4ac5-8d05-3da4b1c620a8" />
-<img width="4680" height="3120" alt="DSCF1171" src="https://github.com/user-attachments/assets/3917228f-de25-4a7d-a62a-4e622152b6a3" />
-<img width="4680" height="3120" alt="DSCF1163" src="https://github.com/user-attachments/assets/202f1f06-a8cd-4f3c-b80c-74582b004ad1" />
-<img width="4680" height="3120" alt="DSCF0948" src="https://github.com/user-attachments/assets/7c8177c2-91fe-4115-972e-22410889ad72" />
-<img width="4680" height="3120" alt="DSCF0942" src="https://github.com/user-attachments/assets/320c94d0-9688-4545-b7ed-5ecd96508aa1" />
-<img width="4680" height="3120" alt="DSCF0937" src="https://github.com/user-attachments/assets/e0eb7402-4272-4c56-a050-65bdbea7f418" />
-<img width="4680" height="3120" alt="DSCF0902" src="https://github.com/user-attachments/assets/ce382b5c-290f-4bec-ba51-dd8a40ea4f8f" />
-<img width="4680" height="3120" alt="DSCF0889" src="https://github.com/user-attachments/assets/fc049414-d3c1-4764-833d-838fbb01e75c" />
-<img width="4680" height="3120" alt="DSCF0883" src="https://github.com/user-attachments/assets/2dcc12e3-5ccc-44fb-a765-d3c7c7dd4b50" />
-<img width="4680" height="3120" alt="DSCF0874" src="https://github.com/user-attachments/assets/532a8754-f5aa-4c12-8d30-a472eedbe85f" />
-<img width="4680" height="3120" alt="DSCF0871" src="https://github.com/user-attachments/assets/99ddf13d-fec2-4102-9084-f458f88e60d2" />
+<img width="4680" height="auto" alt="DSCF2580" src="https://github.com/user-attachments/assets/85f5ae31-f144-4d6c-a263-18bffaef5101" />
+<img width="4680" height="auto" alt="DSCF0834" src="https://github.com/user-attachments/assets/fc446630-0c8a-4cad-ac67-e2b117b01344" />
+<img width="4680" height="auto" alt="DSCF0733" src="https://github.com/user-attachments/assets/9513c99b-a6b0-442d-84f3-1b83e2e5b9a5" />
+<img width="4680" height="auto" alt="DSCF0632" src="https://github.com/user-attachments/assets/733babb7-b0b7-460b-87e4-4986169aa1bb" />
+<img width="4680" height="auto" alt="DSCF0295" src="https://github.com/user-attachments/assets/37dac35b-9ab6-49db-90e7-fc5cc20bf7a3" />
+<img width="4680" height="auto" alt="DSCF0282" src="https://github.com/user-attachments/assets/c254014d-7269-43cd-a4c5-00f6f5f505c6" />
+<img width="4680" height="auto" alt="_DSF4342" src="https://github.com/user-attachments/assets/bc06b43d-2445-4ae2-83b5-1b1e78020191" />
+<img width="4680" height="auto" alt="_DSF4312" src="https://github.com/user-attachments/assets/84f45770-32bc-46dd-ade6-c7f3474df228" />
+<img width="4680" height="auto" alt="DSCF1179" src="https://github.com/user-attachments/assets/2870f378-4750-4ac5-8d05-3da4b1c620a8" />
+<img width="4680" height="auto" alt="DSCF1171" src="https://github.com/user-attachments/assets/3917228f-de25-4a7d-a62a-4e622152b6a3" />
+<img width="4680" height="auto" alt="DSCF1163" src="https://github.com/user-attachments/assets/202f1f06-a8cd-4f3c-b80c-74582b004ad1" />
+<img width="4680" height="auto" alt="DSCF0948" src="https://github.com/user-attachments/assets/7c8177c2-91fe-4115-972e-22410889ad72" />
+<img width="4680" height="auto" alt="DSCF0942" src="https://github.com/user-attachments/assets/320c94d0-9688-4545-b7ed-5ecd96508aa1" />
+<img width="4680" height="auto" alt="DSCF0937" src="https://github.com/user-attachments/assets/e0eb7402-4272-4c56-a050-65bdbea7f418" />
+<img width="4680" height="auto" alt="DSCF0902" src="https://github.com/user-attachments/assets/ce382b5c-290f-4bec-ba51-dd8a40ea4f8f" />
+<img width="4680" height="auto" alt="DSCF0889" src="https://github.com/user-attachments/assets/fc049414-d3c1-4764-833d-838fbb01e75c" />
+<img width="4680" height="auto" alt="DSCF0883" src="https://github.com/user-attachments/assets/2dcc12e3-5ccc-44fb-a765-d3c7c7dd4b50" />
+<img width="4680" height="auto" alt="DSCF0874" src="https://github.com/user-attachments/assets/532a8754-f5aa-4c12-8d30-a472eedbe85f" />
+<img width="4680" height="auto" alt="DSCF0871" src="https://github.com/user-attachments/assets/99ddf13d-fec2-4102-9084-f458f88e60d2" />
 
 
 ### Commento e conclusioni
