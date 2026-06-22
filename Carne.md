@@ -37,6 +37,27 @@ Questo processo di clusterizzazione è stato fondamentale: l'esito di questo pas
 
 <blockquote><em>board cluster collettiva</em></blockquote>
 
+#### Premessa e Percorso Concettuale
+Premessa: Edipo è un’identità costruita su strati falsi che, attraverso la rivelazione, si disgregano fino a riportarlo a una condizione umana primordiale.
+Il Percorso Evolutivo: Costruzione → Illusione → Contaminazione → Frattura → Rivelazione → Spoliazione
+
+Durante la fase divergente sono state elaborate due macro-proposte per la gestione dello spazio scenico:
+
+Proposta A - Lo Spazio Stratificato: Il progetto indaga la progressiva erosione dell’identità di Edipo, costruita su strati di menzogna, ruolo e percezione sociale. Attraverso un processo di rivelazione, questi strati si disgregano, restituendo un corpo fragile e umano. La scenografia diventa un sistema stratificato che si apre, si rompe e si svuota, trasformando lo spazio in un dispositivo di scavo in cui lo spettatore partecipa alla distruzione dell’illusione. L'identità frammentata viene tradotta con specchi rotti e superfici riflettenti distorte. Il concetto di cecità viene affrontato non come buio totale, ma come una luce accecante: vedere troppo equivale a non vedere.
+
+Proposta B - Il Sistema dei Monoliti Stratificati: L’identità di Edipo viene rappresentata come un sistema di monoliti solidi, stabili e apparentemente eterni. Durante la narrazione, questi elementi si fratturano e si svuotano, rivelando una verità interna fragile. La scenografia si trasforma in un paesaggio mentale: nella prima fase il monolite è solido e monumentale (simbolo del potere), nella seconda diventa trasparente tramite retroproiezione (svelando ombre umane o macerie al suo interno) e nella terza diventa superficie d'interazione per il disegno digitale tramite Tagtool.
+
+<img width="12240" height="auto" alt="ossessione" src="https://github.com/user-attachments/assets/388d98db-9876-4cd1-a971-f003712bbbe8" />
+<blockquote><em>analisi visiva sulla tematica dell'ossessione</em></blockquote>
+
+Parallelamente alla progettazione spaziale, l'indagine si è focalizzata sul tema dell'Ossessione, analizzandone i riferimenti artistici, psicologici e sensoriali per popolare il board tematico di cluster.
+
+Il Metodo Paranoico-Critico (Dalí): L'ossessione viene intesa come la capacità di vedere una forma e proiettarci sopra un'immagine doppia. L'ossessione di Edipo è vedere senza capire. Nei quadri di Dalí (come L'enigma senza fine o Il volto della guerra), questo concetto viene reso attraverso la precisione maniacale di elementi incongrui: immagini di formiche (simbolo di decomposizione e del pensiero che "mangia" la mente) o grucce (l'ossessione del sostegno artificiale su cui si reggono le bugie del Re).
+
+La Cecità Mentale e il Loop: L'ossessione di Edipo si sviluppa come un loop logico legato al bisogno patologico di rispondere agli enigmi e scoprire la propria identità. Questo cerchio concentrico trova riscontro visivo nelle scale di Escher e nei labirinti circolari, culminando nel voyeurismo dell'orrore (sguardi frammentati, lenti d'ingrandimento deformanti, lo spioncino della verità).
+
+Texture e ripetizioni: Si è ipotizzato l'utilizzo della ripetizione ossessiva di un singolo oggetto (es. mucchi di macerie ripetuti cento volte) per schiacciare lo spazio. Per l'ossessione del lato animale si è guardato a textures animalia non figurative (pelle che muta, squame, microscopia di tessuti organici) per rappresentare la fragilità della carne.
+
 Subito dopo aver concluso le nostre ricerche individuali, abbiamo unito e condiviso tutte le immagini che ognuno di noi aveva raccolto. Questa operazione è avvenuta in modo molto rapido e istintivo: abbiamo accostato i diversi riferimenti visivi posizionandoli l'uno di fianco all'altro secondo criteri di assonanza immediata.
 
 Alcuni collegamenti sono nati per l'affinità di un determinato tema, altri per coerenza cromatica o di colore, e altri ancora per analogie concettuali o di atmosfera. Questo processo di accostamento veloce ha permesso alle diverse ricerche individuali di fondersi visivamente, facendo emergere in pochissimo tempo i primi veri e propri cluster visivi e le connessioni formali che avrebbero poi guidato lo sviluppo del progetto.
@@ -61,26 +82,6 @@ Questa tematica ha catalizzato l'attenzione del gruppo perché riusciva a sintet
 
 <blockquote><em>nucleo individuato</em></blockquote>
 
-#### Premessa e Percorso Concettuale
-Premessa: Edipo è un’identità costruita su strati falsi che, attraverso la rivelazione, si disgregano fino a riportarlo a una condizione umana primordiale.
-Il Percorso Evolutivo: Costruzione → Illusione → Contaminazione → Frattura → Rivelazione → Spoliazione
-
-Durante la fase divergente sono state elaborate due macro-proposte per la gestione dello spazio scenico:
-
-Proposta A - Lo Spazio Stratificato: Il progetto indaga la progressiva erosione dell’identità di Edipo, costruita su strati di menzogna, ruolo e percezione sociale. Attraverso un processo di rivelazione, questi strati si disgregano, restituendo un corpo fragile e umano. La scenografia diventa un sistema stratificato che si apre, si rompe e si svuota, trasformando lo spazio in un dispositivo di scavo in cui lo spettatore partecipa alla distruzione dell’illusione. L'identità frammentata viene tradotta con specchi rotti e superfici riflettenti distorte. Il concetto di cecità viene affrontato non come buio totale, ma come una luce accecante: vedere troppo equivale a non vedere.
-
-Proposta B - Il Sistema dei Monoliti Stratificati: L’identità di Edipo viene rappresentata come un sistema di monoliti solidi, stabili e apparentemente eterni. Durante la narrazione, questi elementi si fratturano e si svuotano, rivelando una verità interna fragile. La scenografia si trasforma in un paesaggio mentale: nella prima fase il monolite è solido e monumentale (simbolo del potere), nella seconda diventa trasparente tramite retroproiezione (svelando ombre umane o macerie al suo interno) e nella terza diventa superficie d'interazione per il disegno digitale tramite Tagtool.
-
-<img width="12240" height="auto" alt="ossessione" src="https://github.com/user-attachments/assets/388d98db-9876-4cd1-a971-f003712bbbe8" />
-<blockquote><em>analisi visiva sulla tematica dell'ossessione</em></blockquote>
-
-Parallelamente alla progettazione spaziale, l'indagine si è focalizzata sul tema dell'Ossessione, analizzandone i riferimenti artistici, psicologici e sensoriali per popolare il board tematico di cluster.
-
-Il Metodo Paranoico-Critico (Dalí): L'ossessione viene intesa come la capacità di vedere una forma e proiettarci sopra un'immagine doppia. L'ossessione di Edipo è vedere senza capire. Nei quadri di Dalí (come L'enigma senza fine o Il volto della guerra), questo concetto viene reso attraverso la precisione maniacale di elementi incongrui: immagini di formiche (simbolo di decomposizione e del pensiero che "mangia" la mente) o grucce (l'ossessione del sostegno artificiale su cui si reggono le bugie del Re).
-
-La Cecità Mentale e il Loop: L'ossessione di Edipo si sviluppa come un loop logico legato al bisogno patologico di rispondere agli enigmi e scoprire la propria identità. Questo cerchio concentrico trova riscontro visivo nelle scale di Escher e nei labirinti circolari, culminando nel voyeurismo dell'orrore (sguardi frammentati, lenti d'ingrandimento deformanti, lo spioncino della verità).
-
-Texture e ripetizioni: Si è ipotizzato l'utilizzo della ripetizione ossessiva di un singolo oggetto (es. mucchi di macerie ripetuti cento volte) per schiacciare lo spazio. Per l'ossessione del lato animale si è guardato a textures animalia non figurative (pelle che muta, squame, microscopia di tessuti organici) per rappresentare la fragilità della carne.
 
 #### Esplorazione e co-design (fase convergente)
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
