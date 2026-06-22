@@ -117,6 +117,20 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
   </tr>
 </table>
 
+<table>
+  <tr>
+    <td style="padding: 0;">
+      <img src="https://urlz.li/5ee17b6d" width="100%" style="border-color: transparent;"> <!-- DSCF0437.jpg -->
+    </td>
+    <td style="padding: 0;">
+      <img src="https://urlz.li/c6c3c86d" width="100%" style="border-color: transparent;"> <!-- DSCF0451.jpg -->
+    </td>
+    <td style="padding: 0;">
+      <img src="https://urlz.li/fdbc296e" width="100%" style="border-color: transparent;"> <!-- DSCF0459.jpg -->
+    </td>
+  </tr>
+</table>
+
 ### Spettacolo finale
 
 -------
