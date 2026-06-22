@@ -184,6 +184,7 @@ TouchDesigner: Utilizzato come motore di calcolo computazionale per l'elaborazio
 <img alt="Screenshot 2026-06-22 at 18 01 55" src="https://github.com/user-attachments/assets/0c3822b1-9152-43b3-ac05-60ec31e15b33" />
 
 <br>
+— _Interfaccia Pathc Touchdesigner_
 
 Tagtool: Impiegato come ambiente di live-painting e animazione estemporanea per le scene 7 e 9, fondamentale per la gestione della stratificazione dei livelli grafici proiettati sullo scudo scenografico.
 
