@@ -13,7 +13,7 @@
   </tr>
 
   <tr>
-    <td style="padding: 10px;">
+    <td>
       <p>`frammentazione`, `inversione`, `mistica`, `distorsione`, `ombre`</p>
     </td>
   </tr>
