@@ -76,6 +76,9 @@ Per approfondire questa direzione sono state realizzate diverse moodboard dedica
 
 I veli sono stati quindi progressivamente interpretati come superfici narrative in grado di accompagnare il percorso dei personaggi, costruendo attesa e favorendo un processo di svelamento graduale. La luce e gli elementi grafici non venivano concepiti come semplici effetti scenici, ma come strumenti per dare forma visiva a dimensioni emotive e simboliche presenti nel testo.
 
+[SCENA6 1 (trascinato).pdf](https://github.com/user-attachments/files/29196757/SCENA6.1.trascinato.pdf)
+
+
 In parallelo alla ricerca formale e visiva, il gruppo ha lavorato all'individuazione dei momenti chiave in cui l'intervento avrebbe potuto risultare maggiormente significativo. Attraverso confronti continui con il docente e con il regista sono state analizzate le diverse scene dell'opera teatrale, fino ad identificare: il prologo, la scena 6 e la scena 8 (successivamente estesa anche alla scena 8 BIS) come i punti più adatti per sviluppare il concetto di svelamento.
 
 Una volta definito il ruolo narrativo dell'intervento, la ricerca si è concentrata sulla definizione delle forme, dei materiali e delle caratteristiche strutturali delle “trappole di luce”, aprendo la strada alle successive attività di prototipazione e sperimentazione tecnica che avrebbero portato alla realizzazione finale del progetto.
