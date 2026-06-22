@@ -89,7 +89,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 # Foto e video
 
 ### Prove preliminari
-![alt](https://urlz.li/fb2fc6a9) ![alt](https://urlz.li/6c59dfe7)
+| ![alt](https://urlz.li/fb2fc6a9) | ![alt](https://urlz.li/6c59dfe7) |
 
 ### Spettacolo finale
 
