@@ -14,7 +14,7 @@
   </tr>
 </table>
 
-`frammentazione`, `inversione`, `mistica`, `distorsione`, `ombre`
+###`frammentazione`, `inversione`, `mistica`, `distorsione`, `ombre`
 
 ### Crediti
 Miriana Briscese (@[mirianabriscese](#url)), Pierfrancesco Manfrin (@[Pierfrancesco Manfrin](https://github.com/manfriii)), Lorenzo Schillaci (@[SchillaciLorenzo](#url)), Gianmatteo Zerbini Marenzi (@[gianmatteozerbini](#url))
