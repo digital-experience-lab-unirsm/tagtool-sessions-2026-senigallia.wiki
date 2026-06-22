@@ -77,10 +77,6 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 
 # Foto e video
 
-### Prototipi realizzati 
-
-## Parte Finale
-
 ### Prove preliminari
 
 ### Spettacolo finale
