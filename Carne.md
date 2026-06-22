@@ -110,6 +110,17 @@ Scena 12 (La Carne): Collocazione dei tessuti viscerali, muscolari e dei tendini
 
 <blockquote><em>timeline finale</em></blockquote>
 
+### Prototipazione 
+Una volta stabilita la corrispondenza tra le tematiche e la timeline scenica, siamo passati alla fase operativa di prototipazione per testare l'efficacia visiva dei materiali scelti. Abbiamo quindi introdotto l'uso del microscopio per effettuare delle prove fisiche e reali direttamente sulla materia organica, raccogliendo e analizzando campioni concreti delle tre categorie:
+
+Carne Cruda: abbiamo testato textures di carne, tendini e tessuti muscolari per osservare come le fibre e le venature venissero deformate dall'ingrandimento ottico, cercando l'impatto viscerale necessario per la scena finale.
+
+Muffa: sono stati analizzati campioni di muffe e processi di decomposizione organica per studiare la ramificazione dei miceli e la densità delle spore, osservando come la materia si corrompeva sotto la lente.
+
+Piume: abbiamo raccolto e osservato piume e strutture biologiche volatili per analizzare la stratificazione geometrica delle piume e il loro comportamento sotto diverse angolazioni di luce.
+
+Queste sessioni di micro-fotografia e sperimentazione dal vivo sono state fondamentali per comprendere la resa morfologica dei materiali a livello macro, fornendoci il database visivo e la sensibilità estetica necessari prima di traslare l'intero processo all'interno del flusso digitale in tempo reale.
+
 
 <img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 21-gif-manuale" src="https://github.com/user-attachments/assets/211511b6-10f3-458c-b55e-d5c9feb061b2" />
 <img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 21 (1)-gif-manuale" src="https://github.com/user-attachments/assets/7f4c38dd-c1a1-40af-9bec-8f64b7f3bf65" />
@@ -123,9 +134,7 @@ Scena 12 (La Carne): Collocazione dei tessuti viscerali, muscolari e dei tendini
 <img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 22-gif-manuale" src="https://github.com/user-attachments/assets/d4e75700-f62c-4345-a981-9b6dbaf6175a" />
 <img width="336" height="auto" alt="WhatsApp Video 2026-05-12 at 17 33 59-gif-manuale" src="https://github.com/user-attachments/assets/29bc7edf-1b04-4b9e-aeed-dcb5f6a9f30d" />
 
-
-### Prototipazione 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
+Durante le prove reali con il microscopio, ci siamo resi conto che le immagini e le textures organiche ottenute direttamente dai materiali reali non funzionavano come speravamo nel contesto della performance teatrale. Essendo elementi vivi e ingranditi a livello macro, risultavano visivamente troppo caotici, instabili e movimentati. Questa eccessiva complessità visiva sullo schermo avrebbe finito per catalizzare l'attenzione, distogliendo e distraendo il pubblico dal lavoro degli attori e dalla recitazione sul palco. Per risolvere questo problema e riprendere il controllo della scena, abbiamo cercato una soluzione che potesse mantenere l'ispirazione biologica ma in una forma più controllata e stilizzata. Abbiamo quindi deciso di abbandonare il microscopio e di introdurre Tagtool. Questa scelta ha cambiato completamente il flusso di lavoro: invece di subire il movimento incontrollato della materia reale, Tagtool ci ha permesso di utilizzare il disegno live e il gesto grafico digitale sul touch screen per simulare linee e forme semplici in profondità. In questo modo, l'intervento dell'interfaccia digitale fa da filtro, traducendo le tematiche della carne, della muffa e delle piume in bio-architetture coerenti che accompagnano la narrazione senza mai sovrastare la presenza fisica degli attori.
 
 <img width="268" height="auto" alt="WhatsApp Video 2026-06-22 at 16 39 43-gif-manuale" src="https://github.com/user-attachments/assets/a426f737-42cd-481d-8242-b54f21082fe6" />
 <img width="270" height="auto" alt="WhatsApp Video 2026-06-22 at 16 39 45-gif-manuale" src="https://github.com/user-attachments/assets/d99f0326-1fcd-41c6-9524-ba93e0e5b765" />
