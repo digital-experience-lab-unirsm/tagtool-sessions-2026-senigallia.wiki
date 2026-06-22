@@ -15,7 +15,7 @@ Giulia Biscetti (@[giuliabiscetti](https://github.com/giuliabiscetti)), Caterina
 ### Immagine di copertina (narra il concept)
 ![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
 — didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
-<span style="color:gray;">Questa è una didascalia grigia.</span>
+
 -------
 
 ### Concept design
