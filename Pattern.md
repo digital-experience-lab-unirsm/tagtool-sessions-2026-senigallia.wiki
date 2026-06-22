@@ -147,10 +147,6 @@ https://github.com/user-attachments/assets/08639156-a5c9-452b-8e84-4c38c9687ae7
 
 ### Schizzi
 
-[scena3 ombre]
-
-— _schizzo scena 3_
-
 <img alt="Screenshot 2026-06-07 152554" src="https://github.com/user-attachments/assets/d8b18b1a-7cb9-4324-8569-550f68a973b1" />
 
 — _schizzo scena 5_
@@ -243,9 +239,6 @@ L'altra scelta è stata il rifiuto del pre-renderizzato: volevamo un sistema che
 -------
 
 ## Bibliografia
-* Levin, G. & Brain, T. (2021). _Code as Creative Medium: A Handbook for Computational Art and Design_. The MIT Press.
-* Reas, C. & Fry, B. (2020/2nd ed.). _Processing: A Programming Handbook for Visual Designers and Artists Hardcover_. The MIT Press.
-* ...
 
 ## Sitografia
 Bourke, P. (s.d.). Chladni's Figures. Disponibile su: https://paulbourke.net/geometry/chladni/
