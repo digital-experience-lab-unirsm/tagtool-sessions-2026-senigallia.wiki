@@ -168,6 +168,10 @@ Il Controllo Spaziale degli Slider (Fader): I potenziometri lineari gestiscono l
 
 
 ### Ecosistema Tecnologico: Software e Hardware
+
+<img alt="DSCF0282" src="https://github.com/user-attachments/assets/7b77f591-634c-48c3-877e-e61d00d1e8ef" />
+
+
 L'infrastruttura tecnologica che sostiene il progetto fa dialogare la precisione del calcolo computazionale con la matericità della performance dal vivo.
 	
 **Software**
@@ -191,14 +195,17 @@ Tagtool: Impiegato come ambiente di live-painting e animazione estemporanea per 
 	
 **Hardware**
 
-<img alt="DSCF0282" src="https://github.com/user-attachments/assets/7b77f591-634c-48c3-877e-e61d00d1e8ef" />
-
 
 Controller MIDI (Tastiera e Fader): L'interfaccia fisica di manipolazione e input che permette l'interazione uomo-macchina (HCI) in tempo reale, garantendo all'operatore un controllo espressivo, tattile e immediato sui parametri delle chladnis.
 
 Schermo di Retroproiezione del Teatro (8 x 5 metri): Il grande perimetro di visualizzazione su cui prende vita l'intero apparato digitale, ideale per ospitare la scomposizione modulare dei tasselli virtuali e per garantire la massima luminosità senza interferire con i movimenti dei performer sul palco.
 
 Pannelli per il Teatro d'Ombre (Scena 3): Piccoli dispositivi quadrati fustellati in cartone tramite taglio laser, progettati ad hoc per garantire la massima nitidezza dei bordi geometrici durante la proiezione analogica delle ombre.
+
+
+<img width="300" height="300" alt="pattern_01" src="https://github.com/user-attachments/assets/225bda47-1cd1-42b9-b886-29ce67e395c7" />
+<img width="300" height="300" alt="pattern_02" src="https://github.com/user-attachments/assets/26302e92-4357-42b1-8c9a-c08db52891aa" />
+<img width="300" height="300" alt="pattern_03" src="https://github.com/user-attachments/assets/7a6de310-5c7a-41a1-9d17-92e97003ccd0" />
 
 
 
