@@ -40,8 +40,10 @@ Nella stessa giornata, un brainstorming congiunto tra gli studenti universitari 
 
 ![alt](https://urlz.li/2188a750) <blockquote><em>Post it realizzati dagli studenti</em></blockquote>
 
-A seguito dell'incontro, i soli studenti Unirsm del gruppo hanno condotto un secondo brainstorming interno per effettuare una scrematura mirata delle informazioni e definire l'impronta del progetto. Questo passaggio ha segnato l'inizio della prima fase di ricerca.
-![alt](https://urlz.li/4786b789)
+A seguito dell'incontro, la classe dell'UniRSM ha condotto un secondo brainstorming interno per effettuare una scrematura mirata delle informazioni e definire l'impronta del progetto. Questo passaggio ha segnato l'inizio della prima fase di ricerca.
+
+![alt](https://urlz.li/4786b789) <blockquote><em>Branistorming chart realizzata in classe e su Figma</em></blockquote>
+
 Selezionate le parole chiave emerse dal brainstorming (sangue, misticismo, oppressione, frammentazione, dualismo), il gruppo ha progettato dei modelli espositivi in grado di tradurre scenicamente queste sensazioni.
 Da questo studio sono state delineate quattro macro-proposte iniziali:
 ####  1 Monolite
