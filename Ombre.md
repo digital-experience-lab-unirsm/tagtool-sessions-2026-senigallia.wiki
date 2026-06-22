@@ -106,7 +106,41 @@ Circoluna è uno spettacolo d’ombre e di luci che parla dell’ombra e della l
 <img width="290" height="auto" src="https://urlz.li/1de728df" />
 <img width="290" height="auto" src="https://urlz.li/ea96385b" />
 
-![alt](https://urlz.li/aceb00fa)
+#### <em>Augmented Shadow: Chasing Stars in Shadow - Joon Moon</em>
+"“Chasing Stars in Shadow” is a story about shadow kids who come and go between 2D and 3D. In conjunction with the story, Augmented Shadow technique creates an optical illusion, making the flat shadows appear three-dimensional to the viewer. This original illusion is used in a unique way of storytelling.
+The viewer’s light moves the shades and shadows of an entire room, within the immersive environment made by the walls filled with virtual image projections. It’s an interactive narrative in which the story progresses to next stages when the viewer finds and approaches the shadows who call him here and there. The total viewing time is about 14 minutes. The story was written so that all interfaces such as the viewer's light, the shadows, the optical illusion, and the immersive environment could be incorporated into the narrative. It intended the viewer to be engaged completely in the narrative.
+The room was installed without any openings not only for surround projection, but also for the beginning of the story. Shadow kids are stuck in this room. They are flat shadows, but they become three-dimensional as the story progresses. Fishes jump out of the plane of the floor and swim in the air. In this optical illusion, the viewer deeply engages with the kids who make eye contact and take a light from the viewer’s hand. Using the light, the kids draw new shades and three-dimensional space. Doors open on the wall, and the kids explore the space hidden behind the room. Between 2D and 3D, they draw a pleasant story that the optical illusion creates" (https://joonmoon.net/Chasing-Stars-in-Shadow).
+
+<img width="290" height="auto" src="https://urlz.li/dd387ec0" />
+<img width="290" height="auto" src="https://urlz.li/a022ff5e" />
+<img width="290" height="auto" src="https://urlz.li/8c29a954" />
+
+#### <em>Augmented Shadow: Inside - Joon Moon</em>
+"“Inside” is an immersive art installation that projects shadows on a stage with a floor of 10 X 10 M and walls of 6 M high. The scale of shadows is 1:1 and the audience can enter the shadows, which is the first trial among the series. Objects such as doors, windows, walls, and chairs are on the stage. Their shadows display a virtual scene that connects with the real scene through the doors and windows. The audience participates in a story by lighting and revealing the world that the two scenes are constructing.
+
+This story shows shadow people coming and going between the virtual scene and the real world. The audience meets and interacts with them when they appear in the real world. Their actual bodies are not visible but only can be observed with black shadows. However their reality, a full colored world can be observed when the audience looks out the windows from the center of the stage. The audience observes them from the real world, but they also observe the audience from their reality. At the same time, the other members of the audience observe the stage from outside. Thus, the audience finds themselves an active part of the story.
+
+“Inside” creates the fun of observation between overlaid layers of reality. Furthermore it experiments with how high levels of presence the audience would experience from this shadow world, and where the audience would play this game around the real-virtual boundary" (https://joonmoon.net/Inside).
+
+<img width="290" height="auto" src="https://urlz.li/fb5c1c50" />
+<img width="290" height="auto" src="https://urlz.li/05ac0c1b" />
+<img width="290" height="auto" src="https://urlz.li/42968452" />
+
+#### <em>Park Soo Keun, The Light Village - Joon Moon</em>
+(https://joonmoon.net/The-Light-Village)
+
+<img height="auto" src="https://urlz.li/c59725fe" />
+
+<img width="290" height="auto" src="https://urlz.li/9d5734e9" />
+<img width="290" height="auto" src="https://urlz.li/d24e3371" />
+
+#### <em>Hello, Shadow! - Joon Moon</em>
+"In my previous work "Augmented Shadow", I implemented a kind of augmented reality mixed with a shadow. The result was successful and I was able to discover new visual language and interaction rules. I made the users move the angle of a lighting device to observe the change of shadow shapes. The users had intellectual fun due to the unexpected shape of shadows in which virtual reality was embedded. I discovered that when the AR is combined with the characteristics of a shadow located at the boundary between imagination and reality, the users feel unique poetic emotions.
+
+Continuing with this work, I have developed a new augmented shadow device. The device is capable of performing augmented reality that is more sophisticated, and larger in scale, containing wider range of content. Because of the many possibilities, I am likely to develop this device and make various art works from now on. “Hello, Shadow !” is the first trial. With these expectations, the theme of the work is an encounter with the shadow world. I intended the users to make eye contact with the virtual human of the shadow world. Particularly, in order to observe the shadows properly, the users have to find the proper position of the lighting device. In the process, the users find fun from exploring the hidden features between the multiple layers of the shadow. Such an interaction rule is a new attempt" (https://joonmoon.net/Hello-Shadow).
+
+<img width="290" height="auto" src="https://urlz.li/3d68ffb2" />
+<img width="290" height="auto" src="https://urlz.li/20f1380b" />
 
 ### Altre considerazioni di riferimento
 ![alt](https://urlz.li/901efedc)
