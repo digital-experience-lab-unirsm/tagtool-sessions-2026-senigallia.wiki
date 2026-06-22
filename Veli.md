@@ -15,8 +15,8 @@ Giulia Rutigliani (@[GiuliaRutigliani](https://github.com/GiuliaRutigliani)), Al
 
 
 ### Immagine di copertina
-![Cover image](https://images.unsplash.com/photo-1464219789935-c2d9d9aba644?crop=entropy&cs=tinysrgb&fm=jpg&ixlib=rb-1.2.1&q=80&raw_url=true&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470)
-— didascalia immagine con se serve [link alla fonte](https://unsplash.com/photos/w8CcH9Md4vE)
+<img width="845" height="auto" alt="cop" src="https://github.com/user-attachments/assets/acc06130-7e82-4f77-a494-5ec2884939f7" />
+
 
 -------
 
@@ -215,6 +215,20 @@ Dal punto di vista visivo e narrativo, la differenziazione del linguaggio grafic
 ## Live session 
 
 ### Foto e video
+<img width="1200" height="auto" alt="DSCF1061" src="https://github.com/user-attachments/assets/b488e484-7d26-4cb4-b0e9-8399061cef58" />
+
+<img width="1200" height="auto" alt="DSCF1004" src="https://github.com/user-attachments/assets/1461dd8b-4e0f-49ed-bbf4-62d25cbbd358" />
+
+<img width="1200" height="auto" alt="DSCF1097" src="https://github.com/user-attachments/assets/2c79e096-e2f1-42e0-b976-8b98744fddb4" />
+
+<img width="1200" height="auto" alt="DSCF1099" src="https://github.com/user-attachments/assets/1bed5d4c-99ac-4143-b1ec-eed4b0ec1cbf" />
+
+
+<img width="1200" height="auto" alt="DSCF0991" src="https://github.com/user-attachments/assets/1259719e-f609-492b-88d4-c840eab870d1" />
+<img width="6240" height="4160" alt="DSCF0991" src="https://github.com/user-attachments/assets/1259719e-f609-492b-88d4-c840eab870d1" />
+
+
+
 
 ### Commento e conclusioni
 
