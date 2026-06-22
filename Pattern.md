@@ -1,6 +1,7 @@
 ## Gabbie Culturali
 
 <img width="400" height="300" alt="DEF_pattern_2" src="https://github.com/user-attachments/assets/1cdaec93-d503-4e67-ba4d-929af79dc8b1"/>
+<img alt="DSCF0498" src="https://github.com/user-attachments/assets/f74c2a12-e4cd-4205-b093-c2b5813ff7b1" />
 
 ### Abstract 
 Il progetto interpreta il tema dei motivi come l’insieme di schemi culturali, religiosi e sociali che si ripetono nel tempo fino a diventare strutture invisibili ma pervasive. In Edipo Re Tiranno, tali pattern si manifestano come gabbie culturali che influenzano il pensiero e il destino degli individui. La scenografia esplora quindi il rapporto tra ripetizione e trasformazione: i motivi non rimangono immutabili, ma vengono continuamente alterati, sovrapposti e riscritti, evocando il tentativo di mettere in discussione le strutture ereditate e di superare i limiti che esse impongono.
@@ -114,12 +115,12 @@ Nella Scena 11, assistiamo alla sintesi totale e al climax visivo (potenzialment
 
 
 <img alt="Screenshot 2026-06-22 at 17 49 28" src="https://github.com/user-attachments/assets/6b769424-20b8-42e3-b24e-25d49b339051" />
-<br>
+
+
 <img alt="Screenshot 2026-06-22 at 17 50 00" src="https://github.com/user-attachments/assets/7e4d28c7-8f8a-48bc-bc18-750f1cc4cd52" />
-<br>
+
+
 <img alt="Screenshot 2026-06-22 at 17 48 14" src="https://github.com/user-attachments/assets/087c8e10-4f99-497a-b272-925219cb6505" />
-<br>
-<br>
 
 
 
@@ -176,8 +177,12 @@ L'infrastruttura tecnologica che sostiene il progetto fa dialogare la precisione
 TouchDesigner: Utilizzato come motore di calcolo computazionale per l'elaborazione in tempo reale delle equazioni generatrici di Chladni, per il mapping dei segnali MIDI in ingresso e per la gestione della logica dei tasselli visivi.
 
 <img alt="Screenshot 2026-06-22 at 17 56 24" src="https://github.com/user-attachments/assets/7a659993-f145-485a-b745-4710c8a2c938" />
+
 <img alt="Screenshot 2026-06-22 at 18 01 55" src="https://github.com/user-attachments/assets/0c3822b1-9152-43b3-ac05-60ec31e15b33" />
+
 — _Interfaccia della Patch di Touchdesigner_
+
+
 
 Tagtool: Impiegato come ambiente di live-painting e animazione estemporanea per le scene 7 e 9, fondamentale per la gestione della stratificazione dei livelli grafici proiettati sullo scudo scenografico.
 
@@ -188,13 +193,16 @@ Tagtool: Impiegato come ambiente di live-painting e animazione estemporanea per 
 	
 **Hardware**
 
+<img alt="DSCF0282" src="https://github.com/user-attachments/assets/7b77f591-634c-48c3-877e-e61d00d1e8ef" />
+
+
 Controller MIDI (Tastiera e Fader): L'interfaccia fisica di manipolazione e input che permette l'interazione uomo-macchina (HCI) in tempo reale, garantendo all'operatore un controllo espressivo, tattile e immediato sui parametri delle chladnis.
 
 Schermo di Retroproiezione del Teatro (8 x 5 metri): Il grande perimetro di visualizzazione su cui prende vita l'intero apparato digitale, ideale per ospitare la scomposizione modulare dei tasselli virtuali e per garantire la massima luminosità senza interferire con i movimenti dei performer sul palco.
 
 Pannelli per il Teatro d'Ombre (Scena 3): Piccoli dispositivi quadrati fustellati in cartone tramite taglio laser, progettati ad hoc per garantire la massima nitidezza dei bordi geometrici durante la proiezione analogica delle ombre.
 
-[img]
+
 
 ### Risultati
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
@@ -203,7 +211,19 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 
 ## Live session 
 
-### Foto e video
+<img alt="DSCF0374" src="https://github.com/user-attachments/assets/414e73c7-ada0-4989-acde-a5fac6cf021e" />
+
+<img alt="DSCF0727" src="https://github.com/user-attachments/assets/438c6310-a468-4060-9c82-c00d6adeabdb" />
+
+<img alt="DSCF0956" src="https://github.com/user-attachments/assets/258aa72f-f040-4e31-9200-18c8e0cb2d10" />
+
+<img alt="DSCF1027" src="https://github.com/user-attachments/assets/e50a0b8f-ee8a-4f05-8351-afecd04969b3" />
+
+<img alt="DSCF1112" src="https://github.com/user-attachments/assets/092862a1-b2b0-4a0f-a394-610bfdac0b28" />
+
+<img alt="DSCF1162" src="https://github.com/user-attachments/assets/2f966a5b-e13b-4d3f-9561-7f298302994d" />
+
+
 
 ### Commento e conclusioni
 
