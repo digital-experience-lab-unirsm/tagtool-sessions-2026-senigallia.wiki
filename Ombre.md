@@ -38,8 +38,7 @@ Gianmatteo Zerbini Marenzi (@[gianmatteozerbini](#url))
 Il processo ha preso avvio dall'incontro con il regista e gli studenti-attori del liceo Classico, passaggio fondamentale per inquadrare il tema e la direzione artistica che si intendeva dare allo spettacolo.
 Nella stessa giornata, un brainstorming congiunto tra gli studenti universitari e il gruppo teatrale ha permesso di sintetizzare le prime proposte progettuali. È proprio durante questa sessione collaborativa che è emerso per la prima volta il concept chiave del gruppo: le ombre.
 
-![alt](https://urlz.li/2188a750)
-<blockquote><em>Post it realizzati dagli studenti</em></blockquote>
+![alt](https://urlz.li/2188a750) <blockquote><em>Post it realizzati dagli studenti</em></blockquote>
 
 A seguito dell'incontro, i soli studenti Unirsm del gruppo hanno condotto un secondo brainstorming interno per effettuare una scrematura mirata delle informazioni e definire l'impronta del progetto. Questo passaggio ha segnato l'inizio della prima fase di ricerca.
 ![alt](https://urlz.li/4786b789)
