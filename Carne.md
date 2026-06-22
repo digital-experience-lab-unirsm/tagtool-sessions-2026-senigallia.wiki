@@ -16,6 +16,7 @@ Giulia Biscetti (@[giuliabiscetti](https://github.com/giuliabiscetti)), Caterina
 <img width="4680" height="auto" alt="DSCF0871" src="https://github.com/user-attachments/assets/99ddf13d-fec2-4102-9084-f458f88e60d2" />
 
 <blockquote><em>Edipo re, Teatro di Senigallia "La Fenice</em></blockquote>
+
 -------
 
 ### Concept design
