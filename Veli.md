@@ -92,7 +92,7 @@ L'uso delle vele è stato concepito sia in funzione riflettente sia come "trappo
 
 La scelta del rivestimento ha richiesto una ricerca approfondita sui materiali, mirata a individuare un tessuto che riflettesse la luce, fosse elastico e, al contempo, permettesse una retroproiezione ottimale senza arrecare disturbo visivo agli spettatori. La scelta è ricaduta sulla Lycra, materiale che soddisfa pienamente tutti i requisiti tecnici. Il tessuto è stato infine ancorato al filo di ferro attraverso una cucitura continua, con punti distanziati di circa 0,5 cm l'uno dall'altro.
 
-<img width="1200" height="1600" alt="abc98009-1e7b-445e-b677-5ef6baa18f77" src="https://github.com/user-attachments/assets/980633d3-c286-4980-b79b-30fc883875df" />
+<img width="3006" height="2289" alt="IMG_5619 copia" src="https://github.com/user-attachments/assets/17fed93a-e951-40ab-b386-037ecf82bf40" />
 
 
 ### Sperimentazione del linguaggio grafico
