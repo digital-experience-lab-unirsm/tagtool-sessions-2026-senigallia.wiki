@@ -134,16 +134,23 @@ Queste sessioni di micro-fotografia e sperimentazione dal vivo sono state fondam
 <img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 22-gif-manuale" src="https://github.com/user-attachments/assets/d4e75700-f62c-4345-a981-9b6dbaf6175a" />
 <img width="336" height="auto" alt="WhatsApp Video 2026-05-12 at 17 33 59-gif-manuale" src="https://github.com/user-attachments/assets/29bc7edf-1b04-4b9e-aeed-dcb5f6a9f30d" />
 
+<blockquote><em>prove con il microscopio</em></blockquote>
+
+
 Durante le prove reali con il microscopio, ci siamo resi conto che le immagini e le textures organiche ottenute direttamente dai materiali reali non funzionavano come speravamo nel contesto della performance teatrale. Essendo elementi vivi e ingranditi a livello macro, risultavano visivamente troppo caotici, instabili e movimentati. Questa eccessiva complessità visiva sullo schermo avrebbe finito per catalizzare l'attenzione, distogliendo e distraendo il pubblico dal lavoro degli attori e dalla recitazione sul palco. Per risolvere questo problema e riprendere il controllo della scena, abbiamo cercato una soluzione che potesse mantenere l'ispirazione biologica ma in una forma più controllata e stilizzata. Abbiamo quindi deciso di abbandonare il microscopio e di introdurre Tagtool. Questa scelta ha cambiato completamente il flusso di lavoro: invece di subire il movimento incontrollato della materia reale, Tagtool ci ha permesso di utilizzare il disegno live e il gesto grafico digitale sul touch screen per simulare linee e forme semplici in profondità. In questo modo, l'intervento dell'interfaccia digitale fa da filtro, traducendo le tematiche della carne, della muffa e delle piume in bio-architetture coerenti che accompagnano la narrazione senza mai sovrastare la presenza fisica degli attori.
+
+### Sperimentazione tra Tagtool e Stream Diffusion
+L'introduzione di Tagtool ha aperto ufficialmente la fase di sviluppo tecnico del sistema interattivo. Abbiamo collegato l'output del disegno live a Stream Diffusion, un motore di intelligenza artificiale real-time operante all'interno di TouchDesigner.
+
+In questo modo, il gesto grafico digitale eseguito sul touch screen ha smesso di essere un semplice tratto bidimensionale ed è diventato il canale di input, l'impalcatura strutturale, per la generazione guidata dell'IA. Durante le prime sessioni di sperimentazione congiunta tra i due software, il sistema ha iniziato a rispondere con precisione ai nostri input: i tratti semplici e controllati disegnati live venivano istantaneamente elaborati e tradotti dall'algoritmo, che vi proiettava sopra le morfologie organiche desiderate. Con questa pipeline siamo riusciti a ottenere i primi risultati visivi concreti, vedendo finalmente materializzarsi sullo schermo quelle textures di piume, muffe e tessuti viscerali che cercavamo fin dall'inizio del progetto.
 
 <img width="268" height="auto" alt="WhatsApp Video 2026-06-22 at 16 39 43-gif-manuale" src="https://github.com/user-attachments/assets/a426f737-42cd-481d-8242-b54f21082fe6" />
 <img width="270" height="auto" alt="WhatsApp Video 2026-06-22 at 16 39 45-gif-manuale" src="https://github.com/user-attachments/assets/d99f0326-1fcd-41c6-9524-ba93e0e5b765" />
 <img width="270" height="auto" alt="WhatsApp Video 2026-06-22 at 16 39 41-gif-manuale" src="https://github.com/user-attachments/assets/a7d2c4b5-4ce8-4797-802e-4618070d6eb1" />
 <img width="270" height="auto" alt="WhatsApp Video 2026-06-22 at 16 39 44-gif-manuale" src="https://github.com/user-attachments/assets/813516c9-cc96-40bd-8ede-7048667e7700" />
 
+<blockquote><em>Sperimentazione tra Tagtool e Stream Diffusion</em></blockquote>
 
-### Lorem ipsum
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
 
 -------
 
