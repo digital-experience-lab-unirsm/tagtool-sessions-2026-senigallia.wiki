@@ -54,7 +54,7 @@ I materiali ottimali da impiegare.
 La cinetica e la movimentazione delle ombre sul palco.
 Questo processo ha richiesto una pianificazione rigorosa dello spazio di lavoro, costringendo il gruppo ad affrontare una notevole criticità progettuale: la necessità di calibrare e definire l'intero intervento alla cieca, senza aver mai potuto effettuare un sopralluogo preventivo all'interno del teatro.
 
-![alt](https://urlz.li/ce1503f1)
+![alt](https://urlz.li/aceb00fa)
 ![alt](https://urlz.li/901efedc)
 ![alt](https://urlz.li/a60a25f5)
 
