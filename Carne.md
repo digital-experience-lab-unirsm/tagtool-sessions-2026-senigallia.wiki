@@ -26,14 +26,15 @@ Subito dopo la lettura approfondita della stesura dell'Edipo Re, il primo passo 
 
 <blockquote><em>prima timeline collettiva</em></blockquote>
 
--------
-
 In seguito alla lettura approfondita della stesura dell’Edipo Re, il gruppo ha avviato una fase di ricerca e brainstorming divergente per esplorare le macro-tematiche e le loro possibili traduzioni spaziali. Il lavoro si è concentrato inizialmente sulla scomposizione concettuale del dramma, identificando una premessa e un percorso evolutivo della figura di Edipo. Il gruppo si è aperto a un confronto collettivo in cui ciascun membro ha proposto delle macro-tematiche specifiche, pensate per potersi ripetere e sviluppare in modo coerente lungo più scene dello spettacolo. Per espandere la ricerca ed evitare di tralasciare sfumature importanti, abbiamo sentito l'esigenza di verificare se vi fossero altre tematiche latenti non ancora emerse nel primo brainstorming. A questo scopo abbiamo realizzato una sessione di mappatura approfondita costruendo un tabellone collettivo.
 
 Il lavoro sul board ci ha permesso di isolare e strutturare singole parole chiave e tematiche verticali, organizzandole meticolosamente all'interno di precise macro-categorie che definiscono l'intera architettura della performance (attori, suono, tecnologia...).
 Questo processo di clusterizzazione è stato fondamentale: l'esito di questo passaggio ha gettato le basi concrete per selezionare alcune tematiche da analizzare e far convergere tutto il processo creativo.
 
 <img width="24576" height="auto" alt="board cluster" src="https://github.com/user-attachments/assets/5dae9de3-db0f-4a72-a636-0ed163aee336" />
+
+<blockquote><em>board cluster collettiva</em></blockquote>
+
 <img width="24576" height="auto" alt="del-2026-opening+convergente" src="https://github.com/user-attachments/assets/213ba5b3-0e3c-4662-81d4-05589cffb96d" />
 <img width="11248" height="auto" alt="foto_raggruppo" src="https://github.com/user-attachments/assets/7c595503-20d2-43d4-8114-7b837ccd3798" />
 <img width="11248" height="auto" alt="foto_raggruppo2" src="https://github.com/user-attachments/assets/02b98f40-9a00-4953-a3b3-e65d416b7ded" />
