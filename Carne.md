@@ -183,7 +183,7 @@ https://vimeo.com/1203551917?share=copy&fl=sv&fe=ci
 
 -------
 
-## Il progetto finale Anatomia di un Re: tagtool-sessions-2026-senigallia
+## Il progetto finale Anatomia di un Re
 
 ### Intro
 Il progetto finale Anatomia di un Re nasce come dispositivo performativo per accompagnare visivamente alcuni momenti chiave dell’Edipo Re Tiranno, traducendo la caduta progressiva del protagonista in una materia scenica viva, instabile e organica. Dopo la fase di ricerca, prototipazione e sperimentazione con materiali reali, il progetto ha trovato la sua forma definitiva nell’incontro tra disegno live, generazione AI in tempo reale e proiezione teatrale.
