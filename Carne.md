@@ -274,42 +274,25 @@ Disponendo di maggiore tempo e risorse, una seconda versione del sistema prevedr
 * Lacan, Jacques, Il Seminario. Libro IV. La relazione d'oggetto (1956-1957), Einaudi, Torino, 2007.
 
 ## Sitografia
-* DotSimulate, StreamDiffusionTD.
-Consultato il 23 giugno 2026.
-[https://dotsimulate.com/docs/streamdiffusiontd](https://dotsimulate.com/docs/streamdiffusiontd?utm_source=chatgpt.com)
-DotSimulate, dotsimulate – YouTube Channel.
-Consultato il 23 giugno 2026.
-https://www.youtube.com/@dotsimulate/videos
-DotSimulate, StreamDiffusionTD 0.2.0 [Installation + Setup], YouTube.
-Consultato il 23 giugno 2026.
-[https://www.youtube.com/watch?v=F2JSWAKex4k](https://www.youtube.com/watch?v=F2JSWAKex4k&utm_source=chatgpt.com)
-DotSimulate, Real-time diffusion in TouchDesigner – StreamDiffusionTD, YouTube.
-Consultato il 23 giugno 2026.
-[https://www.youtube.com/watch?v=X4rlC6y1ahw](https://www.youtube.com/watch?v=X4rlC6y1ahw&utm_source=chatgpt.com)
-Derivative, Setting up your system for StreamDiffusion TD.
-Consultato il 23 giugno 2026.
-[https://derivative.ca/community-post/tutorial/setting-your-system-streamdiffusion-td/69338](https://derivative.ca/community-post/tutorial/setting-your-system-streamdiffusion-td/69338?utm_source=chatgpt.com)
-Derivative / Interactive & Immersive HQ, TouchDesigner & StreamDiffusion: Your First Project.
-Consultato il 23 giugno 2026.
-[https://derivative.ca/community-post/tutorial/touchdesigner-streamdiffusion-your-first-project/72128](https://derivative.ca/community-post/tutorial/touchdesigner-streamdiffusion-your-first-project/72128?utm_source=chatgpt.com)
-The Interactive & Immersive HQ, Using StreamDiffusion with TouchDesigner.
-Consultato il 23 giugno 2026.
-[https://interactiveimmersive.io/blog/touchdesigner-integrations/using-streamdiffusion-with-touchdesigner/](https://interactiveimmersive.io/blog/touchdesigner-integrations/using-streamdiffusion-with-touchdesigner/?utm_source=chatgpt.com)
-Jascha Süss, iPad drawing into StreamDiffusion – TouchDesigner Tutorial, YouTube.
-Consultato il 23 giugno 2026.
-[https://www.youtube.com/watch?v=sNKisEli3o0](https://www.youtube.com/watch?v=sNKisEli3o0&utm_source=chatgpt.com)
-Tagtool, Tagtool Tutorials, YouTube Playlist.
-Consultato il 23 giugno 2026.
-[https://www.youtube.com/playlist?list=PLN6-rtSgJw4eQgAzx0hF3b7YJy4KzB5Et](https://www.youtube.com/playlist?list=PLN6-rtSgJw4eQgAzx0hF3b7YJy4KzB5Et&utm_source=chatgpt.com)
-Tagtool.org, Best way to connect to PC?, Support Forum.
-Consultato il 23 giugno 2026.
-[https://www.tagtool.org/t/best-way-to-conect-to-pc/2627](https://www.tagtool.org/t/best-way-to-conect-to-pc/2627?utm_source=chatgpt.com)
-Oleg Chomp, TouchDiffusion, GitHub.
-Consultato il 23 giugno 2026.
-[https://github.com/olegchomp/TouchDiffusion](https://github.com/olegchomp/TouchDiffusion?utm_source=chatgpt.com)
-Oleg Chomp, Real time Stable Diffusion in TouchDesigner, YouTube.
-Consultato il 23 giugno 2026.
-[https://www.youtube.com/watch?v=3WqUrWfCX1A](https://www.youtube.com/watch?v=3WqUrWfCX1A&utm_source=chatgpt.com)
+https://www.treccani.it/
+[https://www.omai.at/](https://www.omai.at/)
+[https://www.tagtool.org/](https://www.tagtool.org/)
+[https://derivative.ca/](https://derivative.ca/)
+[https://dotsimulate.com/](https://dotsimulate.com/)
+[https://github.com/cumulo-autumn/streamdiffusion](https://github.com/cumulo-autumn/streamdiffusionm)
+[https://github.com/ammlyy/StreamDiffusion-TD](https://github.com/ammlyy/StreamDiffusion-TD)
+https://interactiveimmersive.io/
+https://www.youtube.com/@dotsimulate
+https://www.youtube.com/@TouchDesigner
+https://www.youtube.com/@TheInteractiveImmersiveHQ
+https://www.youtube.com/@Tagtool
+https://www.moma.org/
+https://www.brooklynmuseum.org/
+https://www.nga.gov/
+[https://mcescher.com/](https://mcescher.com/?utm_source=chatgpt.com)
+https://academy.allaboutbirds.org/
+https://www.ncbi.nlm.nih.gov/
+https://histologyguide.com/
 
 -------
 
