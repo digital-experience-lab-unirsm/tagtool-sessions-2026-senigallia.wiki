@@ -3,12 +3,6 @@
 
 ![Cover image](https://urlz.li/567b5e8e)
 
-<img src="https://urlz.li/279fc784" style="float: left; margin-right: 12px; width: 160px;"> In occasione del 10° anniversario della collaborazione tra l'Università degli Studi della Repubblica di San Marino (Unirsm) e il Liceo Classico "G. Perticari" di Senigallia, la messa in scena dell'Edipo Re ha fatto da sfondo al lavoro del gruppo "Ombre", focalizzato sul superamento dell'uso statico e bidimensionale dello schermo di proiezione.
-
-L'idea cardine è stata quella di sollevare lo schermo bianco durante lo spettacolo. Questa azione coreografica della macchina scenica ha permesso al pubblico di vedere direttamente il dietro le quinte e il retropalco. Svelando i volumi nascosti e l'architettura nuda del teatro, il progetto ha trasformato lo spazio tecnico in un elemento drammaturgico attivo, animato dalle ombre create da installazioni artigianali e oggetti già presenti in scena.
-
-`frammentazione`, `inversione`, `mistica`, `distorsione`, `ombre`
-
 In occasione del 10° anniversario della collaborazione tra l'Università degli Studi della Repubblica di San Marino (Unirsm) e il Liceo Classico "G. Perticari" di Senigallia, la messa in scena dell'Edipo Re ha fatto da sfondo al lavoro del gruppo "Ombre", focalizzato sul superamento dell'uso statico e bidimensionale dello schermo di proiezione.
 
 L'idea cardine è stata quella di sollevare lo schermo bianco durante lo spettacolo. Questa azione coreografica della macchina scenica ha permesso al pubblico di vedere direttamente il dietro le quinte e il retropalco. Svelando i volumi nascosti e l'architettura nuda del teatro, il progetto ha trasformato lo spazio tecnico in un elemento drammaturgico attivo, animato dalle ombre create da installazioni artigianali e oggetti già presenti in scena.
@@ -86,7 +80,7 @@ Questo processo ha richiesto una pianificazione rigorosa dello spazio di lavoro,
 #### <em>Moun - Teatro Gioco Vita</em>
 "Ai genitori di Moun il loro paese, in preda alla follia della guerra, sembra ormai non offrire nessun futuro. Con un atto disperato decidono di abbandonare al mare l’unica figlia, nella speranza che, lontano dalla guerra, avrà una possibilità di salvezza. Moun attraversa l’oceano dentro una scatola di bambù e arriva “al di là” del mare, dove su una spiaggia un’altra coppia la trova, la porta in salvo e l’adotta. Moun cresce così in una famiglia che la ama, circondata da fratelli e sorelle.
 
-Arriva però il giorno in cui le sono rivelate le sue vere origini e Moun si trova a fare i conti con la propria storia… ”Moun è una storia che nonostante tratti temi forti come l’abbandono, l’adozione, la nostalgia e la costruzione di sé, trasmette un senso di grande serenità. La sua forza consiste proprio nel contrasto tra la gravità dei temi trattati e la grande leggerezza con cui sono enunciati. Questa leggerezza poetica è resa sulla scena da immagini d’ombra dai toni pastello, acquerellati, e da ritmi calmi e distesi, che donano un’atmosfera di pace che informa tutta l’azione scenica e anche la recitazione" (https://www.teatrogiocovita.it/ombre/).
+Arriva però il giorno in cui le sono rivelate le sue vere origini e Moun si trova a fare i conti con la propria storia… ”Moun è una storia che nonostante tratti temi forti come l’abbandono, l’adozione, la nostalgia e la costruzione di sé, trasmette un senso di grande serenità. La sua forza consiste proprio nel contrasto tra la gravità dei temi trattati e la grande leggerezza con cui sono enunciati. Questa leggerezza poetica è resa sulla scena da immagini d’ombra dai toni pastello, acquerellati, e da ritmi calmi e distesi, che donano un’atmosfera di pace che informa tutta l’azione scenica e anche la recitazione".
 
 <img width="290" height="auto" src="https://urlz.li/8018613b" />
 <img width="290" height="auto" src="https://urlz.li/afcc168d" />
@@ -96,7 +90,7 @@ Arriva però il giorno in cui le sono rivelate le sue vere origini e Moun si tro
 
 Per riparare a questo Asmodeo viene sottoposto ad una vera prova e mandato nel mondo della Luce e della Terra. Ignaro dell’uomo e delle sue abitudini, assolutamente inconsapevole di quello che lo aspetta, da quel momento Asmodeo si trova coinvolto in una girandola d’incontri di ogni tipo. Piccolo Asmodeo è una favola sul bene e sul male di Ulf Stark, uno dei più affermati scrittori contemporanei per ragazzi.
 
-Con sottile ironia ma anche con delicata poesia, con momenti di sana comicità ma anche con acuta problematicità, l’autore ci racconta, senza mai cadere in facili moralismi, di un novello Mefistofele alla ricerca del suo Faust" (https://www.teatrogiocovita.it/ombre/).
+Con sottile ironia ma anche con delicata poesia, con momenti di sana comicità ma anche con acuta problematicità, l’autore ci racconta, senza mai cadere in facili moralismi, di un novello Mefistofele alla ricerca del suo Faust".
 
 <img width="290" height="auto" src="https://urlz.li/7394d4e8" />
 <img width="290" height="auto" src="https://urlz.li/61b90948" />
@@ -106,7 +100,7 @@ Con sottile ironia ma anche con delicata poesia, con momenti di sana comicità m
 
 Circoluna è uno spettacolo d’ombre e di luci che parla dell’ombra e della luce utilizzando un linguaggio ironico e leggero, basato sul piacere della sorpresa, dell’incantamento e della meraviglia. A condurre i bambini sono Lucetta, la rappresentatrice, e Achille, il domatore d’ombre, le sole presenze in carne ed ossa in questo magico mondo circense: sono loro a tradurre lo strano linguaggio degli “ombraristi” in espressioni verbali giocose e irriverenti, sono loro a dipanare i fili di una storia, allo stesso tempo semplice e drammatica, che intrecciandosi con il normale svolgersi dei numeri del circo tiene il piccolo spettatore in suspense fino alla fine.
 
-Circoluna è infatti anche un’avventura straordinaria: qualcosa di “terribile” interromperà improvvisamente lo spettacolo… che potrà proseguire solo se i nostri piccoli spettatori non ci negheranno il loro aiuto…" (https://www.teatrogiocovita.it/ombre/).
+Circoluna è infatti anche un’avventura straordinaria: qualcosa di “terribile” interromperà improvvisamente lo spettacolo… che potrà proseguire solo se i nostri piccoli spettatori non ci negheranno il loro aiuto…".
 
 <img width="290" height="auto" src="https://urlz.li/7320bae5" />
 <img width="290" height="auto" src="https://urlz.li/1de728df" />
@@ -117,7 +111,7 @@ Circoluna è infatti anche un’avventura straordinaria: qualcosa di “terribil
 
 The viewer’s light moves the shades and shadows of an entire room, within the immersive environment made by the walls filled with virtual image projections. It’s an interactive narrative in which the story progresses to next stages when the viewer finds and approaches the shadows who call him here and there. The total viewing time is about 14 minutes. The story was written so that all interfaces such as the viewer's light, the shadows, the optical illusion, and the immersive environment could be incorporated into the narrative. It intended the viewer to be engaged completely in the narrative.
 
-The room was installed without any openings not only for surround projection, but also for the beginning of the story. Shadow kids are stuck in this room. They are flat shadows, but they become three-dimensional as the story progresses. Fishes jump out of the plane of the floor and swim in the air. In this optical illusion, the viewer deeply engages with the kids who make eye contact and take a light from the viewer’s hand. Using the light, the kids draw new shades and three-dimensional space. Doors open on the wall, and the kids explore the space hidden behind the room. Between 2D and 3D, they draw a pleasant story that the optical illusion creates" (https://joonmoon.net/Chasing-Stars-in-Shadow).
+The room was installed without any openings not only for surround projection, but also for the beginning of the story. Shadow kids are stuck in this room. They are flat shadows, but they become three-dimensional as the story progresses. Fishes jump out of the plane of the floor and swim in the air. In this optical illusion, the viewer deeply engages with the kids who make eye contact and take a light from the viewer’s hand. Using the light, the kids draw new shades and three-dimensional space. Doors open on the wall, and the kids explore the space hidden behind the room. Between 2D and 3D, they draw a pleasant story that the optical illusion creates".
 
 <img width="290" height="auto" src="https://urlz.li/dd387ec0" />
 <img width="290" height="auto" src="https://urlz.li/a022ff5e" />
@@ -128,14 +122,13 @@ The room was installed without any openings not only for surround projection, bu
 
 This story shows shadow people coming and going between the virtual scene and the real world. The audience meets and interacts with them when they appear in the real world. Their actual bodies are not visible but only can be observed with black shadows. However their reality, a full colored world can be observed when the audience looks out the windows from the center of the stage. The audience observes them from the real world, but they also observe the audience from their reality. At the same time, the other members of the audience observe the stage from outside. Thus, the audience finds themselves an active part of the story.
 
-“Inside” creates the fun of observation between overlaid layers of reality. Furthermore it experiments with how high levels of presence the audience would experience from this shadow world, and where the audience would play this game around the real-virtual boundary" (https://joonmoon.net/Inside).
+“Inside” creates the fun of observation between overlaid layers of reality. Furthermore it experiments with how high levels of presence the audience would experience from this shadow world, and where the audience would play this game around the real-virtual boundary".
 
 <img width="290" height="auto" src="https://urlz.li/fb5c1c50" />
 <img width="290" height="auto" src="https://urlz.li/05ac0c1b" />
 <img width="290" height="auto" src="https://urlz.li/42968452" />
 
 #### <em>Park Soo Keun, The Light Village - Joon Moon</em>
-(https://joonmoon.net/The-Light-Village)
 
 <img height="auto" src="https://urlz.li/c59725fe" />
 
@@ -145,7 +138,7 @@ This story shows shadow people coming and going between the virtual scene and th
 #### <em>Hello, Shadow! - Joon Moon</em>
 "In my previous work "Augmented Shadow", I implemented a kind of augmented reality mixed with a shadow. The result was successful and I was able to discover new visual language and interaction rules. I made the users move the angle of a lighting device to observe the change of shadow shapes. The users had intellectual fun due to the unexpected shape of shadows in which virtual reality was embedded. I discovered that when the AR is combined with the characteristics of a shadow located at the boundary between imagination and reality, the users feel unique poetic emotions.
 
-Continuing with this work, I have developed a new augmented shadow device. The device is capable of performing augmented reality that is more sophisticated, and larger in scale, containing wider range of content. Because of the many possibilities, I am likely to develop this device and make various art works from now on. “Hello, Shadow !” is the first trial. With these expectations, the theme of the work is an encounter with the shadow world. I intended the users to make eye contact with the virtual human of the shadow world. Particularly, in order to observe the shadows properly, the users have to find the proper position of the lighting device. In the process, the users find fun from exploring the hidden features between the multiple layers of the shadow. Such an interaction rule is a new attempt" (https://joonmoon.net/Hello-Shadow).
+Continuing with this work, I have developed a new augmented shadow device. The device is capable of performing augmented reality that is more sophisticated, and larger in scale, containing wider range of content. Because of the many possibilities, I am likely to develop this device and make various art works from now on. “Hello, Shadow !” is the first trial. With these expectations, the theme of the work is an encounter with the shadow world. I intended the users to make eye contact with the virtual human of the shadow world. Particularly, in order to observe the shadows properly, the users have to find the proper position of the lighting device. In the process, the users find fun from exploring the hidden features between the multiple layers of the shadow. Such an interaction rule is a new attempt".
 
 <img width="290" height="auto" src="https://urlz.li/3d68ffb2" />
 <img width="290" height="auto" src="https://urlz.li/20f1380b" />
@@ -302,12 +295,10 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 * ...
 
 ## Sitografia
-* ...
-
--------
-
-## Note
-1. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo.
-2. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo.
-3. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo.
-4. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo.
+* Moun - Teatro Gioco Vita (https://www.teatrogiocovita.it/ombre/)
+* Piccolo Asmodeo - Teatro Gioco Vita (https://www.teatrogiocovita.it/ombre/)
+* Circoluna - Teatro Gioco Vita (https://www.teatrogiocovita.it/ombre/)
+* Augmented Shadow: Chasing Stars in Shadows - Joon Moon (https://joonmoon.net/Chasing-Stars-in-Shadow)
+* Augmented Shadow: Inside (https://joonmoon.net/Inside)
+* Park Soo Keun: The Light Village - Joon Moon (https://joonmoon.net/The-Light-Village)
+* Hello, Shadow! - Joon Moon (https://joonmoon.net/Hello-Shadow)
