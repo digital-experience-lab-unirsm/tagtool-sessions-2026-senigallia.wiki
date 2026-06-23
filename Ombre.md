@@ -23,15 +23,9 @@ Gianmatteo Zerbini Marenzi (@[gianmatteozerbini](#url))
 -------
 
 ## Concept design - Prime lavorazioni e proposte (fase divergente)
-<table>
-<tr>
-<td>
 Il processo ha preso avvio dall'incontro con il regista e gli studenti-attori del liceo Classico, passaggio fondamentale per inquadrare il tema e la direzione artistica che si intendeva dare allo spettacolo.
 
 Nella stessa giornata, un brainstorming congiunto tra gli studenti universitari e il gruppo teatrale ha permesso di sintetizzare le prime proposte progettuali. È proprio durante questa sessione collaborativa che è emerso per la prima volta il concept chiave del gruppo: le ombre.
-</td>
-</tr>
-</table>
 
 ![alt](https://urlz.li/2188a750) <blockquote><em>Post it realizzati dagli studenti</em></blockquote>
 
@@ -57,20 +51,13 @@ Da questo studio sono state delineate quattro macro-proposte iniziali:
 
 ## Esplorazione e co-design (fase convergente)
 
-<table>
-  <tr>
-    <td style="padding: 10px;">
-      <img src="https://urlz.li/bc30d624" width="300">
-    </td>
-    <td style="padding: 10px;">
-      <p>Tra i concept generati, l'opzione che ha suscitato maggiore interesse prevedeva proprio l'uso di ombre sullo sfondo, mantenendo lo schermo superiore parzialmente attivo.
+<img width="290" height="auto" src="https://urlz.li/bc30d624" /> <blockquote><em>Immagine campione suggerita da IA.</em></blockquote>
+
+Tra i concept generati, l'opzione che ha suscitato maggiore interesse prevedeva proprio l'uso di ombre sullo sfondo, mantenendo lo schermo superiore parzialmente attivo.
 
 Definita questa disposizione spaziale di massima, è iniziata la fase di ricerca tecnica. Lo studio si è concentrato su due fronti principali:
 * **Generazione visiva:** le tipologie di ombre e le tecniche pratiche e materiche per generarle.
-* **Integrazione spaziale:** l'interazione tra le ombre stesse e le videoproiezioni, sfruttando lo spazio scenico liberato dallo schermo sollevato.</p>
-    </td>
-  </tr>
-</table>
+* **Integrazione spaziale:** l'interazione tra le ombre stesse e le videoproiezioni, sfruttando lo spazio scenico liberato dallo schermo sollevato.
 
 ### Moodboard
 
