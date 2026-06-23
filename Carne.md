@@ -203,6 +203,8 @@ Un’altra funzionalità importante è la possibilità di gestire l’intensità
 
 <img width="640" height="auto" alt="tagtool-gif-manuale-2" src="https://github.com/user-attachments/assets/ad28ca29-ee39-4ace-9632-5fdc4a92c8ac" />
 
+<blockquote><em>interfaccia Tagtool con disegno</em></blockquote>
+
 ### Tecnologia
 Dal punto di vista tecnico, il progetto è stato sviluppato attraverso una pipeline composta da Tagtool, TouchDesigner e Stream Diffusion. La prima fase di prototipazione prevedeva l’utilizzo del microscopio e di materiali organici reali, ma i test hanno mostrato che le immagini ottenute risultavano troppo caotiche e difficili da controllare nello spazio teatrale. Per questo il gruppo ha scelto di abbandonare la ripresa diretta della materia e di passare a un sistema digitale più controllabile, mantenendo però l’immaginario biologico e viscerale emerso dalla ricerca iniziale.
 
@@ -213,6 +215,8 @@ La componente AI è stata affidata a Stream Diffusion, usato come motore di gene
 La tecnologia è stata quindi pensata non come semplice effetto spettacolare, ma come filtro di traduzione. Il microscopio reale osservava la materia, Tagtool la ridisegnava, Stream Diffusion la ricostruiva, TouchDesigner la organizzava nello spazio scenico. L’intero sistema ha permesso di passare dalla materia biologica concreta a una bio-architettura digitale, capace di mantenere la forza viscerale del concept ma con un livello di controllo adatto alla performance teatrale.
 
 <img width="1840" height="auto" alt="patch_filippo" src="https://github.com/user-attachments/assets/bae1175a-6880-4ac4-b312-29c1dfb77649" />
+
+<blockquote><em>patch di touchdesigner</em></blockquote>
 
 
 ### Risultati
@@ -250,8 +254,13 @@ In conclusione, Anatomia di un Re ha raggiunto l’obiettivo di trasformare la f
 
 
 ### Commento e conclusioni
+Durante la live session dello spettacolo, la pipeline tecnologica ha dimostrato una buona stabilità sistemica. L'integrazione del Tagtool ha permesso all'operatore di seguire l'andamento della performance sul palco, adattando il disegno al ritmo degli attori. Dal punto di vista del pubblico, l'equilibrio visivo è stato preservato: le forme generate non hanno costituito un elemento di distrazione, ma hanno agito come un'estensione astratta e biologica dello spazio scenico. La transizione cromatica e materica lungo le scene 1, 4 e 12 ha scandito efficacemente il declino del protagonista.
 
-....
+### Limiti e Criticità Tecniche
+Le principali criticità riscontrate hanno riguardato la calibrazione della latenza di StreamDiffusion all'interno di TouchDesigner. In alcuni passaggi concitati, il tempo di risposta della generazione generativa ha mostrato lievi scostamenti rispetto al tratto immediato del Tagtool. Inoltre, la gestione della luminosità delle texture organiche sullo schermo superiore ha richiesto correzioni repentine in regia per non interferire con il piano luci orientato sugli attori.
+
+### Sviluppi Futuri (What If)
+Disponendo di maggiore tempo e risorse, una seconda versione del sistema prevedrebbe l'automazione dei parametri di StreamDiffusion tramite l'analisi dei dati d'ingresso ambientali (come il tracking della posizione dell'attore o l'intensità della frequenza sonora della voce). Questo eviterebbe la mediazione manuale dell'operatore, consentendo alla carne e alla muffa digitale di proliferare sullo schermo in risposta diretta ed esclusiva agli stimoli fisici presenti sul palco di "Edipo Re Tiranno".
 
 -------
 
