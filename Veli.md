@@ -174,7 +174,7 @@ Una delle principali criticità affrontate riguardava l'assenza di una mappatura
 
 Questa limitazione tecnica si è trasformata in una risorsa espressiva: il continuo aggiustamento del segno durante il disegno ha generato effetti visivi dinamici e imprevedibili che hanno contribuito a rafforzare il senso di instabilità e tensione emotiva presente nell'opera. La presenza simultanea di tre “tagtoolers”[5] ha inoltre favorito la sovrapposizione e il confronto tra segni differenti, generando composizioni in continua evoluzione.
 
-<img width="1200" height="600" alt="Screenshot 2026-06-18 alle 10 51 19" src="https://github.com/user-attachments/assets/9c13ce98-f516-4f7c-bdf0-856a0d2f9ffc" />
+<img width="1200" height="auto" alt="Screenshot 2026-06-18 alle 10 51 19" src="https://github.com/user-attachments/assets/9c13ce98-f516-4f7c-bdf0-856a0d2f9ffc" />
 
 Link al video su Vimeo: https://vimeo.com/1202412910
 
