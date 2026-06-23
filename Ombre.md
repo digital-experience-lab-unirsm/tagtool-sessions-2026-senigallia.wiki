@@ -181,7 +181,7 @@ L'idea preliminare prevedeva lo sviluppo di tre varianti per ogni sagoma. Tuttav
 
 Di conseguenza, le dimensioni finali degli elementi sono risultate eterogenee, con altezze variabili tra i 50 cm, 70 cm e 1 metro. Il dimensionamento definitivo è stato dettato unicamente dalla resa visiva di ciascun oggetto e dalla sua interazione ottica con la fonte luminosa.
 
-![alt](https://urlz.li/1b4b1717)
+<img width="430" height="auto" src="https://urlz.li/1b4b1717" />
 
 ## Collaborazione tra gruppi: Integrazione dei Pattern
 <table>
