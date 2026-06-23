@@ -3,7 +3,7 @@
 
 ![Cover image](https://urlz.li/567b5e8e)
 
-In occasione del 10° anniversario della collaborazione tra l'Università degli Studi della Repubblica di San Marino (Unirsm) e il Liceo Classico "G. Perticari" di Senigallia, la messa in scena dell'Edipo Re ha fatto da sfondo al lavoro del gruppo "Ombre", focalizzato sul superamento dell'uso statico e bidimensionale dello schermo di proiezione.
+In occasione del 10° anniversario della collaborazione tra l'Università degli Studi della Repubblica di San Marino (Unirsm) e il Liceo Classico "G. Perticari" di Senigallia, la messa in scena dell'Edipo Re Tiranno ha fatto da sfondo al lavoro del gruppo "Ombre", focalizzato sul superamento dell'uso statico e bidimensionale dello schermo di proiezione.
 
 L'idea cardine è stata quella di sollevare lo schermo bianco durante lo spettacolo. Questa azione coreografica della macchina scenica ha permesso al pubblico di vedere direttamente il dietro le quinte e il retropalco. Svelando i volumi nascosti e l'architettura nuda del teatro, il progetto ha trasformato lo spazio tecnico in un elemento drammaturgico attivo, animato dalle ombre create da installazioni artigianali e oggetti già presenti in scena.
 
@@ -188,9 +188,9 @@ Questo espediente visivo è stato adottato con un chiaro intento drammaturgico: 
 # Il progetto finale
 Analogico. ANALOGICO. A-NA-LO-GI-CO!!!
 
-Questa è stata la principale parola chiave che ha guidato lo sviluppo dei prototipi definitivi da utilizzare nello spettacolo dell'Edipo Re di Sofocle. Un'opera che non tratta "solo" di un incesto: trascende ciò che l'essere umano prova nel momento in cui si trova davanti alla crudele verità e al crudel fato. L'incertezza. Le paure. Le false speranze. La realizzazione.
+Questa è stata la principale parola chiave che ha guidato lo sviluppo dei prototipi definitivi da utilizzare nello spettacolo dell'Edipo Re Tiranno di Sofocle. Un'opera che non tratta "solo" di un incesto: trascende ciò che l'essere umano prova nel momento in cui si trova davanti alla crudele verità e al crudel fato. L'incertezza. Le paure. Le false speranze. La realizzazione.
 
-Parliamo di più facce dello stesso dado (non si può parlare di medaglia, avendo più di due lati). E l'ombra, in sé per sé, svolge sempre il compito di celare e rivelare più visioni dello stesso fenomeno. Dalla cultura orientale a quella occidentale, dal nord scandinavo al Sud Africa, l'ombra incute timore, un senso di minoranza e sottomissione, che spesso non siamo neanche in grado di padroneggiare, di percepire nel concreto.
+Si parla di più facce dello stesso dado (non si può parlare di medaglia, avendo più di due lati). E l'ombra, in sé per sé, svolge sempre il compito di celare e rivelare più visioni dello stesso fenomeno. Dalla cultura orientale a quella occidentale, dal nord scandinavo al Sud Africa, l'ombra incute timore, un senso di minoranza e sottomissione, che spesso non siamo neanche in grado di padroneggiare, di percepire nel concreto.
 
 Da queste considerazioni, pertanto, il motivo per cui le ombre saranno mobili, trasformate, grandi e piccole, nitide ed opache. E da queste considerazioni, il motivo per cui è stato necessario utilizzarle per il 45% delle scene messe in atto. Dietro, in fondo al palcoscenico.
 
@@ -219,7 +219,6 @@ Durante i test è emersa inoltre la necessità imprescindibile di impiegare escl
 
 A questo equipaggiamento sono stati infine aggiunti due faretti a luce diffusa, impiegati in modo strategico per le scene di apertura: azionati al momento del sollevamento dello schermo, questi fari generavano volutamente un effetto visivo di sfocatura estrema, essenziale per impedire al pubblico di decifrare immediatamente la conformazione del retropalco e preservare così la magia scenica.
 
-
 ## Risultati
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem.
 
@@ -228,7 +227,6 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 # Live Session
 
 ## Foto
-
 ### Prove preliminari
 <img width="290" height="auto" src="https://urlz.li/4e3d6497" />
 <img width="290" height="auto" src="https://urlz.li/a6812812" />
@@ -264,12 +262,13 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 
 ## Commento e conclusioni
 
+
 -------
 
 ## Bibliografia
 * Levin, G. & Brain, T. (2021). _Code as Creative Medium: A Handbook for Computational Art and Design_. The MIT Press.
 * Reas, C. & Fry, B. (2020/2nd ed.). _Processing: A Programming Handbook for Visual Designers and Artists Hardcover_. The MIT Press.
-* ...
+* Sofocle, Edipo Re Tiranno.
 
 ## Sitografia
 * Moun - Teatro Gioco Vita (https://www.teatrogiocovita.it/ombre/)
