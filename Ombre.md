@@ -1,5 +1,6 @@
 # Verità Opaca
 
+
 ![Cover image](https://urlz.li/567b5e8e)
 
 <table>
