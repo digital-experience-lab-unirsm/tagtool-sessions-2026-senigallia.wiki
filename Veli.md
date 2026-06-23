@@ -78,6 +78,8 @@ I veli sono stati quindi progressivamente interpretati come superfici narrative 
 
 <img width="850" height="auto" alt="schizzi" src="https://github.com/user-attachments/assets/0521a07c-4ec6-4c82-8f11-51d604792694" />
 
+— _Bozzetti delle scene individuate per l'intervento progettuale_
+
 
 In parallelo alla ricerca formale e visiva, il gruppo ha lavorato all'individuazione dei momenti chiave in cui l'intervento avrebbe potuto risultare maggiormente significativo. Attraverso confronti continui con il docente e con il regista sono state analizzate le diverse scene dell'opera teatrale, fino ad identificare: il prologo, la scena 6 e la scena 8 (successivamente estesa anche alla scena 8 BIS) come i punti più adatti per sviluppare il concetto di svelamento.
 
@@ -86,6 +88,8 @@ Una volta definito il ruolo narrativo dell'intervento, la ricerca si è concentr
 ### Prototipazione 
 
 <img width="850" height="auto" alt="IMG_5619 copia" src="https://github.com/user-attachments/assets/96543f88-c91e-44b4-a09b-b26240991e6b" />
+
+— _Fase di cucitura delle "Trappole di luce", prototipazione_
 
 Lo sviluppo progettuale delle vele trae ispirazione dalle scenografie teatrali, in cui grandi teli bianchi e irregolari venivano impiegati per conferire profondità e carattere alla scena. Successivamente, è stato condotto uno studio approfondito sugli oggetti di scena utilizzati da attori e "movimentatori", con l'obiettivo di adattare l'elemento della vela al contesto specifico.
 
@@ -97,7 +101,11 @@ La scelta del rivestimento ha richiesto una ricerca approfondita sui materiali, 
 
 <img width="850" height="auto" alt="PHOTO-2026-05-25-18-39-00" src="https://github.com/user-attachments/assets/db805072-623e-4bac-a0bb-356a48f5b499" />
 
+— _Tipo di cucitura per le "Trappole di Luce", prototipazione_
+
 <img width="850" height="auto" alt="PHOTO-2026-05-26-19-53-07" src="https://github.com/user-attachments/assets/4909f62d-3a20-4bdf-8fc2-6a9f37d451f2" />
+
+— _Fase di cucitura delle "Trappole di luce", prototipazione_
 
 
 ### Sperimentazione del linguaggio grafico
