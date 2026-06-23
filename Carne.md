@@ -274,25 +274,69 @@ Disponendo di maggiore tempo e risorse, una seconda versione del sistema prevedr
 * Lacan, Jacques, Il Seminario. Libro IV. La relazione d'oggetto (1956-1957), Einaudi, Torino, 2007.
 
 ## Sitografia
-https://www.treccani.it/
+Treccani — Edipo re
+[https://www.treccani.it/enciclopedia/edipo-re/](https://www.treccani.it/enciclopedia/edipo-re/?utm_source=chatgpt.com)
 
-[https://www.omai.at/](https://www.omai.at/?utm_source=chatgpt.com)
-
+Tagtool
 [https://www.tagtool.org/](https://www.tagtool.org/?utm_source=chatgpt.com)
 
+OMAi — Tagtool
+[https://www.omai.at/tagtool](https://www.omai.at/tagtool?utm_source=chatgpt.com)
+
+Derivative — TouchDesigner
 [https://derivative.ca/](https://derivative.ca/?utm_source=chatgpt.com)
 
-[https://dotsimulate.com/](https://dotsimulate.com/?utm_source=chatgpt.com)
+Derivative — TouchDesigner User Guide
+[https://derivative.ca/UserGuide/TouchDesigner](https://derivative.ca/UserGuide/TouchDesigner?utm_source=chatgpt.com)
 
+DotSimulate — StreamDiffusionTD
+[https://dotsimulate.com/docs/streamdiffusiontd](https://dotsimulate.com/docs/streamdiffusiontd?utm_source=chatgpt.com)
+
+StreamDiffusion — GitHub
 [https://github.com/cumulo-autumn/streamdiffusion](https://github.com/cumulo-autumn/streamdiffusion?utm_source=chatgpt.com)
 
+StreamDiffusion-TD — GitHub
 [https://github.com/ammlyy/StreamDiffusion-TD](https://github.com/ammlyy/StreamDiffusion-TD?utm_source=chatgpt.com)
 
+Interactive & Immersive HQ — TouchDesigner Tutorials
 https://interactiveimmersive.io/
 
-https://www.moma.org/
+ChatGPT
+https://chatgpt.com/
 
-[https://mcescher.com/](https://mcescher.com/?utm_source=chatgpt.com)
+OpenAI
+https://openai.com/Treccani — Edipo re
+[https://www.treccani.it/enciclopedia/edipo-re/](https://www.treccani.it/enciclopedia/edipo-re/?utm_source=chatgpt.com)
+
+Tagtool
+[https://www.tagtool.org/](https://www.tagtool.org/?utm_source=chatgpt.com)
+
+OMAi — Tagtool
+[https://www.omai.at/tagtool](https://www.omai.at/tagtool?utm_source=chatgpt.com)
+
+Derivative — TouchDesigner
+[https://derivative.ca/](https://derivative.ca/?utm_source=chatgpt.com)
+
+Derivative — TouchDesigner User Guide
+[https://derivative.ca/UserGuide/TouchDesigner](https://derivative.ca/UserGuide/TouchDesigner?utm_source=chatgpt.com)
+
+DotSimulate — StreamDiffusionTD
+[https://dotsimulate.com/docs/streamdiffusiontd](https://dotsimulate.com/docs/streamdiffusiontd?utm_source=chatgpt.com)
+
+StreamDiffusion — GitHub
+[https://github.com/cumulo-autumn/streamdiffusion](https://github.com/cumulo-autumn/streamdiffusion?utm_source=chatgpt.com)
+
+StreamDiffusion-TD — GitHub
+[https://github.com/ammlyy/StreamDiffusion-TD](https://github.com/ammlyy/StreamDiffusion-TD?utm_source=chatgpt.com)
+
+Interactive & Immersive HQ — TouchDesigner Tutorials
+https://interactiveimmersive.io/
+
+ChatGPT
+https://chatgpt.com/
+
+OpenAI
+https://openai.com/
 
 -------
 
