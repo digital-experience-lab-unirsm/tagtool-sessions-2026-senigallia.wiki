@@ -60,10 +60,9 @@ Definita questa disposizione spaziale di massima, è iniziata la fase di ricerca
 * **Integrazione spaziale:** l'interazione tra le ombre stesse e le videoproiezioni, sfruttando lo spazio scenico liberato dallo schermo sollevato.
 
 ### Moodboard
-
-![alt](https://urlz.li/ce1503f1)
-
 Questa sezione illustra la ricerca visiva volta a definire l'identità e l'impronta stilistica delle ombre. L'obiettivo è stato trasformare l'ombra in uno strumento narrativo in grado di immergere totalmente lo spettatore nello spettacolo, utilizzandola per veicolare in modo preciso il mood e le sensazioni richieste da ogni singola scena.
+
+![alt](https://urlz.li/ce1503f1) <blockquote><em>Moodboard di riferimento realizzata in Figma</em></blockquote>
 
 Un passaggio cruciale di questa fase è stata la transizione dal concept teorico allo sviluppo pratico per la messa in scena. Si è proceduto ad analizzare la struttura dell'opera, valutando
 
@@ -76,7 +75,6 @@ Un passaggio cruciale di questa fase è stata la transizione dal concept teorico
 Questo processo ha richiesto una pianificazione rigorosa dello spazio di lavoro, costringendo il gruppo ad affrontare una notevole criticità progettuale: la necessità di calibrare e definire l'intero intervento alla cieca, senza aver mai potuto effettuare un sopralluogo preventivo all'interno del teatro.
 
 ### Casi Studio
-
 #### <em>Moun - Teatro Gioco Vita</em>
 "Ai genitori di Moun il loro paese, in preda alla follia della guerra, sembra ormai non offrire nessun futuro. Con un atto disperato decidono di abbandonare al mare l’unica figlia, nella speranza che, lontano dalla guerra, avrà una possibilità di salvezza. Moun attraversa l’oceano dentro una scatola di bambù e arriva “al di là” del mare, dove su una spiaggia un’altra coppia la trova, la porta in salvo e l’adotta. Moun cresce così in una famiglia che la ama, circondata da fratelli e sorelle.
 
@@ -148,9 +146,6 @@ Continuing with this work, I have developed a new augmented shadow device. The d
 ![alt](https://urlz.li/a60a25f5)
 
 ## Prototipazione
-<table>
-<tr>
-<td>
 Fase Esecutiva: Sviluppo Morfologico
 Definito il concept generale, la fase esecutiva si è concentrata sullo studio pratico e sulla realizzazione delle sagome. Il gruppo ha sviluppato diverse tipologie di forme, progettate per integrarsi organicamente all'interno delle scene.
 
@@ -160,13 +155,9 @@ Durante lo sviluppo, l'intero processo di design è stato rigorosamente vincolat
 * **Gestione del carico visivo:** Le strutture, e di conseguenza le ombre proiettate, sono state concepite per non risultare pesanti o visivamente invadenti. L'obiettivo primario era preservare la gerarchia e la leggibilità della scena, mantenendo il focus dello spettatore fisso sugli attori e sull'azione teatrale, evitando che il fondale si trasformasse in un elemento di distrazione.
 
 Nel pieno rispetto di questi parametri, la progettazione visiva si è articolata in tre macro-categorie principali:
-
 * **Macerie**: Sagome che si intersecano tra loro creando scheletri di strutture non lineari, visivamente riconducibili a dei ruderi in rovina.
 * **Forme composte e libere**: Geometrie spigolose e astratte, prive di un significato apparente, progettate per lasciare spazio alla libera interpretazione dello spettatore durante il momento della proiezione.
 * **Forme mutabili:** Strutture visive dinamiche, capaci di trasformarsi in scena. Questa categoria comprende elementi architettonici (come archi e scenari cittadini) che mutano svelando figure umanoidi, affiancati a sagome che evocano ambienti boschivi e naturalistici.
-</td>
-</tr>
-</table>
 
 <img width="430" height="auto" src="https://urlz.li/bc33a158" />
 <img width="430" height="auto" src="https://urlz.li/8f811e0e" />
@@ -184,28 +175,17 @@ Di conseguenza, le dimensioni finali degli elementi sono risultate eterogenee, c
 <img width="430" height="auto" src="https://urlz.li/1b4b1717" />
 
 ## Collaborazione tra gruppi: Integrazione dei Pattern
-<table>
-  <tr>
-    <td style="padding: 10px;">
-      <img src="https://urlz.li/ed398d82" width="9000">
-    </td>
-    <td style="padding: 10px;">
-      <p>La fase di sviluppo si è arricchita grazie a una collaborazione mirata con il gruppo di lavoro "Pattern". L'obiettivo iniziale prevedeva l'integrazione diretta dei motivi grafici sviluppati da questo team all'interno delle sagome principali.
+La fase di sviluppo si è arricchita grazie a una collaborazione mirata con il gruppo di lavoro "Pattern". L'obiettivo iniziale prevedeva l'integrazione diretta dei motivi grafici sviluppati da questo team all'interno delle sagome principali.
 
 Tuttavia, a fronte di specifici vincoli tecnici emersi in fase di test, l'approccio è stato ricalibrato verso la produzione di moduli fisici indipendenti, concepiti come vere e proprie mattonelle in cartonlegno. I pattern selezionati sono stati rielaborati e ottimizzati digitalmente per permetterne la lavorazione tramite taglio laser, tecnica necessaria per garantire un intaglio netto e preciso delle geometrie sul supporto rigido. L'impiego scenico di queste mattonelle ha trovato la sua massima espressione durante i momenti del coro: le strutture venivano manipolate e ruotate dinamicamente davanti alla sorgente luminosa per creare trame visive in movimento. In questo specifico frangente, il gruppo ha scelto di non nascondere l'interazione fisica, lasciando volutamente visibile l'ombra della mano dell'operatore in proiezione.
 
-Questo espediente visivo è stato adottato con un chiaro intento drammaturgico: svelare al pubblico la componente materica della performance e rivendicare la natura profondamente artigianale e manuale che ha caratterizzato l'intero lavoro scenografico.</p>
-    </td>
-  </tr>
-</table>
+<img width="430" height="auto" src="https://urlz.li/ed398d82" />
+
+Questo espediente visivo è stato adottato con un chiaro intento drammaturgico: svelare al pubblico la componente materica della performance e rivendicare la natura profondamente artigianale e manuale che ha caratterizzato l'intero lavoro scenografico.
 
 -------
 
 # Il progetto finale
-
-<table>
-<tr>
-<td>
 Analogico. ANALOGICO. A-NA-LO-GI-CO!!!
 
 Questa è stata la principale parola chiave che ha guidato lo sviluppo dei prototipi definitivi da utilizzare nello spettacolo dell'Edipo Re di Sofocle. Un'opera che non tratta "solo" di un incesto: trascende ciò che l'essere umano prova nel momento in cui si trova davanti alla crudele verità e al crudel fato. L'incertezza. Le paure. Le false speranze. La realizzazione.
@@ -213,9 +193,6 @@ Questa è stata la principale parola chiave che ha guidato lo sviluppo dei proto
 Parliamo di più facce dello stesso dado (non si può parlare di medaglia, avendo più di due lati). E l'ombra, in sé per sé, svolge sempre il compito di celare e rivelare più visioni dello stesso fenomeno. Dalla cultura orientale a quella occidentale, dal nord scandinavo al Sud Africa, l'ombra incute timore, un senso di minoranza e sottomissione, che spesso non siamo neanche in grado di padroneggiare, di percepire nel concreto.
 
 Da queste considerazioni, pertanto, il motivo per cui le ombre saranno mobili, trasformate, grandi e piccole, nitide ed opache. E da queste considerazioni, il motivo per cui è stato necessario utilizzarle per il 45% delle scene messe in atto. Dietro, in fondo al palcoscenico.
-</td>
-</tr>
-</table>
 
 ## Funzionalità
 #### Scene 2 e 3
