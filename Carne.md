@@ -12,7 +12,7 @@ Giulia Biscetti (@[giuliabiscetti](https://github.com/giuliabiscetti)), Caterina
 ### Icona dell'intervento
 ![Icon example](https://github.com/user-attachments/assets/ccf1422d-05b2-43e6-8d06-2638cf8397cb)
 
-### Immagine di copertina (narra il concept)
+### Immagine di copertina
 <img width="4680" height="auto" alt="DSCF0871" src="https://github.com/user-attachments/assets/99ddf13d-fec2-4102-9084-f458f88e60d2" />
 
 <blockquote><em>Edipo re Tiranno, Teatro di Senigallia "La Fenice"</em></blockquote>
