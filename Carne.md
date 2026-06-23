@@ -35,7 +35,7 @@ Questo processo di clusterizzazione è stato fondamentale: l'esito di questo pas
 
 <img width="24576" height="auto" alt="board cluster" src="https://github.com/user-attachments/assets/5dae9de3-db0f-4a72-a636-0ed163aee336" />
 
-<blockquote><em>board cluster collettiva</em></blockquote>
+<blockquote><em>Lotus Blossom collettivo</em></blockquote>
 
 #### Premessa e Percorso Concettuale
 Premessa: Edipo è un’identità costruita su strati falsi che, attraverso la rivelazione, si disgregano fino a riportarlo a una condizione umana primordiale.
