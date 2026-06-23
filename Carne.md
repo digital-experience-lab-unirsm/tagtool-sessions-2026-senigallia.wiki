@@ -275,24 +275,24 @@ Disponendo di maggiore tempo e risorse, una seconda versione del sistema prevedr
 
 ## Sitografia
 https://www.treccani.it/
-[https://www.omai.at/](https://www.omai.at/)
-[https://www.tagtool.org/](https://www.tagtool.org/)
-[https://derivative.ca/](https://derivative.ca/)
-[https://dotsimulate.com/](https://dotsimulate.com/)
-[https://github.com/cumulo-autumn/streamdiffusion](https://github.com/cumulo-autumn/streamdiffusionm)
-[https://github.com/ammlyy/StreamDiffusion-TD](https://github.com/ammlyy/StreamDiffusion-TD)
+
+[https://www.omai.at/](https://www.omai.at/?utm_source=chatgpt.com)
+
+[https://www.tagtool.org/](https://www.tagtool.org/?utm_source=chatgpt.com)
+
+[https://derivative.ca/](https://derivative.ca/?utm_source=chatgpt.com)
+
+[https://dotsimulate.com/](https://dotsimulate.com/?utm_source=chatgpt.com)
+
+[https://github.com/cumulo-autumn/streamdiffusion](https://github.com/cumulo-autumn/streamdiffusion?utm_source=chatgpt.com)
+
+[https://github.com/ammlyy/StreamDiffusion-TD](https://github.com/ammlyy/StreamDiffusion-TD?utm_source=chatgpt.com)
+
 https://interactiveimmersive.io/
-https://www.youtube.com/@dotsimulate
-https://www.youtube.com/@TouchDesigner
-https://www.youtube.com/@TheInteractiveImmersiveHQ
-https://www.youtube.com/@Tagtool
+
 https://www.moma.org/
-https://www.brooklynmuseum.org/
-https://www.nga.gov/
+
 [https://mcescher.com/](https://mcescher.com/?utm_source=chatgpt.com)
-https://academy.allaboutbirds.org/
-https://www.ncbi.nlm.nih.gov/
-https://histologyguide.com/
 
 -------
 
