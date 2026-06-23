@@ -3,15 +3,6 @@
 
 ![Cover image](https://urlz.li/567b5e8e)
 
-<div style="display: inline-block; vertical-align: top; width: 140px; margin-right: 12px;">
-  <img src="[URL_immagine](https://urlz.li/e31e7059)" width="140" style="display:block; border:0;">
-</div>
-<div style="display: inline-block; vertical-align: top; max-width: 60%;">
-  In occasione del 10° anniversario della collaborazione tra l'Università degli Studi della Repubblica di San Marino (Unirsm) e il Liceo Classico "G. Perticari" di Senigallia, la messa in scena dell'Edipo Re ha fatto da sfondo al lavoro del gruppo "Ombre", focalizzato sul superamento dell'uso statico e bidimensionale dello schermo di proiezione.
-
-L'idea cardine è stata quella di sollevare lo schermo bianco durante lo spettacolo. Questa azione coreografica della macchina scenica ha permesso al pubblico di vedere direttamente il dietro le quinte e il retropalco. Svelando i volumi nascosti e l'architettura nuda del teatro, il progetto ha trasformato lo spazio tecnico in un elemento drammaturgico attivo, animato dalle ombre create da installazioni artigianali e oggetti già presenti in scena.
-</div>
-
 <img src="[URL_immagine](https://urlz.li/e31e7059)" width="120" style="vertical-align: middle;"> In occasione del 10° anniversario della collaborazione tra l'Università degli Studi della Repubblica di San Marino (Unirsm) e il Liceo Classico "G. Perticari" di Senigallia, la messa in scena dell'Edipo Re ha fatto da sfondo al lavoro del gruppo "Ombre", focalizzato sul superamento dell'uso statico e bidimensionale dello schermo di proiezione.
 
 L'idea cardine è stata quella di sollevare lo schermo bianco durante lo spettacolo. Questa azione coreografica della macchina scenica ha permesso al pubblico di vedere direttamente il dietro le quinte e il retropalco. Svelando i volumi nascosti e l'architettura nuda del teatro, il progetto ha trasformato lo spazio tecnico in un elemento drammaturgico attivo, animato dalle ombre create da installazioni artigianali e oggetti già presenti in scena.
