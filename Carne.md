@@ -241,6 +241,6 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 
 ## Note
 1. Edipo re (in greco antico Οἰδίπoυς τύραννoς, Oidípūs týrannos) è una tragedia di Sofocle, considerata uno dei capolavori assoluti del teatro antico e modello insuperato del genere tragico.
-2. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo.
-3. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo.
-4. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo.
+2. Tagtool – Applicazione per la creazione di graffiti digitali e performance visive in tempo reale, sviluppata da OMAi.
+3. StreamDiffusion – Pipeline di diffusione in tempo reale per la generazione di immagini tramite intelligenza artificiale, ottimizzata per applicazioni interattive e live.
+4. William Blake (1757–1827) – Poeta, pittore e incisore inglese, figura centrale del Romanticismo britannico, noto per opere come Il matrimonio del Cielo e dell'Inferno e le raccolte poetiche Songs of Innocence e Songs of Experience.
