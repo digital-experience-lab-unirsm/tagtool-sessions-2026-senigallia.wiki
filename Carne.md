@@ -7,7 +7,7 @@ Il progetto documenta la traduzione visiva dell'ossessione nell'Edipo Re [1] tra
 `Ossessione`, `Morfologia Viscerale`, `Bio-Architettura`, `Decomposizione`, `Carne`
 
 ### Crediti
-Giulia Biscetti (@[giuliabiscetti](https://github.com/giuliabiscetti)), Caterina Minelli (@[caterinaminelli](https://github.com/caterinaminelli)), Giacomo Zanardi (@[nickname GitHub](#url)), Filippo Zoja (@[filippozoja](https://github.com/filippozoja))
+Giulia Biscetti (@[giuliabiscetti](https://github.com/giuliabiscetti)), Caterina Minelli (@[caterinaminelli](https://github.com/caterinaminelli)), Giacomo Zanardi (@[[GiacomoZanardi](https://github.com/GiacomoZanardi)), Filippo Zoja (@[filippozoja](https://github.com/filippozoja))
 
 ### Icona dell'intervento
 ![Icon example](https://github.com/user-attachments/assets/ccf1422d-05b2-43e6-8d06-2638cf8397cb)
