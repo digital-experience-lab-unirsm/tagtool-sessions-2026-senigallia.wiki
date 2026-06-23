@@ -140,12 +140,13 @@ Queste sessioni di micro-fotografia e sperimentazione dal vivo sono state fondam
 <img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 22-gif-manuale" src="https://github.com/user-attachments/assets/d4e75700-f62c-4345-a981-9b6dbaf6175a" />
 <img width="336" height="auto" alt="WhatsApp Video 2026-05-12 at 17 33 59-gif-manuale" src="https://github.com/user-attachments/assets/29bc7edf-1b04-4b9e-aeed-dcb5f6a9f30d" />
 
+<img width="270" height="480" alt="WhatsApp Video 2026-05-12 at 17 46 24-gif-manuale" src="https://github.com/user-attachments/assets/e5d7d6f3-24d5-4be5-9629-9fdaff22b63d" />
+
 <blockquote><em>prove con il microscopio</em></blockquote>
 
 
 Durante le prove reali con il microscopio, ci siamo resi conto che le immagini e le textures organiche ottenute direttamente dai materiali reali non funzionavano come speravamo nel contesto della performance teatrale. Essendo elementi vivi e ingranditi a livello macro, risultavano visivamente troppo caotici, instabili e movimentati. Questa eccessiva complessità visiva sullo schermo avrebbe finito per catalizzare l'attenzione, distogliendo e distraendo il pubblico dal lavoro degli attori e dalla recitazione sul palco. Per risolvere questo problema e riprendere il controllo della scena, abbiamo cercato una soluzione che potesse mantenere l'ispirazione biologica ma in una forma più controllata e stilizzata. Abbiamo quindi deciso di abbandonare il microscopio e di introdurre Tagtool. Questa scelta ha cambiato completamente il flusso di lavoro: invece di subire il movimento incontrollato della materia reale, Tagtool ci ha permesso di utilizzare il disegno live e il gesto grafico digitale sul touch screen per simulare linee e forme semplici in profondità. In questo modo, l'intervento dell'interfaccia digitale fa da filtro, traducendo le tematiche della carne, della muffa e delle piume in bio-architetture coerenti che accompagnano la narrazione senza mai sovrastare la presenza fisica degli attori.
 
-<img width="270" height="480" alt="WhatsApp Video 2026-05-12 at 17 46 24-gif-manuale" src="https://github.com/user-attachments/assets/e5d7d6f3-24d5-4be5-9629-9fdaff22b63d" />
 
 ### Sperimentazione tra Tagtool e Stream Diffusion
 L'introduzione di Tagtool ha aperto ufficialmente la fase di sviluppo tecnico del sistema interattivo. Abbiamo collegato l'output del disegno live a Stream Diffusion, un motore di intelligenza artificiale real-time operante all'interno di TouchDesigner.
@@ -164,8 +165,12 @@ Il terzo prototipo riguarda la scena 12, quando Edipo scopre definitivamente la 
 L’intero processo ha quindi permesso di testare Tagtool non solo come strumento di disegno live, ma come dispositivo performativo capace di trasformare il segno in materia scenica dinamica. L'obiettivo è stato quello di poter gestire e variare in live la scenografia. La prototipazione ha reso possibile definire una grammatica visiva fatta di accumulo, crescita, ripetizione, cancellazione e vuoto, collegando direttamente l’azione del performer alla progressiva trasformazione psicologica e narrativa di Edipo.
 
 https://vimeo.com/1203551798?share=copy&fl=sv&fe=ci
+
 https://vimeo.com/1203551883?share=copy&fl=sv&fe=ci
+
 https://vimeo.com/1203551917?share=copy&fl=sv&fe=ci
+
+<blockquote><em>prototipi</em></blockquote>
 
 
 <img width="268" height="auto" alt="WhatsApp Video 2026-06-22 at 16 39 43-gif-manuale" src="https://github.com/user-attachments/assets/a426f737-42cd-481d-8242-b54f21082fe6" />
