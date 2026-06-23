@@ -10,7 +10,7 @@
 Giulia Rutigliani (@[GiuliaRutigliani](https://github.com/GiuliaRutigliani)), Alessia Pace (@[alessiapace2002-hue](https://github.com/alessiapace2002-hue)), Federica Zonta (@[federicazonta](https://github.com/federicazonta)), Lorenzo Magrinelli (@[nickname GitHub](#url)),
 
 ### Icona dell'intervento
-<img width="200" height="200" alt="icona_veli" src="https://github.com/user-attachments/assets/f7b120af-db11-4929-b4b6-575a89da4691" />
+<img width="300" height="300" alt="icona_veli" src="https://github.com/user-attachments/assets/f7b120af-db11-4929-b4b6-575a89da4691" />
 
 
 
@@ -35,11 +35,11 @@ https://github.com/user-attachments/assets/2858ad2a-fc51-49cb-b347-866d22049d68
 
 Nel corso delle revisioni con il docente, l'attenzione si è progressivamente concentrata sul concetto di svelamento, riconosciuto come il nucleo concettuale più significativo dell'intera ricerca. Per approfondire questa direzione è stato realizzato un primo Lotus Blossom, che ha consentito di esplorare temi legati alla dimensione fisica dello spazio, alla presenza scenica, all'arte povera, al dietro le quinte, alla catarsi, al sipario e alla trasparenza. Successivamente è stato sviluppato un secondo Lotus Blossom a partire dalle riflessioni condivise con docente e attori - organizzato attorno ai temi di attori, mood, testo, suono, invisibile, tecnologia, spazio/scenografia e fisico/movimento.
 
-<img width="845" height="677" alt="Lotus Blossom 1 - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/eb1c0683-b434-47d0-b970-12a9f67c8d47" />
+<img width="845" height="auto" alt="Lotus Blossom 1 - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/eb1c0683-b434-47d0-b970-12a9f67c8d47" />
 
 — _Primo Lotus Blossom realizzato su Figma, fase divergente_
 
-<img width="845" height="676" alt="Lotus Blossom 2 - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/d51fba52-bece-49fe-a958-44b0cb6e451f" />
+<img width="845" height="auto" alt="Lotus Blossom 2 - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/d51fba52-bece-49fe-a958-44b0cb6e451f" />
 
 — _Secondo Lotus Blossom realizzato su Figma, fase divergente_
 
@@ -47,11 +47,11 @@ L'approfondimento condotto attraverso questi strumenti di progettazione ha fatto
 
 Parallelamente sono state sviluppate due moodboard di ricerca. La prima era finalizzata all'analisi di riferimenti scenografici esistenti e all'approfondimento del rapporto tra luce, corpo e spazio, con particolare attenzione al tema del drappeggio e ai contributi teorici dello scenografo Adolphe Appia. La seconda, costruita a partire da materiali raccolti collettivamente, ha permesso di individuare alcuni nuclei visivi ricorrenti, tra cui fili, reticoli, rapporto uomo-spazio, luce come architettura e dialogo tra luci e ombre.
 
-<img width="850" height="600" alt="Prima Moodboard fase divergente - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/1c8e4e90-8f0b-43e1-bc28-f7881b32de2e" />
+<img width="850" height="auto" alt="Prima Moodboard fase divergente - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/1c8e4e90-8f0b-43e1-bc28-f7881b32de2e" />
 
 — _Prima Moodboard realizzata su Figma, fase divergente_
 
-<img width="850" height="500" alt="Seconda Moodboard fase divergente - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/86255606-0bba-4f21-aa72-3145b86e226d" />
+<img width="850" height="auto" alt="Seconda Moodboard fase divergente - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/86255606-0bba-4f21-aa72-3145b86e226d" />
 
 — _Seconda Moodboard realizzata su Figma, fase divergente_
 
@@ -62,7 +62,7 @@ La fase convergente ha avuto l'obiettivo di tradurre gli esiti della ricerca pre
 
 La ricerca si è concentrata inizialmente sull'individuazione di riferimenti visivi utili alla definizione della componente fisica dell'intervento. Tra le principali fonti di ispirazione sono emerse le strutture delle reti da pesca indonesiane, caratterizzate da leggerezza e tensione spaziale, i ventagli impiegati nel teatro orientale e, soprattutto, le opere dell'artista Ernesto Neto. Le sue installazioni scultoree, capaci di occupare lo spazio attraverso membrane tessili sospese e autoportanti, hanno rappresentato un riferimento significativo per immaginare una struttura scenica leggera e al tempo stesso capace di definire uno spazio narrativo.
 
-<img width="850" height="400" alt="Moodboard riferimenti visivi citati - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/956254b2-40dc-4d80-8cc3-6a957929946c" />
+<img width="850" height="auto" alt="Moodboard riferimenti visivi citati - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/956254b2-40dc-4d80-8cc3-6a957929946c" />
 
 — _Moodboard realizzata su Figma, riferimenti visivi citati_
 
@@ -70,13 +70,13 @@ Parallelamente è stata esplorata la possibilità di introdurre una componente d
 
 Per approfondire questa direzione sono state realizzate diverse moodboard dedicate allo studio delle proiezioni e dei possibili effetti visivi. La ricerca ha riguardato sia l'utilizzo della luce come elemento espressivo autonomo sia l'impiego di contenuti grafici e visuali in grado di amplificare la componente emotiva della narrazione. Attraverso queste esplorazioni è emersa con maggiore chiarezza l'idea dei veli come “trappole di luce”: strutture capaci non solo di catturare e modellare la luce nello spazio scenico, ma anche di rendere visibili emozioni, tensioni e stati interiori altrimenti invisibili.
 
-<img width="850" height="500" alt="Moodboard materiali e forme vele - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/461db13e-47cc-493e-9382-1bed24d613ed" />
+<img width="850" height="auto" alt="Moodboard materiali e forme vele - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/461db13e-47cc-493e-9382-1bed24d613ed" />
 
 — _Moodboard realizzata su Figma, riferimenti visivi per materiali e forme delle vele_
 
 I veli sono stati quindi progressivamente interpretati come superfici narrative in grado di accompagnare il percorso dei personaggi, costruendo attesa e favorendo un processo di svelamento graduale. La luce e gli elementi grafici non venivano concepiti come semplici effetti scenici, ma come strumenti per dare forma visiva a dimensioni emotive e simboliche presenti nel testo.
 
-<img width="850" height="500" alt="schizzi" src="https://github.com/user-attachments/assets/0521a07c-4ec6-4c82-8f11-51d604792694" />
+<img width="850" height="auto" alt="schizzi" src="https://github.com/user-attachments/assets/0521a07c-4ec6-4c82-8f11-51d604792694" />
 
 
 In parallelo alla ricerca formale e visiva, il gruppo ha lavorato all'individuazione dei momenti chiave in cui l'intervento avrebbe potuto risultare maggiormente significativo. Attraverso confronti continui con il docente e con il regista sono state analizzate le diverse scene dell'opera teatrale, fino ad identificare: il prologo, la scena 6 e la scena 8 (successivamente estesa anche alla scena 8 BIS) come i punti più adatti per sviluppare il concetto di svelamento.
@@ -85,7 +85,7 @@ Una volta definito il ruolo narrativo dell'intervento, la ricerca si è concentr
 
 ### Prototipazione 
 
-<img width="850" height="600" alt="IMG_5619 copia" src="https://github.com/user-attachments/assets/96543f88-c91e-44b4-a09b-b26240991e6b" />
+<img width="850" height="auto" alt="IMG_5619 copia" src="https://github.com/user-attachments/assets/96543f88-c91e-44b4-a09b-b26240991e6b" />
 
 Lo sviluppo progettuale delle vele trae ispirazione dalle scenografie teatrali, in cui grandi teli bianchi e irregolari venivano impiegati per conferire profondità e carattere alla scena. Successivamente, è stato condotto uno studio approfondito sugli oggetti di scena utilizzati da attori e "movimentatori", con l'obiettivo di adattare l'elemento della vela al contesto specifico.
 
@@ -95,9 +95,9 @@ L'uso delle vele è stato concepito sia in funzione riflettente sia come "trappo
 
 La scelta del rivestimento ha richiesto una ricerca approfondita sui materiali, mirata a individuare un tessuto che riflettesse la luce, fosse elastico e, al contempo, permettesse una retroproiezione ottimale senza arrecare disturbo visivo agli spettatori. La scelta è ricaduta sulla Lycra, materiale che soddisfa pienamente tutti i requisiti tecnici. Il tessuto è stato infine ancorato al filo di ferro attraverso una cucitura continua, con punti distanziati di circa 0,5 cm l'uno dall'altro.
 
-<img width="850" height="600" alt="PHOTO-2026-05-25-18-39-00" src="https://github.com/user-attachments/assets/db805072-623e-4bac-a0bb-356a48f5b499" />
+<img width="850" height="auto" alt="PHOTO-2026-05-25-18-39-00" src="https://github.com/user-attachments/assets/db805072-623e-4bac-a0bb-356a48f5b499" />
 
-<img width="850" height="600" alt="PHOTO-2026-05-26-19-53-07" src="https://github.com/user-attachments/assets/4909f62d-3a20-4bdf-8fc2-6a9f37d451f2" />
+<img width="850" height="auto" alt="PHOTO-2026-05-26-19-53-07" src="https://github.com/user-attachments/assets/4909f62d-3a20-4bdf-8fc2-6a9f37d451f2" />
 
 
 ### Sperimentazione del linguaggio grafico
@@ -105,13 +105,13 @@ Di pari passo allo sviluppo delle "trappole di luce", il gruppo ha avviato una r
 
 La ricerca è stata avviata attraverso la costruzione di una moodboard visiva dedicata all'analisi del segno grafico e delle sue potenzialità espressive. Tra i principali riferimenti raccolti figuravano elementi della grafica tradizionale africana, caratterizzata dall'utilizzo di linee, curve e simboli essenziali, spesso costruiti attraverso forti contrasti tra fondo e segno. Si approfondiva inoltre il tema dell'espressività della linea, analizzando come differenti tipologie di segni possano evocare sensazioni, emozioni e significati diversi.
 
-<img width="850" height="400" alt="Moodboard segni grafici parte 1 - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/0de57109-2a71-48d5-801c-4dbe0b4bafd4" />
+<img width="850" height="auto" alt="Moodboard segni grafici parte 1 - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/0de57109-2a71-48d5-801c-4dbe0b4bafd4" />
 
 — _Moodboard realizzata su Figma, ricerca segni e simboli grafici prima parte_
 
 Questo percorso ha portato all'individuazione di alcuni riferimenti artistici fondamentali per lo sviluppo del progetto. In particolare, le ricerche di Jackson Pollock, Osvaldo Cavandoli e soprattutto Wassily Kandinsky hanno contribuito alla definizione delle prime sperimentazioni. Il testo teorico Punto, linea, superficie di Kandinsky si è rivelato particolarmente significativo, poiché interpreta il segno grafico come un elemento dotato di una propria forza espressiva e narrativa. Questa prospettiva ha offerto una base teorica utile per associare specifiche qualità visive a stati emotivi e caratteristiche dei personaggi.
 
-<img width="850" height="650" alt="Moodboard segni grafici parte 2 - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/4cb54359-b8f6-4255-9819-abee8d2349c6" />
+<img width="850" height="auto" alt="Moodboard segni grafici parte 2 - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/4cb54359-b8f6-4255-9819-abee8d2349c6" />
 
 — _Moodboard realizzata su Figma, ricerca segni e simboli grafici seconda parte_
 
@@ -182,7 +182,7 @@ Link al video su Vimeo: https://vimeo.com/1202412910
 
 Nella scena 6 sono stati utilizzati linguaggi grafici distinti per ciascuna vela, derivati dalle precedenti sperimentazioni: linee verticali ravvicinate per Creonte, segni a raggiera organizzati in anelli concentrici per Edipo e movimenti circolari per Giocasta.
 
-<img width="1200" height="600" alt="Screenshot 2026-06-18 alle 11 10 47" src="https://github.com/user-attachments/assets/31104336-6ed2-45e4-8131-502b067bc64c" />
+<img width="1200" height="auto" alt="Screenshot 2026-06-18 alle 11 10 47" src="https://github.com/user-attachments/assets/31104336-6ed2-45e4-8131-502b067bc64c" />
 
 Link al video su Vimeo: https://vimeo.com/1202412962
 
@@ -190,7 +190,7 @@ Link al video su Vimeo: https://vimeo.com/1202412962
 
 Nella scena 8, invece, il disegno si è concentrato sulla ripetizione ossessiva del motivo dell'occhio - simbolo della rivelazione e dello svelamento dell'identità del protagonista. La vicinanza delle tre “trappole di luce” ha inoltre permesso di costruire una composizione unitaria, all'interno della quale un'animazione circolare tremolante evocava la forma di una pupilla. L'effetto ricercato era quello di un grande occhio collettivo che osserva la scena e accompagna il momento culminante della presa di coscienza di Edipo. 
 
-<img width="1200" height="600" alt="Screenshot 2026-06-18 alle 11 11 57" src="https://github.com/user-attachments/assets/4c0c5090-a267-4670-9dbd-ddff569fbb69" />
+<img width="1200" height="auto" alt="Screenshot 2026-06-18 alle 11 11 57" src="https://github.com/user-attachments/assets/4c0c5090-a267-4670-9dbd-ddff569fbb69" />
 
 Link al video su Vimeo: https://vimeo.com/1202412977
 
@@ -198,7 +198,7 @@ Link al video su Vimeo: https://vimeo.com/1202412977
 
 Oltre alle scene direttamente progettate dal gruppo, la componente digitale è stata messa a disposizione dell'intera produzione - contribuendo alla realizzazione degli interventi di live-drawing presenti anche nelle scene 3, 7, 9, 10 e 13.
 
-<img width="1200" height="600" alt="Screenshot 2026-06-18 alle 11 13 10" src="https://github.com/user-attachments/assets/9e903288-1fbe-4129-bbac-0f59f6cf0654" />
+<img width="1200" height="auto" alt="Screenshot 2026-06-18 alle 11 13 10" src="https://github.com/user-attachments/assets/9e903288-1fbe-4129-bbac-0f59f6cf0654" />
 
 Link al video su Vimeo: https://vimeo.com/1202412989
 
