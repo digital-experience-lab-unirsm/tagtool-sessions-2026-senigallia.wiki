@@ -15,7 +15,7 @@ Giulia Biscetti (@[giuliabiscetti](https://github.com/giuliabiscetti)), Caterina
 ### Immagine di copertina (narra il concept)
 <img width="4680" height="auto" alt="DSCF0871" src="https://github.com/user-attachments/assets/99ddf13d-fec2-4102-9084-f458f88e60d2" />
 
-<blockquote><em>Edipo re, Teatro di Senigallia "La Fenice</em></blockquote>
+<blockquote><em>Edipo re, Teatro di Senigallia "La Fenice"</em></blockquote>
 
 -------
 
@@ -98,7 +98,9 @@ L'idea di base per legare insieme questi tre elementi è stata fin da subito l'u
 
 <blockquote><em>individuazioni tematiche all'interno del nostro nucleo</em></blockquote>
 
-Dopo aver verticalizzato la ricerca su questi tre elementi specifici, siamo ritornati sulla nostra timeline comune per tradurre l'analisi teorica in una struttura scenica concreta. Abbiamo così posizionato le tre tematiche all'interno delle scene in cui il loro significato simbolico e visivo risultava più coerente con l'andamento del dramma:
+Oltre al surrealismo di Dalí, un altro punto di riferimento fondamentale per la costruzione dell'immaginario visivo dello spettacolo è stato William Blake. Se dal pittore spagnolo abbiamo ereditato il metodo paranoico-critico e la scomposizione del dettaglio, l'opera di Blake ci ha offerto una chiave di lettura potente per rappresentare la caduta spirituale e psicologica di Edipo. Nelle sue incisioni e nei suoi dipinti, Blake traduce la carne e i corpi umani non in senso meramente anatomico, ma come involucri attraversati da forze monumentali, divine e al contempo mostruose. Ci ha affascinato in particolare il modo in cui l'artista rappresenta la tensione muscolare, le torsioni anatomiche e la vulnerabilità dei corpi nudi di fronte al destino. Questo connubio tra il corpo organico e la dimensione mitica ci ha permesso di arricchire il tema della carne, elevandolo da semplice elemento biologico a simbolo universale della fragilità dell'uomo comune quando viene privato della sua maschera di potere.
+
+Dopo aver verticalizzato la ricerca sui tre elementi specifici (carne, muffa e piume), siamo ritornati sulla nostra timeline comune per tradurre l'analisi teorica in una struttura scenica concreta. Abbiamo così posizionato le tre tematiche all'interno delle scene in cui il loro significato simbolico e visivo risultava più coerente con l'andamento del dramma:
 
 Scena 1 (Il Lato Animale): Inserimento della texture macro delle piume e delle ali in concomitanza con l'apertura dello spettacolo, introducendo fin da subito il legame latente con la Sfinge e l'istinto animale che abita lo spazio.
 
