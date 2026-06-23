@@ -152,7 +152,7 @@ Durante le prove reali con il microscopio, ci siamo resi conto che le immagini e
 L'introduzione di Tagtool ha aperto ufficialmente la fase di sviluppo tecnico del sistema interattivo. Abbiamo collegato l'output del disegno live a Stream Diffusion, un motore di intelligenza artificiale real-time operante all'interno di TouchDesigner.
 
 In questo modo, il gesto grafico digitale eseguito sul touch screen ha smesso di essere un semplice tratto bidimensionale ed è diventato il canale di input, l'impalcatura strutturale, per la generazione guidata dell'IA. 
-L’obiettivo non era soltanto produrre immagini decorative, ma verificare come il gesto manuale potesse attivare e trasformare texture visive coerenti con l’evoluzione narrativa di Edipo Re: dalla presenza enigmatica della Sfinge alla contaminazione progressiva, fino alla rivelazione e alla disgregazione finale dell’identità di Edipo.
+L’obiettivo non era soltanto produrre immagini decorative, ma verificare come il gesto manuale potesse attivare e trasformare texture visive coerenti con l’evoluzione narrativa di Edipo Re Tiranno: dalla presenza enigmatica della Sfinge alla contaminazione progressiva, fino alla rivelazione e alla disgregazione finale dell’identità di Edipo.
 
 Sono stati esplorati diversi segni, pattern e prompt, osservando la relazione tra qualità del tratto, densità del disegno, movimento e immagini generate. In particolare, sono stati selezionati tre immaginari principali: piume, muffe e carne. Le immagini di riferimento sono state sviluppate attraverso prompt dedicati, orientati rispettivamente alla formazione di piume realistiche in movimento, alla crescita microscopica di muffe giallo-ocra e a una materia organica composta da muscoli e tendini.
 
@@ -186,7 +186,7 @@ https://vimeo.com/1203551917?share=copy&fl=sv&fe=ci
 ## Il progetto finale Anatomia di un Re: tagtool-sessions-2026-senigallia
 
 ### Intro
-Il progetto finale Anatomia di un Re nasce come dispositivo performativo per accompagnare visivamente alcuni momenti chiave dell’Edipo Re, traducendo la caduta progressiva del protagonista in una materia scenica viva, instabile e organica. Dopo la fase di ricerca, prototipazione e sperimentazione con materiali reali, il progetto ha trovato la sua forma definitiva nell’incontro tra disegno live, generazione AI in tempo reale e proiezione teatrale.
+Il progetto finale Anatomia di un Re nasce come dispositivo performativo per accompagnare visivamente alcuni momenti chiave dell’Edipo Re Tiranno, traducendo la caduta progressiva del protagonista in una materia scenica viva, instabile e organica. Dopo la fase di ricerca, prototipazione e sperimentazione con materiali reali, il progetto ha trovato la sua forma definitiva nell’incontro tra disegno live, generazione AI in tempo reale e proiezione teatrale.
 
 L’obiettivo non era costruire una scenografia digitale autonoma o puramente decorativa, ma creare un sistema visivo capace di reagire alla narrazione e di inserirsi nello spazio scenico come una presenza latente. Le immagini generate non rappresentano letteralmente Edipo, ma rendono visibile ciò che accade sotto la superficie del personaggio: l’istinto animale, la contaminazione del dubbio, la decomposizione dell’identità e infine il ritorno alla carne.
 
