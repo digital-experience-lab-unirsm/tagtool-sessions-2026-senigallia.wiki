@@ -216,7 +216,7 @@ La tecnologia è stata quindi pensata non come semplice effetto spettacolare, ma
 
 <img width="1840" height="auto" alt="patch_filippo" src="https://github.com/user-attachments/assets/bae1175a-6880-4ac4-b312-29c1dfb77649" />
 
-<blockquote><em>patch di touchdesigner</em></blockquote>
+<blockquote><em>Patch di TouchDesigner</em></blockquote>
 
 
 ### Risultati
