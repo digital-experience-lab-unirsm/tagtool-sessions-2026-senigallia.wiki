@@ -7,7 +7,7 @@
 `Svelamento`, `Tensione`, `Dinamismo`, `Frattura`
 
 ### Crediti
-Giulia Rutigliani (@[GiuliaRutigliani](https://github.com/GiuliaRutigliani)), Alessia Pace (@[alessiapace2002-hue](https://github.com/alessiapace2002-hue)), Federica Zonta (@[federicazonta](https://github.com/federicazonta)), Lorenzo Magrinelli (@[nickname GitHub](#url)),
+Giulia Rutigliani (@[GiuliaRutigliani](https://github.com/GiuliaRutigliani)), Alessia Pace (@[alessiapace2002-hue](https://github.com/alessiapace2002-hue)), Federica Zonta (@[federicazonta](https://github.com/federicazonta)), Lorenzo Magrinelli (@[nickname GitHub](#url))
 
 ### Icona dell'intervento
 <img width="300" height="300" alt="icona_veli" src="https://github.com/user-attachments/assets/f7b120af-db11-4929-b4b6-575a89da4691" />
@@ -165,7 +165,7 @@ Il risultato è una scenografia mutevole e irripetibile, capace di evolversi dur
 
 ### Tecnologia
 COMPONENTE FISICA:
-La scenografia è composta da tre trappole di luce di differenti dimensioni, realizzate attraverso una struttura perimetrale in filo diferro modellato a mano e rivestita da una superficie in tessuto elastico. La scelta di questi materiali nasce dall'esigenza di ottenere elementi estremamente leggeri, facilmente movimentabili dai performer e allo stesso tempo adatti a ricevere le proiezioni luminose.
+La scenografia è composta da tre trappole di luce di differenti dimensioni, realizzate attraverso una struttura perimetrale in filo di ferro modellato a mano e rivestita da una superficie in tessuto elastico. La scelta di questi materiali nasce dall'esigenza di ottenere elementi estremamente leggeri, facilmente movimentabili dai performer e allo stesso tempo adatti a ricevere le proiezioni luminose.
 
 Le forme organiche e irregolari delle trappole di luce richiamano membrane sospese o frammenti in continua trasformazione. A differenza di uno schermo tradizionale, le loro superfici non sono rigide né perfettamente piane, ma presentano curvature e tensioni differenti che modificano costantemente il comportamento della luce e delle immagini proiettate.
 
