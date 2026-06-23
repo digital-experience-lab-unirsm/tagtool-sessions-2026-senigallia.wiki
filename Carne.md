@@ -140,7 +140,10 @@ Queste sessioni di micro-fotografia e sperimentazione dal vivo sono state fondam
 <img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 22-gif-manuale" src="https://github.com/user-attachments/assets/d4e75700-f62c-4345-a981-9b6dbaf6175a" />
 <img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 33 59-gif-manuale" src="https://github.com/user-attachments/assets/29bc7edf-1b04-4b9e-aeed-dcb5f6a9f30d" />
 <br>
-<img width="270" height="auto" alt="WhatsApp Video 2026-05-12 at 17 46 24-gif-manuale" src="https://github.com/user-attachments/assets/e5d7d6f3-24d5-4be5-9629-9fdaff22b63d" />
+<br>
+
+
+<img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 46 24-gif-manuale" src="https://github.com/user-attachments/assets/e5d7d6f3-24d5-4be5-9629-9fdaff22b63d" />
 
 <blockquote><em>prove con il microscopio</em></blockquote>
 
