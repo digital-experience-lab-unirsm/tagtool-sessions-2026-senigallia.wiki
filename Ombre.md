@@ -279,3 +279,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 * Augmented Shadow: Inside (https://joonmoon.net/Inside)
 * Park Soo Keun: The Light Village - Joon Moon (https://joonmoon.net/The-Light-Village)
 * Hello, Shadow! - Joon Moon (https://joonmoon.net/Hello-Shadow)
+
+## Note
+* 1 Figma: software web based volto alla progettazione di interfacce principalmente web desktop, e non solo, che offre inoltre una funzione di lavagna condivisa per organizzare idee e fare brainstorming.
+* 2 Brainstorming: organizzazione delle suggestioni ricevute da un tema preso in esame volto a definire una prima stesura di quello che può essere il "piano d'azione" iniziale di un progetto.
