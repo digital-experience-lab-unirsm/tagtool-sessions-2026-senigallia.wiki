@@ -83,7 +83,7 @@ Arriva però il giorno in cui le sono rivelate le sue vere origini e Moun si tro
 <img width="290" height="auto" src="https://urlz.li/8018613b" />
 <img width="290" height="auto" src="https://urlz.li/afcc168d" />
 
-#### <em>Piccolo Asmodeo - Teatro Gioco Vita</em>
+#### <em><u>Piccolo Asmodeo - Teatro Gioco Vita</u></em>
 "Sotto sotto, nelle viscere della terra, dove la luce del sole non arriva mai e dove i merli non cantano sugli alberi, abita Piccolo Asmodeo. Asmodeo è buono, troppo buono per poter vivere tranquillamente nel mondo dei Fuochi e dei Sospiri. Essere cattivo proprio non gli riesce e nemmeno gli interessa e questo, per la sua famiglia, è un grande problema.
 
 Per riparare a questo Asmodeo viene sottoposto ad una vera prova e mandato nel mondo della Luce e della Terra. Ignaro dell’uomo e delle sue abitudini, assolutamente inconsapevole di quello che lo aspetta, da quel momento Asmodeo si trova coinvolto in una girandola d’incontri di ogni tipo. Piccolo Asmodeo è una favola sul bene e sul male di Ulf Stark, uno dei più affermati scrittori contemporanei per ragazzi.
@@ -93,7 +93,7 @@ Con sottile ironia ma anche con delicata poesia, con momenti di sana comicità m
 <img width="290" height="auto" src="https://urlz.li/7394d4e8" />
 <img width="290" height="auto" src="https://urlz.li/61b90948" />
 
-#### <em>Circoluna - Teatro Gioco Vita</em>
+#### <em><u>Circoluna - Teatro Gioco Vita</u></em>
 "Benvenuti a CIRCOLUNA!! …l’unico, il solo, l’autentico circo d’ombre al mondo. Un circo dove tutti gli artisti sono ombre e fanno magie! acrobazie! trasformazioni!
 
 Circoluna è uno spettacolo d’ombre e di luci che parla dell’ombra e della luce utilizzando un linguaggio ironico e leggero, basato sul piacere della sorpresa, dell’incantamento e della meraviglia. A condurre i bambini sono Lucetta, la rappresentatrice, e Achille, il domatore d’ombre, le sole presenze in carne ed ossa in questo magico mondo circense: sono loro a tradurre lo strano linguaggio degli “ombraristi” in espressioni verbali giocose e irriverenti, sono loro a dipanare i fili di una storia, allo stesso tempo semplice e drammatica, che intrecciandosi con il normale svolgersi dei numeri del circo tiene il piccolo spettatore in suspense fino alla fine.
@@ -104,7 +104,7 @@ Circoluna è infatti anche un’avventura straordinaria: qualcosa di “terribil
 <img width="290" height="auto" src="https://urlz.li/1de728df" />
 <img width="290" height="auto" src="https://urlz.li/ea96385b" />
 
-#### <em>Augmented Shadow: Chasing Stars in Shadow - Joon Moon</em>
+#### <em><u>Augmented Shadow: Chasing Stars in Shadow - Joon Moon</u></em>
 "“Chasing Stars in Shadow” is a story about shadow kids who come and go between 2D and 3D. In conjunction with the story, Augmented Shadow technique creates an optical illusion, making the flat shadows appear three-dimensional to the viewer. This original illusion is used in a unique way of storytelling.
 
 The viewer’s light moves the shades and shadows of an entire room, within the immersive environment made by the walls filled with virtual image projections. It’s an interactive narrative in which the story progresses to next stages when the viewer finds and approaches the shadows who call him here and there. The total viewing time is about 14 minutes. The story was written so that all interfaces such as the viewer's light, the shadows, the optical illusion, and the immersive environment could be incorporated into the narrative. It intended the viewer to be engaged completely in the narrative.
@@ -115,7 +115,7 @@ The room was installed without any openings not only for surround projection, bu
 <img width="290" height="auto" src="https://urlz.li/a022ff5e" />
 <img width="290" height="auto" src="https://urlz.li/8c29a954" />
 
-#### <em>Augmented Shadow: Inside - Joon Moon</em>
+#### <em><u>Augmented Shadow: Inside - Joon Moon</u></em>
 "“Inside” is an immersive art installation that projects shadows on a stage with a floor of 10 X 10 M and walls of 6 M high. The scale of shadows is 1:1 and the audience can enter the shadows, which is the first trial among the series. Objects such as doors, windows, walls, and chairs are on the stage. Their shadows display a virtual scene that connects with the real scene through the doors and windows. The audience participates in a story by lighting and revealing the world that the two scenes are constructing.
 
 This story shows shadow people coming and going between the virtual scene and the real world. The audience meets and interacts with them when they appear in the real world. Their actual bodies are not visible but only can be observed with black shadows. However their reality, a full colored world can be observed when the audience looks out the windows from the center of the stage. The audience observes them from the real world, but they also observe the audience from their reality. At the same time, the other members of the audience observe the stage from outside. Thus, the audience finds themselves an active part of the story.
@@ -126,14 +126,14 @@ This story shows shadow people coming and going between the virtual scene and th
 <img width="290" height="auto" src="https://urlz.li/05ac0c1b" />
 <img width="290" height="auto" src="https://urlz.li/42968452" />
 
-#### <em>Park Soo Keun, The Light Village - Joon Moon</em>
+#### <em><u>Park Soo Keun, The Light Village - Joon Moon</u></em>
 
 <img height="auto" src="https://urlz.li/c59725fe" />
 
 <img width="290" height="auto" src="https://urlz.li/9d5734e9" />
 <img width="290" height="auto" src="https://urlz.li/d24e3371" />
 
-#### <em>Hello, Shadow! - Joon Moon</em>
+#### <em><u>Hello, Shadow! - Joon Moon</u></em>
 "In my previous work "Augmented Shadow", I implemented a kind of augmented reality mixed with a shadow. The result was successful and I was able to discover new visual language and interaction rules. I made the users move the angle of a lighting device to observe the change of shadow shapes. The users had intellectual fun due to the unexpected shape of shadows in which virtual reality was embedded. I discovered that when the AR is combined with the characteristics of a shadow located at the boundary between imagination and reality, the users feel unique poetic emotions.
 
 Continuing with this work, I have developed a new augmented shadow device. The device is capable of performing augmented reality that is more sophisticated, and larger in scale, containing wider range of content. Because of the many possibilities, I am likely to develop this device and make various art works from now on. “Hello, Shadow !” is the first trial. With these expectations, the theme of the work is an encounter with the shadow world. I intended the users to make eye contact with the virtual human of the shadow world. Particularly, in order to observe the shadows properly, the users have to find the proper position of the lighting device. In the process, the users find fun from exploring the hidden features between the multiple layers of the shadow. Such an interaction rule is a new attempt".
