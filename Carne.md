@@ -1,7 +1,7 @@
 ## Anatomia di un Re
 
 ### Abstract
-Il progetto documenta la traduzione visiva dell'ossessione nell'Edipo Re [1] tramite disegno live [2] e AI real-time [3]. Edipo, inteso come istinto e carne, diventa un cancro visivo che infetta la timeline quando la ragione cede. Il gesto grafico simula in profondità piume, muffe e tessuti viscerali, trasformandoli in bio-architetture opprimenti: un processo performativo che demistifica il re, svelando che siamo tutti solo carne.
+Il progetto documenta la traduzione visiva dell'ossessione nell'Edipo Re Tiranno [1] tramite disegno live [2] e AI real-time [3]. Edipo, inteso come istinto e carne, diventa un cancro visivo che infetta la timeline quando la ragione cede. Il gesto grafico simula in profondità piume, muffe e tessuti viscerali, trasformandoli in bio-architetture opprimenti: un processo performativo che demistifica il re, svelando che siamo tutti solo carne.
 
 ### Parole chiave
 `Ossessione`, `Morfologia Viscerale`, `Bio-Architettura`, `Decomposizione`, `Carne`
@@ -15,20 +15,20 @@ Giulia Biscetti (@[giuliabiscetti](https://github.com/giuliabiscetti)), Caterina
 ### Immagine di copertina (narra il concept)
 <img width="4680" height="auto" alt="DSCF0871" src="https://github.com/user-attachments/assets/99ddf13d-fec2-4102-9084-f458f88e60d2" />
 
-<blockquote><em>Edipo re, Teatro di Senigallia "La Fenice"</em></blockquote>
+<blockquote><em>Edipo re Tiranno, Teatro di Senigallia "La Fenice"</em></blockquote>
 
 -------
 
 ### Concept design
 
 #### Prime lavorazioni e proposte (fase divergente)
-Subito dopo la lettura approfondita della stesura dell'Edipo Re, il primo passo concreto del gruppo è stato quello di mappare l'andamento del dramma attraverso la creazione di una timeline collettiva. Questa operazione è servita a stabilire una struttura solida di riferimento, unendo la progressione narrativa della storia ai vincoli dello spazio scenico. All'interno di questa timeline abbiamo inserito e coordinato tutti gli elementi chiave necessari allo sviluppo dello spettacolo. La stesura di questa timeline iniziale è stata indispensabile: ha permesso a ciascuno di noi di avere una visione d'insieme chiara e condivisa dello spettacolo. Solo dopo aver definito questa griglia strutturale, ognuno di noi ha potuto iniziare a portare e sviluppare le macro-tematiche da ripetere nelle varie scene, aprendo la strada alla successiva fase di brainstorming e alla creazione del board dei cluster.
+Subito dopo la lettura approfondita della stesura dell'Edipo Re Tiranno, il primo passo concreto del gruppo è stato quello di mappare l'andamento del dramma attraverso la creazione di una timeline collettiva. Questa operazione è servita a stabilire una struttura solida di riferimento, unendo la progressione narrativa della storia ai vincoli dello spazio scenico. All'interno di questa timeline abbiamo inserito e coordinato tutti gli elementi chiave necessari allo sviluppo dello spettacolo. La stesura di questa timeline iniziale è stata indispensabile: ha permesso a ciascuno di noi di avere una visione d'insieme chiara e condivisa dello spettacolo. Solo dopo aver definito questa griglia strutturale, ognuno di noi ha potuto iniziare a portare e sviluppare le macro-tematiche da ripetere nelle varie scene, aprendo la strada alla successiva fase di brainstorming e alla creazione del board dei cluster.
 
 <img width="24576" height="auto" alt="timeline" src="https://github.com/user-attachments/assets/6d1f9bb7-67a0-4884-9408-692949263beb" />
 
 <blockquote><em>prima timeline collettiva</em></blockquote>
 
-In seguito alla lettura approfondita della stesura dell’Edipo Re, il gruppo ha avviato una fase di ricerca e brainstorming divergente per esplorare le macro-tematiche e le loro possibili traduzioni spaziali. Il lavoro si è concentrato inizialmente sulla scomposizione concettuale del dramma, identificando una premessa e un percorso evolutivo della figura di Edipo. Il gruppo si è aperto a un confronto collettivo in cui ciascun membro ha proposto delle macro-tematiche specifiche, pensate per potersi ripetere e sviluppare in modo coerente lungo più scene dello spettacolo. Per espandere la ricerca ed evitare di tralasciare sfumature importanti, abbiamo sentito l'esigenza di verificare se vi fossero altre tematiche latenti non ancora emerse nel primo brainstorming. A questo scopo abbiamo realizzato una sessione di mappatura approfondita costruendo un tabellone collettivo.
+In seguito alla lettura approfondita della stesura dell’Edipo Re Tiranno, il gruppo ha avviato una fase di ricerca e brainstorming divergente per esplorare le macro-tematiche e le loro possibili traduzioni spaziali. Il lavoro si è concentrato inizialmente sulla scomposizione concettuale del dramma, identificando una premessa e un percorso evolutivo della figura di Edipo. Il gruppo si è aperto a un confronto collettivo in cui ciascun membro ha proposto delle macro-tematiche specifiche, pensate per potersi ripetere e sviluppare in modo coerente lungo più scene dello spettacolo. Per espandere la ricerca ed evitare di tralasciare sfumature importanti, abbiamo sentito l'esigenza di verificare se vi fossero altre tematiche latenti non ancora emerse nel primo brainstorming. A questo scopo abbiamo realizzato una sessione di mappatura approfondita costruendo un tabellone collettivo.
 
 Il lavoro sul board ci ha permesso di isolare e strutturare singole parole chiave e tematiche verticali, organizzandole meticolosamente all'interno di precise macro-categorie che definiscono l'intera architettura della performance (attori, suono, tecnologia...).
 Questo processo di clusterizzazione è stato fondamentale: l'esito di questo passaggio ha gettato le basi concrete per selezionare alcune tematiche da analizzare e far convergere tutto il processo creativo.
@@ -262,7 +262,7 @@ In conclusione, Anatomia di un Re ha raggiunto l’obiettivo di trasformare la f
 -------
 
 ## Note
-1. Edipo re (in greco antico Οἰδίπoυς τύραννoς, Oidípūs týrannos) è una tragedia di Sofocle, considerata uno dei capolavori assoluti del teatro antico e modello insuperato del genere tragico.
+1. Edipo re Tiranno (in greco antico Οἰδίπoυς τύραννoς, Oidípūs týrannos) è una tragedia di Sofocle, considerata uno dei capolavori assoluti del teatro antico e modello insuperato del genere tragico.
 2. Tagtool – Applicazione per la creazione di graffiti digitali e performance visive in tempo reale, sviluppata da OMAi.
 3. StreamDiffusion – Pipeline di diffusione in tempo reale per la generazione di immagini tramite intelligenza artificiale, ottimizzata per applicazioni interattive e live.
 4. William Blake (1757–1827) – Poeta, pittore e incisore inglese, figura centrale del Romanticismo britannico, noto per opere come Il matrimonio del Cielo e dell'Inferno e le raccolte poetiche Songs of Innocence e Songs of Experience.
