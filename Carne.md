@@ -130,15 +130,15 @@ Queste sessioni di micro-fotografia e sperimentazione dal vivo sono state fondam
 
 <img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 21-gif-manuale" src="https://github.com/user-attachments/assets/211511b6-10f3-458c-b55e-d5c9feb061b2" />
 <img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 21 (1)-gif-manuale" src="https://github.com/user-attachments/assets/7f4c38dd-c1a1-40af-9bec-8f64b7f3bf65" />
-<img width="336" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 20-gif-manuale" src="https://github.com/user-attachments/assets/dc36b82d-8a6a-4853-acbf-355d8dce1eb9" />
+<img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 20-gif-manuale" src="https://github.com/user-attachments/assets/dc36b82d-8a6a-4853-acbf-355d8dce1eb9" />
 <img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 17-gif-manuale" src="https://github.com/user-attachments/assets/3fdb0352-3d62-43f8-b7c7-376b10929a89" />
-<img width="336" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 16 (1)-gif-manuale" src="https://github.com/user-attachments/assets/7ab41c21-dd8c-442b-8b5a-74b4e3382958" />
-<img width="336" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 16-gif-manuale" src="https://github.com/user-attachments/assets/7f852554-a731-46aa-986d-22340601a160" />
-<img width="404" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 15-gif-manuale" src="https://github.com/user-attachments/assets/036f77be-175f-4a1f-b49d-5bf1d2ef7982" />
-<img width="336" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 14-gif-manuale" src="https://github.com/user-attachments/assets/d6d23bcb-42c5-4b9e-814e-7451be0f7014" />
-<img width="404" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 00-gif-manuale" src="https://github.com/user-attachments/assets/d08c2c37-9b33-48fc-a1c0-3cfe39742f00" />
+<img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 16 (1)-gif-manuale" src="https://github.com/user-attachments/assets/7ab41c21-dd8c-442b-8b5a-74b4e3382958" />
+<img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 16-gif-manuale" src="https://github.com/user-attachments/assets/7f852554-a731-46aa-986d-22340601a160" />
+<img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 15-gif-manuale" src="https://github.com/user-attachments/assets/036f77be-175f-4a1f-b49d-5bf1d2ef7982" />
+<img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 14-gif-manuale" src="https://github.com/user-attachments/assets/d6d23bcb-42c5-4b9e-814e-7451be0f7014" />
+<img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 00-gif-manuale" src="https://github.com/user-attachments/assets/d08c2c37-9b33-48fc-a1c0-3cfe39742f00" />
 <img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 22-gif-manuale" src="https://github.com/user-attachments/assets/d4e75700-f62c-4345-a981-9b6dbaf6175a" />
-<img width="336" height="auto" alt="WhatsApp Video 2026-05-12 at 17 33 59-gif-manuale" src="https://github.com/user-attachments/assets/29bc7edf-1b04-4b9e-aeed-dcb5f6a9f30d" />
+<img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 33 59-gif-manuale" src="https://github.com/user-attachments/assets/29bc7edf-1b04-4b9e-aeed-dcb5f6a9f30d" />
 
 <img width="270" height="480" alt="WhatsApp Video 2026-05-12 at 17 46 24-gif-manuale" src="https://github.com/user-attachments/assets/e5d7d6f3-24d5-4be5-9629-9fdaff22b63d" />
 
