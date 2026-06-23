@@ -176,7 +176,7 @@ https://vimeo.com/1203551917?share=copy&fl=sv&fe=ci
 
 -------
 
-## Il progetto finale Morte Oro: tagtool-sessions-2025-senigallia
+## Il progetto finale Anatomia di un Re: tagtool-sessions-2026-senigallia
 
 ### Intro
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem. 
@@ -227,9 +227,10 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 -------
 
 ## Bibliografia
-* Levin, G. & Brain, T. (2021). _Code as Creative Medium: A Handbook for Computational Art and Design_. The MIT Press.
-* Reas, C. & Fry, B. (2020/2nd ed.). _Processing: A Programming Handbook for Visual Designers and Artists Hardcover_. The MIT Press.
-* ...
+* Blake, William, Libri profetici, a cura di R. Sanesi, Guanda, Parma, 1986
+* Dalí, Salvador, Il mito tragico dell'«Angelus» di Millet. Interpretazione paranoico-critica, Abscondita, Milano, 2019
+* Dalí, Salvador, Diario di un genio, SE, Milano, 2012
+* Lacan, Jacques, Il Seminario. Libro IV. La relazione d'oggetto (1956-1957), Einaudi, Torino, 2007.
 
 ## Sitografia
 * ...
