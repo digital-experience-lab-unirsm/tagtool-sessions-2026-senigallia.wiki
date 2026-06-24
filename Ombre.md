@@ -264,7 +264,9 @@ L'idea preliminare prevedeva lo sviluppo di tre varianti per ogni sagoma. Tuttav
 
 Di conseguenza, le dimensioni finali degli elementi sono risultate eterogenee, con altezze variabili tra i 50 cm, 70 cm e 1 metro. Il dimensionamento definitivo è stato dettato unicamente dalla resa visiva di ciascun oggetto e dalla sua interazione ottica con la fonte luminosa.
 
-<img width="430" height="auto" src="https://urlz.li/1b4b1717" />
+<img width="430" height="auto" src="https://urlz.li/1b4b1717" /> <img width="430" height="auto" src="https://urlz.li/cbb6dfa2" />
+
+https://github.com/user-attachments/assets/c9b26829-0563-4725-aeae-fd7ff7392f38
 
 ## Collaborazione tra gruppi: Integrazione dei Pattern
 La fase di sviluppo si è arricchita grazie a una collaborazione mirata con il gruppo di lavoro "Pattern". L'obiettivo iniziale prevedeva l'integrazione diretta dei motivi grafici sviluppati da questo team all'interno delle sagome principali.
@@ -382,6 +384,8 @@ D'altronde la parola "tragedia" può accodarsi nella stessa frase in cui ci poss
 * Levin, G. & Brain, T. (2021). _Code as Creative Medium: A Handbook for Computational Art and Design_. The MIT Press.
 * Reas, C. & Fry, B. (2020/2nd ed.). _Processing: A Programming Handbook for Visual Designers and Artists Hardcover_. The MIT Press.
 * Sofocle, Edipo Re Tiranno.
+* Jung, C.G., (1934) Introduzione alla psicologia analitica. Le conferenze di Basilea. Trascritte da Roland Cahen. (E. Caramazza, A cura di). Moretti e Vitali.
+* C. G. Jung, (1938) Psicologia e religione. In Op., Vol. XI, Bollati Boringhieri.
 
 ## Sitografia
 * Moun - Teatro Gioco Vita (https://www.teatrogiocovita.it/ombre/)
@@ -391,6 +395,7 @@ D'altronde la parola "tragedia" può accodarsi nella stessa frase in cui ci poss
 * Augmented Shadow: Inside (https://joonmoon.net/Inside)
 * Park Soo Keun: The Light Village - Joon Moon (https://joonmoon.net/The-Light-Village)
 * Hello, Shadow! - Joon Moon (https://joonmoon.net/Hello-Shadow)
+* Jung, C. G. Introduzione alla psicologia analitica. Le conferenze di Basilea. Trascritte da Roland Cahen. (https://dariadelprete.com/2025/03/03/ombra-psicologia-junghiana/#31c07f00-ced9-4e76-ae1d-8779e490678e-link)
 
 ## Note
 * 1 Figma: software web based volto alla progettazione di interfacce principalmente web desktop, e non solo, che offre inoltre una funzione di lavagna condivisa per organizzare idee e fare brainstorming.
