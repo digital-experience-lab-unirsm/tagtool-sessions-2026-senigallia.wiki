@@ -254,6 +254,8 @@ In conclusione, Anatomia di un Re ha raggiunto l’obiettivo di trasformare la f
 <img width="4680" height="auto" alt="DSCF0889" src="https://github.com/user-attachments/assets/fc049414-d3c1-4764-833d-838fbb01e75c" />
 <img width="4680" height="auto" alt="DSCF0883" src="https://github.com/user-attachments/assets/2dcc12e3-5ccc-44fb-a765-d3c7c7dd4b50" />
 <img width="4680" height="auto" alt="DSCF0874" src="https://github.com/user-attachments/assets/532a8754-f5aa-4c12-8d30-a472eedbe85f" />
+<img width="422" height="auto" alt="piume-gif-manuale" src="https://github.com/user-attachments/assets/d8c19800-8984-4cb0-9493-7f5834715cb7" />
+<img width="422" height="auto" alt="muffa-gif-manuale" src="https://github.com/user-attachments/assets/94006370-b721-4704-b2e5-bb4e8c0d408c" />
 
 
 ### Commento e conclusioni
