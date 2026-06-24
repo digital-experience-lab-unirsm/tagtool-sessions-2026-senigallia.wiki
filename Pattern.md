@@ -73,12 +73,12 @@ La fase convergente ha portato a raccogliere le riflessioni iniziali sulla ripet
 — _inspo Chladni_
 
 
--**L'eco come struttura della ripetizione**: Il concetto di eco è stato approfondito attraverso una ricerca sulla ricorsività acustica, prendendo in esame soundscape, musica elettronica, sistemi di delay e processi di propagazione del suono (ispirandosi al design e alla pulizia formale di BC Speakers<sup>11</sup>). Nel corso dello sviluppo progettuale si è scelto di non lavorare direttamente sul piano sonoro, ma di trasferire queste riflessioni all'interno del linguaggio visivo. L'eco è stato quindi interpretato come ripetizione, sovrapposizione e ritorno della forma. Questa riflessione ha inoltre contribuito alla scelta delle scene su cui intervenire, concentrando l'attenzione sui momenti in cui è presente il coro.
+-**L'eco come struttura della ripetizione**: Il concetto di eco è stato approfondito attraverso una ricerca sulla ricorsività acustica, prendendo in esame soundscape, musica elettronica, sistemi di delay e processi di propagazione del suono (ispirandosi al design e alla pulizia formale di BC Speakers<sup>10</sup>). Nel corso dello sviluppo progettuale si è scelto di non lavorare direttamente sul piano sonoro, ma di trasferire queste riflessioni all'interno del linguaggio visivo. L'eco è stato quindi interpretato come ripetizione, sovrapposizione e ritorno della forma. Questa riflessione ha inoltre contribuito alla scelta delle scene su cui intervenire, concentrando l'attenzione sui momenti in cui è presente il coro.
 
 
 ### Prototipazione 
 Il progetto si è sviluppato su due livelli paralleli, una componente digitale e una componente analogica, con l’obiettivo di costruire un sistema scenografico ibrido in cui i diversi linguaggi potessero interagire tra loro.
-Il principio delle figure di Chladni,dopo una fase iniziale di sperimentazione manuale, è stato tradotto in un sistema computazionale. Attraverso TouchDesigner (ispirandosi al lavoro di Paul Bourke<sup>10</sup> e all'estetica visivo-digitale di Ryoji Ikeda), le figure sono state generate e organizzate in tassellazioni visive proiettate in tempo reale e controllabili tramite controller MIDI. 
+Il principio delle figure di Chladni,dopo una fase iniziale di sperimentazione manuale, è stato tradotto in un sistema computazionale. Attraverso TouchDesigner (ispirandosi al lavoro di Paul Bourke<sup>11</sup> e all'estetica visivo-digitale di Ryoji Ikeda), le figure sono state generate e organizzate in tassellazioni visive proiettate in tempo reale e controllabili tramite controller MIDI. 
 Le stesse figure sono state utilizzate come base per la costruzione di una struttura visiva modulare insieme alla forma dello Scudo Beotico, definendo un sistema di pattern che, attraverso l’uso di Tagtool, ha permesso la sovrapposizione e la modifica in tempo reale dei livelli grafici in relazione allo sviluppo delle scene, con la possibilità di intervenire live sulla stratificazione visiva e sulla sua cancellazione parziale.
 
 Per la componente analogica del progetto invece, è stato scelto di introdurre una traduzione fisica degli stessi principi. Sono state quindi realizzate delle lastre in carton vegetale tagliate al laser a partire dalle figure di Chladni.
@@ -176,9 +176,7 @@ https://github.com/user-attachments/assets/08639156-a5c9-452b-8e84-4c38c9687ae7
 ### Funzionalità
 
 La filosofia portante dell'intero impianto tecnico è l'estemporaneità. Abbiamo rifiutato categoricamente l'uso di contributi video pre-renderizzati per preservare l'autenticità e l'imprevedibilità dell'evento teatrale, costruendo un sistema flessibile capace di reagire istantaneamente agli impulsi del live.
-Le figure di Chladni non sono immagini fisse, ma la traduzione visiva di equazioni matematiche calcolate al millisecondo dal software. Questo motore matematico è stato mappato su un controller MIDI hardware, trasformando la console in un vero e proprio strumento musicale per le immagini.
-La Performance dei Pulsanti (Trigger): Ogni tasto fisico del controller è associato a una specifica mutazione algebrica o a una sequenza geometrica. Questo permette all'interaction designer di "suonare" le chladnis dal vivo, modulando la complessità morfologica dei pattern in perfetta sincronia con i picchi drammatici dello spettacolo.
-Il Controllo Spaziale degli Slider (Fader): I potenziometri lineari gestiscono la spazializzazione del visual sulla griglia dello schermo. Attraverso lo scorrimento dei fader, l'operatore controlla in tempo reale l'altezza della composizione, le dimensioni delle figure e la quantità di tasselli virtuali attivi. Questo ci permette di passare fluidamente dal minimalismo lineare della Scena 5 all'immersività totale della Scena 11, adattando l'architettura luminosa alle esigenze registiche del momento.
+Le figure di Chladni non sono state trattate come immagini statiche, ma come trasposizione visiva di diverse combinazioni di valori delle variabili della funzione matematica <sup>12</sup> rappresentativa di tali figure. Questo sistema matematico generativo è stato tradotto nel software attraverso una sequenza di nodi CHOPs per gestirne i valori, mappati su un controller MIDI, utilizzato come interfaccia di controllo dei parametri visivi durante la performance. Il controller (AKAI professional MPD218) è composta da pulsanti e slider. I pulsanti del controller (trigger) sono stati associati a diversi range di combinazioni di valori, permettendo di cambiare le figure in tempo reale. Gli slider (fader) sono stati invece utilizzati per il controllo continuo dei parametri spaziali e dimensionali dei singoli tasselli e della griglia. Questa modalità ha permesso di modificare in tempo reale sia la densità dei tasselli in griglia sia le dimensioni degli stessi, oltre che la posizione della griglia sulla base della posizione dello schermo durante le diverse scene. 
 
 
 Attraverso l’uso di Tagtool, lo Scudo Beotico è stato utilizzato come superficie attiva per la manipolazione dei livelli visivi. Il sistema si basa su un forte contrasto cromatico tra bianco e nero, utilizzato per aumentare la leggibilità delle stratificazioni e delle forme.
@@ -271,8 +269,13 @@ Frizzi Frizzi. (2024). Tesori d'archivio: un libro del 1930 con i pattern matema
 
 Ikeda, R. (s.d.). Concerts Archive. Disponibile su: https://www.ryojiikeda.com/archive/concerts/
 
-Pesenti, L. (s.d.). Edipo Sound [collezione Are.na]. Disponibile su: https://www.are.na/laura-pesenti-l5pjzolnpac/edipo-sound
+György Ligeti, Volumina (1961 / 62; 1966), played by Franz Danksagmüller at the large organ in St. Jakobi, Lübeck. Part of the program "Graphic Scores". Disponibile su: http://www.danksagmueller.com/
 
+György Ligeti, Artikulation. Disponibile su: https://youtu.be/71hNl_skTZQ?si=_gouT-KvGbKi6xC6
+
+Maryanne Amacher, Living sound (1980). Disponibile su: https://www.youtube.com/watch?v=k8VuZ_dz5W4&list=RDcMqvZdl6Kzc&index=21
+
+Hélène Breschand, OCCAM OCEAN XIV. Disponibile su: https://www.youtube.com/watch?v=cMqvZdl6Kzc&list=RDcMqvZdl6Kzc&start_radio=1
 -------
 
 ## Note
@@ -292,8 +295,12 @@ Pesenti, L. (s.d.). Edipo Sound [collezione Are.na]. Disponibile su: https://www
 
 8. _Mizuki Heitar_ o è un designer giapponese del Novecento, noto per l’“Abstract Pattern Portfolio” pubblicato nel 1930. Il suo lavoro elabora composizioni geometriche costruite a partire da forme semplici, moduli matematici e influenze moderniste europee, come Art Déco e Costruttivismo. Le sue tavole mostrano un uso rigoroso della griglia, del colore e della ripetizione.
 
-9.
+9. _Katai Taglas_ si riferisce all’account Instagram @kataitaglas.jp, dedicato alla raccolta e documentazione visiva di vetri stampati giapponesi. Il termine rimanda a “kataita glass”, cioè superfici in vetro lavorate con texture, pattern e rilievi decorativi. Il riferimento è utile per osservare come una superficie trasparente possa diventare supporto grafico attraverso ripetizione, trama e deformazione della luce.
 
-10. _Paul Bourke_ è un autore e ricercatore attivo nell’ambito della visualizzazione scientifica, della geometria computazionale e della modellazione tridimensionale. Il suo lavoro è collegato direttamente alle figure di Chladni perché ne studia e rappresenta la struttura come fenomeno geometrico e matematico: le vibrazioni sonore generano linee nodali e superfici di interferenza che possono essere calcolate, visualizzate e trasformate in pattern digitali. In questo senso, Bourke permette di leggere le figure di Chladni non solo come esperimenti acustici, ma come forme traducibili in modelli visivi, superfici computazionali e sistemi grafici.
+10. _B&C Speakers / Lcd Firenze_
+Il riferimento a B&C Speakers riguarda il progetto di comunicazione visiva e costruzione dell’identità visiva progettato da Lcd Firenze per l’azienda italiana produttrice di altoparlanti. La collaborazione comprende identità visiva, cataloghi prodotto, allestimenti fieristici, wayfinding degli impianti produttivi, sito istituzionale e campagne pubblicitarie. Il collegamento con le figure di Chladni è esplicito: per il sistema di orientamento spaziale degli stabilimenti, Lcd Firenze ha utilizzato pattern ispirati alle composizioni geometriche prodotte dalla risonanza del suono sulla materia. Il progetto diventa quindi un esempio concreto di traduzione grafica del suono, in cui la vibrazione acustica viene trasformata in linguaggio visivo, segnaletico e spaziale.
 
-11. _B&C Speakers_
+11. _Paul Bourke_ è un autore e ricercatore attivo nell’ambito della visualizzazione scientifica, della geometria computazionale e della modellazione tridimensionale. Il suo lavoro è collegato direttamente alle figure di Chladni perché ne studia e rappresenta la struttura come fenomeno geometrico e matematico: le vibrazioni sonore generano linee nodali e superfici di interferenza che possono essere calcolate, visualizzate e trasformate in pattern digitali. In questo senso, Bourke permette di leggere le figure di Chladni non solo come esperimenti acustici, ma come forme traducibili in modelli visivi, superfici computazionali e sistemi grafici.
+
+12. Nel modello riportato da Paul Bourke, una lastra quadrata viene descritta attraverso un’equazione che calcola i punti in cui due onde stazionarie si annullano tra loro: cos(c1 x) + cos(c2 y) + cos(c3 z) = 0.
+In questa formula, x e y indicano le coordinate sulla superficie della lastra, L rappresenta la dimensione del lato della lastra, mentre n e m sono numeri interi che determinano il modo di vibrazione. L’equazione individua le zone in cui la vibrazione è nulla, cioè le linee nodali. Nella prova fisica, la sabbia si deposita proprio su queste linee ferme, mentre viene spinta via dalle aree che vibrano di più. Cambiando i valori di n e m, cambiano anche i punti di annullamento della vibrazione e quindi si generano pattern diversi. La formula permette quindi di trasformare il comportamento del suono sulla materia in una struttura visiva calcolabile.
