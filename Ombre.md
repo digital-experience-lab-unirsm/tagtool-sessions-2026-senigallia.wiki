@@ -324,7 +324,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 https://github.com/user-attachments/assets/d470a350-b727-46e5-9c22-7503e296cfb5
 
 https://github.com/user-attachments/assets/fb57e140-a381-4307-8e06-e9a0a0969967
-<blockquote><em> Riprese realizzate dal prof. Emanuele Lumini
+<blockquote><em>Riprese realizzate dal prof. Emanuele Lumini</em></blockquote>
 
 ### Spettacolo finale
 https://github.com/user-attachments/assets/7584aa02-0406-494d-a544-3fa7f550e529
