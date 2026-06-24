@@ -117,7 +117,7 @@ La ricerca è stata avviata attraverso la costruzione di una moodboard visiva de
 
 <blockquote><em>Moodboard realizzata su Figma, ricerca segni e simboli grafici prima parte</em></blockquote>
 
-Questo percorso ha portato all'individuazione di alcuni riferimenti artistici fondamentali per lo sviluppo del progetto. In particolare, le ricerche di Jackson Pollock, Osvaldo Cavandoli e soprattutto Wassily Kandinsky hanno contribuito alla definizione delle prime sperimentazioni. Il testo teorico Punto, linea, superficie di Kandinsky si è rivelato particolarmente significativo, poiché interpreta il segno grafico come un elemento dotato di una propria forza espressiva e narrativa. Questa prospettiva ha offerto una base teorica utile per associare specifiche qualità visive a stati emotivi e caratteristiche dei personaggi.
+Questo percorso ha portato all'individuazione di alcuni riferimenti artistici fondamentali per lo sviluppo del progetto. In particolare, le ricerche di Jackson Pollock, Osvaldo Cavandoli e soprattutto Wassily Kandinsky hanno contribuito alla definizione delle prime sperimentazioni. Il testo teorico "Punto, linea, superficie" di Kandinsky si è rivelato particolarmente significativo, poiché interpreta il segno grafico come un elemento dotato di una propria forza espressiva e narrativa. Questa prospettiva ha offerto una base teorica utile per associare specifiche qualità visive a stati emotivi e caratteristiche dei personaggi.
 
 <img width="850" height="auto" alt="Moodboard segni grafici parte 2 - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/4cb54359-b8f6-4255-9819-abee8d2349c6" />
 
