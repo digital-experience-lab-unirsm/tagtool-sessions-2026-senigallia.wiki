@@ -87,17 +87,17 @@ Definita questa disposizione spaziale di massima, è iniziata la fase di ricerca
 ### Moodboard
 Questa sezione illustra la ricerca visiva volta a definire l'identità e l'impronta stilistica delle ombre. L'obiettivo è stato trasformare l'ombra in uno strumento narrativo in grado di immergere totalmente lo spettatore nello spettacolo, utilizzandola per veicolare in modo preciso il mood e le sensazioni richieste da ogni singola scena.
 
-<img width="96" height="auto" src="https://urlz.li/85760409" /> <img width="96" height="auto" src="https://urlz.li/52bddbec" />
-<img width="96" height="auto" src="https://urlz.li/5360eb95" /> <img width="96" height="auto" src="https://urlz.li/dbf39fe9" />
-<img width="96" height="auto" src="https://urlz.li/b0e9cfb7" /> <img width="96" height="auto" src="https://urlz.li/b449238b" />
-<img width="96" height="auto" src="https://urlz.li/acf336e7" /> <img width="96" height="auto" src="https://urlz.li/b2fb2290" />
-<img width="96" height="auto" src="https://urlz.li/8c0c200d" />
+<img width="90" height="auto" src="https://urlz.li/85760409" /> <img width="90" height="auto" src="https://urlz.li/52bddbec" />
+<img width="90" height="auto" src="https://urlz.li/5360eb95" /> <img width="90" height="auto" src="https://urlz.li/dbf39fe9" />
+<img width="90" height="auto" src="https://urlz.li/b0e9cfb7" /> <img width="90" height="auto" src="https://urlz.li/b449238b" />
+<img width="90" height="auto" src="https://urlz.li/acf336e7" /> <img width="90" height="auto" src="https://urlz.li/b2fb2290" />
+<img width="90" height="auto" src="https://urlz.li/8c0c200d" />
 
-<img width="96" height="auto" src="https://urlz.li/3e84a166" /> <img width="96" height="auto" src="https://urlz.li/d7f5256a" />
-<img width="96" height="auto" src="https://urlz.li/f71f0c74" /> <img width="96" height="auto" src="https://urlz.li/e863bb13" />
-<img width="96" height="auto" src="https://urlz.li/a027da6a" /> <img width="96" height="auto" src="https://urlz.li/3edf1bde" />
-<img width="96" height="auto" src="https://urlz.li/571b5c6e" /> <img width="96" height="auto" src="https://urlz.li/cb9e884b" />
-<img width="96" height="auto" src="https://urlz.li/1fb39f2a" />
+<img width="90" height="auto" src="https://urlz.li/3e84a166" /> <img width="90" height="auto" src="https://urlz.li/d7f5256a" />
+<img width="90" height="auto" src="https://urlz.li/f71f0c74" /> <img width="90" height="auto" src="https://urlz.li/e863bb13" />
+<img width="90" height="auto" src="https://urlz.li/a027da6a" /> <img width="90" height="auto" src="https://urlz.li/3edf1bde" />
+<img width="90" height="auto" src="https://urlz.li/571b5c6e" /> <img width="90" height="auto" src="https://urlz.li/cb9e884b" />
+<img width="90" height="auto" src="https://urlz.li/1fb39f2a" />
 
 ![alt](https://urlz.li/ce1503f1) <blockquote><em>Moodboard di riferimento realizzata in Figma</em></blockquote>
 
