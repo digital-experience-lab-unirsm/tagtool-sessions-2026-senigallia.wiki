@@ -221,7 +221,8 @@ Nel pieno rispetto di questi parametri, la progettazione visiva si è articolata
 * **Forme composte e libere**: Geometrie spigolose e astratte, prive di un significato apparente, progettate per lasciare spazio alla libera interpretazione dello spettatore durante il momento della proiezione.
 * **Forme mutabili:** Strutture visive dinamiche, capaci di trasformarsi in scena. Questa categoria comprende elementi architettonici (come archi e scenari cittadini) che mutano svelando figure umanoidi, affiancati a sagome che evocano ambienti boschivi e naturalistici.
 
-https://github.com/user-attachments/assets/67b28de6-5692-4817-b4ed-8275553033e2 <blockquote><em>Prove movimento luce</em></blockquote>
+https://github.com/user-attachments/assets/67b28de6-5692-4817-b4ed-8275553033e2
+<blockquote><em>Prove movimento luce</em></blockquote>
 
 ### Dimensionamento
 Definita la morfologia, il passo successivo è stato determinare il dimensionamento fisico degli elementi scenici. I primi prototipi sono stati realizzati utilizzando del cartoncino di recupero, impostando un'altezza standard iniziale di circa un metro.
