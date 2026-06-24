@@ -105,8 +105,9 @@ Le modifiche manuali, sia sulle componenti generative sviluppate in TouchDesigne
 Lo sviluppo si articola lungo la timeline dello spettacolo attraverso un processo progressivo di trasformazione del linguaggio visivo. Si passa da una prima fase legata a una dimensione materica e analogica, associata al tema dell’ombra, a una fase intermedia in cui elementi fisici e digitali si sovrappongono, fino ad arrivare a una configurazione interamente generativa e immersiva.
 Questo percorso transita attraverso cinque scene chiave e funziona come sistema di lettura dell’andamento ritmico e dell’intensità dello spettacolo.
 
+<img alt="timeline" src="https://github.com/user-attachments/assets/34bced50-f0f6-4bec-a264-da1f582747bc" />
 
-[foto timeline]
+— _Timeline spettacolo_
 
 **Flusso Scenico**
 
