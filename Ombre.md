@@ -205,23 +205,23 @@ Continuing with this work, I have developed a new augmented shadow device. The d
 Fase Esecutiva: Sviluppo Morfologico
 Definito il concept generale, la fase esecutiva si è concentrata sullo studio pratico e sulla realizzazione delle sagome. Il gruppo ha sviluppato diverse tipologie di forme, progettate per integrarsi organicamente all'interno delle scene.
 
+<img width="430" height="auto" src="https://urlz.li/bc33a158" />
+<img width="430" height="auto" src="https://urlz.li/8f811e0e" /> <blockquote><em>Prove sagome in piccola scala</em></blockquote>
+
 Durante lo sviluppo, l'intero processo di design è stato rigorosamente vincolato a due direttive progettuali fondamentali per la corretta fruizione dello spettacolo:
 
 * **Astrazione formale**: Pur partendo da concetti definiti, ogni forma è stata progettata per non risultare mai troppo esplicita o didascalica. Mantenere un calibrato grado di astrazione era necessario per lasciare al pubblico totale libertà interpretativa.
 * **Gestione del carico visivo:** Le strutture, e di conseguenza le ombre proiettate, sono state concepite per non risultare pesanti o visivamente invadenti. L'obiettivo primario era preservare la gerarchia e la leggibilità della scena, mantenendo il focus dello spettatore fisso sugli attori e sull'azione teatrale, evitando che il fondale si trasformasse in un elemento di distrazione.
+
+<img width="430" height="auto" src="https://urlz.li/6516dc97" />
+<img width="430" height="auto" src="https://urlz.li/c08b28d4" /> <blockquote><em>Prove sagome in piccola scala</em></blockquote>
 
 Nel pieno rispetto di questi parametri, la progettazione visiva si è articolata in tre macro-categorie principali:
 * **Macerie**: Sagome che si intersecano tra loro creando scheletri di strutture non lineari, visivamente riconducibili a dei ruderi in rovina.
 * **Forme composte e libere**: Geometrie spigolose e astratte, prive di un significato apparente, progettate per lasciare spazio alla libera interpretazione dello spettatore durante il momento della proiezione.
 * **Forme mutabili:** Strutture visive dinamiche, capaci di trasformarsi in scena. Questa categoria comprende elementi architettonici (come archi e scenari cittadini) che mutano svelando figure umanoidi, affiancati a sagome che evocano ambienti boschivi e naturalistici.
 
-<img width="430" height="auto" src="https://urlz.li/bc33a158" />
-<img width="430" height="auto" src="https://urlz.li/8f811e0e" />
-
-<img width="430" height="auto" src="https://urlz.li/6516dc97" />
-<img width="430" height="auto" src="https://urlz.li/c08b28d4" /> <blockquote><em>Prove sagome in piccola scala</em></blockquote>
-
-https://github.com/user-attachments/assets/67b28de6-5692-4817-b4ed-8275553033e2
+https://github.com/user-attachments/assets/67b28de6-5692-4817-b4ed-8275553033e2 <blockquote><em>Prove movimento luce</em></blockquote>
 
 ### Dimensionamento
 Definita la morfologia, il passo successivo è stato determinare il dimensionamento fisico degli elementi scenici. I primi prototipi sono stati realizzati utilizzando del cartoncino di recupero, impostando un'altezza standard iniziale di circa un metro.
