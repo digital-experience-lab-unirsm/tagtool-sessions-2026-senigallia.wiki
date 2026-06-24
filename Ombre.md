@@ -70,15 +70,13 @@ Dalle suggestioni qui riportate, si è proceduto ragionando su sinonimi, propost
 <img width="auto" height="auto" src="https://urlz.li/0dc26b6d" />
 <img width="auto" height="auto" src="https://urlz.li/6f4aa8c1" /> <blockquote><em>Un estratto dei ragionamenti pratici e visivi adottati</em></blockquote>
 
-
 <img width="auto" height="auto" src="https://urlz.li/221e40e2" /> <blockquote><em>Ulteriore approfondimento sui collegamenti logici</em></blockquote>
 <img width="auto" height="auto" src="https://urlz.li/802ef9c5" /> <blockquote><em>Moodboard legate alle parole chiave "Monolite", "Ambiguità - Caos - Sfumature", "Rigidità - Movimento" e "Angoscia - Fluido"</em></blockquote>
 
 ## Esplorazione e co-design (fase convergente)
+Tra i concept generati, l'opzione che ha suscitato maggiore interesse prevedeva proprio l'uso di ombre sullo sfondo, mantenendo lo schermo superiore parzialmente attivo.
 
 <img width="290" height="auto" src="https://urlz.li/bc30d624" /> <blockquote><em>Immagine campione suggerita da IA.</em></blockquote>
-
-Tra i concept generati, l'opzione che ha suscitato maggiore interesse prevedeva proprio l'uso di ombre sullo sfondo, mantenendo lo schermo superiore parzialmente attivo.
 
 Definita questa disposizione spaziale di massima, è iniziata la fase di ricerca tecnica. Lo studio si è concentrato su due fronti principali:
 * **Generazione visiva:** le tipologie di ombre e le tecniche pratiche e materiche per generarle.
