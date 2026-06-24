@@ -236,12 +236,39 @@ Pannelli per il Teatro d'Ombre (Scena 3): Piccoli dispositivi quadrati fustellat
 
 ### Commento e conclusioni
 
-Il filo che tiene insieme tutto il progetto è la ripetizione — non come espediente visivo, ma come struttura di senso. Le gabbie culturali dell'Edipo non si dichiarano, si accumulano. Era da lì che volevamo partire.
+Il filo che tiene insieme l'intero progetto è la ripetizione, intesa non come semplice espediente visivo ma come struttura narrativa. Le gabbie culturali che attraversano l'Edipo non vengono mai dichiarate apertamente: si accumulano, si sovrappongono e finiscono per costruire un sistema inevitabile. È da questa idea che siamo partiti per sviluppare la nostra proposta scenografica.
+ 
+L'aspetto che ci ha interessato maggiormente è stato costruire una continuità tra materiali e linguaggi differenti senza che il passaggio tra uno e l'altro risultasse arbitrario. Il percorso parte dagli elementi analogici, come il cartone intagliato a laser e le ombre fisicamente proiettate sulla scena, e arriva progressivamente alla dimensione digitale che occupa lo spazio scenico nelle scene finali. Lo scudo ha rappresentato l'elemento di raccordo tra questi due livelli: un oggetto ispirato all'immaginario dell'opera, progettato da noi e animato in tempo reale tramite Tagtool, al quale sono stati integrati i pattern generati con TouchDesigner. Questa progressiva espansione del linguaggio visivo accompagna la traiettoria narrativa del testo, rendendo la scenografia parte attiva del racconto piuttosto che un semplice elemento decorativo.
+ 
+Un'altra scelta fondamentale è stata quella di privilegiare sistemi performativi e in tempo reale rispetto a contenuti pre-renderizzati. L'utilizzo del controller MIDI e di Tagtool ci ha permesso di mantenere una componente umana all'interno del flusso visivo, introducendo variazioni e adattamenti che rendessero ogni replica leggermente diversa dalle altre.
+ 
+La resa scenica
+ 
+Dal punto di vista della presenza sul palco, le soluzioni visive si sono dimostrate semplici ma efficaci. Le immagini risultavano leggibili, riconoscibili e capaci di occupare lo spazio scenico senza sovrastarlo. La scenografia è riuscita a sostenere l'azione teatrale mantenendo il proprio ruolo di supporto visivo, senza distogliere l'attenzione dai performer.
+ 
+Particolarmente riuscita è stata l'integrazione delle figure di Chladni all'interno degli scudi e dei pattern digitali. Gli elementi sviluppati nei diversi software e tecniche sono riusciti a dialogare tra loro, creando una coerenza visiva che ha caratterizzato l'intero progetto. La scelta di intervenire in momenti specifici della drammaturgia ha inoltre contribuito a costruire un percorso visivo coerente con l'andamento dello spettacolo.
+ 
+Criticità emerse
+ 
+Durante la realizzazione e la messa in scena sono emerse alcune criticità, principalmente di natura tecnica e organizzativa.
+ 
+La gestione delle animazioni legate alle figure di Chladni tramite controller MIDI richiedeva una sincronizzazione precisa con l'azione scenica. Tuttavia, la posizione del tavolo di controllo non consentiva una buona percezione di ciò che accadeva sul palco e dell'audio proveniente dalla scena, rendendo più difficile seguire il ritmo dello spettacolo e intervenire con precisione.
+ 
+Anche il lavoro con Tagtool ha evidenziato una problematica logistica: gli operatori non disponevano di indicazioni visive o cue dedicati per l'avvio delle animazioni e hanno dovuto affidarsi quasi esclusivamente alla memoria della sequenza. Nonostante questa difficoltà, la resa finale è risultata comunque efficace.
+ 
+Dal punto di vista tecnico, la proiezione del bianco non ha restituito il risultato previsto. In scena il colore appariva contaminato da tonalità giallo-verdi, alterando parzialmente l'effetto visivo immaginato in fase di progettazione.
+ 
+Infine, la componente analogica del progetto è risultata meno sviluppata rispetto alle intenzioni iniziali. Parte di questo lavoro è stata affidata a un altro gruppo e questo ha ridotto la nostra possibilità di gestire in maniera unitaria il dialogo tra dimensione analogica e digitale, che invece rappresentava uno degli aspetti centrali della proposta.
+ 
+Sviluppi possibili
+ 
+Con più tempo a disposizione sarebbe stato interessante approfondire ulteriormente la ricerca sugli elementi analogici, sia dal punto di vista formale sia da quello materico. Avremmo voluto sviluppare un sistema più articolato e progettare forme specifiche pensate appositamente per dialogare con le proiezioni digitali.
+ 
+Un ulteriore sviluppo avrebbe riguardato la creazione di figure di Chladni originali, progettate appositamente per il contesto dello spettacolo, magari attraverso pattern geometrici studiati ad hoc e integrati fin dall'inizio nel processo di progettazione scenografica.
 
-L'aspetto che ci ha interessato di più è stato costruire un arco che attraversasse materiali e linguaggi diversi senza che la transizione sembrasse arbitraria. Si parte dal cartone intagliato a laser, dall'ombra proiettata fisicamente sulla scena e si arriva alla matrice digitale che occupa l'intero schermo nella Scena 11. In mezzo c'è lo scudo, che fa da cerniera: un oggetto che si ispira a un simbolo appartenente al contesto in cui è ambientata l'opera, disegnato da noi, animato in tempo reale con Tagtool, al quale abbiamo integrato i pattern estratti da TouchDesigner. Questo passaggio graduale rispecchia la traiettoria del testo: la scenografia si espande e si impone man mano che il destino di Edipo si chiude. Non era decorativo, era narrativo.
-
-L'altra scelta è stata il rifiuto del pre-renderizzato: volevamo un sistema che reagisse diversamente in ogni scena, non uno che si ripetesse identico a se stesso. Sia il controller MIDI che Tagtool esistono per mantenere una presenza umana e in tempo reale dentro il flusso visivo.
-....
+Sarebbe inoltre interessante sostituire il controllo manuale tramite MIDI con un sistema audioreattivo integrato nel software. Le figure di Chladni potrebbero così reagire direttamente alle musiche, alle voci o ai movimenti degli attori, creando una relazione più stretta tra azione scenica e risposta visiva e riducendo le problematiche legate alla sincronizzazione manuale.
+ 
+Nel complesso, il progetto ha raggiunto gli obiettivi principali  prefissati: costruire una scenografia coerente, capace di accompagnare la narrazione senza imporsi su di essa, e sviluppare un linguaggio visivo unitario che mettesse in dialogo tecniche analogiche e strumenti digitali in tempo reale.
 
 -------
 
