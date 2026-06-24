@@ -45,6 +45,14 @@ Da questo studio sono state delineate quattro macro-proposte iniziali:
 
 `4 Specchi`
 
+<img width="auto" height="auto" src="https://urlz.li/7c40c9cb" />
+<img width="auto" height="auto" src="https://urlz.li/dcbac685" />
+<img width="auto" height="auto" src="https://urlz.li/0dc26b6d" />
+<img width="auto" height="auto" src="https://urlz.li/6f4aa8c1" />
+
+<img width="auto" height="auto" src="https://urlz.li/221e40e2" />
+<img width="auto" height="auto" src="https://urlz.li/802ef9c5" />
+
 ![alt](https://urlz.li/84cd94f0)
 ![alt](https://urlz.li/621f68c7)
 ![alt](https://urlz.li/6634fd4a)
