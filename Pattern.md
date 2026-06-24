@@ -282,6 +282,12 @@ Aphex Twin, Stone In Focus. Disponibile su: https://www.youtube.com/watch?v=q86g
 Boards of Canada, Tape 05. Disponibile su: https://www.youtube.com/watch?v=6bghDcbzfEU&list=RD6bghDcbzfEU&start_radio=1
 
 Laurie Spiegel, Waveshaper TV Ep.6 (Part 1 of 3: Bell Labs). Disponibile su: https://www.youtube.com/watch?v=zLd1RUDmX6w
+
+Stellar Tunnel (1985 full cassette) by Steve Brenner & Peter Gulch. Disponibile su: https://www.youtube.com/watch?v=mm8IbsW93R8&list=RD1RrsiGmLp_E&index=12
+
+Aphex Twin, Orphans. Disponibile su: https://www.youtube.com/watch?v=t2z2RDSGeR0&list=RD1RrsiGmLp_E&index=11
+
+Éliane Radigue, Adnos I. Disponibilità: https://www.youtube.com/watch?v=DCHLgLG22kQ
 -------
 
 ## Note
