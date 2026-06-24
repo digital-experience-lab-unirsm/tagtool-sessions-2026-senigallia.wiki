@@ -321,10 +321,14 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 
 ## Video
 ### Prove preliminari
+https://github.com/user-attachments/assets/d470a350-b727-46e5-9c22-7503e296cfb5
 
+https://github.com/user-attachments/assets/fb57e140-a381-4307-8e06-e9a0a0969967
+<blockquote><em> Riprese realizzate dal prof. Emanuele Lumini
 
 ### Spettacolo finale
 
+<blockquote><em> Riprese realizzate dal prof. Emanuele Lumini
 
 ## Commento e conclusioni
 
