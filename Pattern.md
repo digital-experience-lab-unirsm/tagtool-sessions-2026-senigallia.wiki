@@ -3,7 +3,7 @@
 <img width="400" height="300" alt="DEF_pattern_2" src="https://github.com/user-attachments/assets/1cdaec93-d503-4e67-ba4d-929af79dc8b1"/>
 
 ### Abstract 
-Il progetto interpreta il tema dei motivi come l’insieme di schemi culturali, religiosi e sociali che si ripetono nel tempo fino a diventare strutture invisibili ma pervasive. In Edipo Re Tiranno, tali pattern si manifestano come gabbie culturali che influenzano il pensiero e il destino degli individui. La scenografia esplora quindi il rapporto tra ripetizione e trasformazione: i motivi non rimangono immutabili, ma vengono continuamente alterati, sovrapposti e riscritti, evocando il tentativo di mettere in discussione le strutture ereditate e di superare i limiti che esse impongono.
+Il progetto interpreta il tema dei motivi come l’insieme di schemi culturali, religiosi e sociali che si ripetono nel tempo. In _Edipo Re Tiranno_<sup>1</sup>, tali pattern si manifestano come gabbie culturali che orientano il pensiero e il destino dei personaggi. La scenografia esplora il rapporto tra ripetizione e trasformazione attraverso motivi che vengono alterati, sovrapposti e riscritti nel corso dello spettacolo, mettendo in evidenza il confronto tra strutture ereditate e possibilità di cambiamento.
 
 
 ### Parole chiave 
@@ -19,7 +19,7 @@ Laura Pesenti (@[LP-ui](https://github.com/laurapesenti)), Camilla Pozzi (@[cami
 ### Concept design
 
 #### Prime lavorazioni e proposte
-La fase iniziale di ideazione del concept è partita da un'analisi approfondita di Edipo Re<sup>1</sup>, finalizzata a individuare non soltanto gli eventi narrativi dell'opera, ma soprattutto gli strati tematici e simbolici che la attraversano. Da questa prima lettura sono emersi concetti quali destino, fede, colpa, identità, percezione, trasformazione e rapporto tra uomo e divino, intesi come possibili chiavi interpretative della tragedia. Ogni gruppo ha inoltre realizzato un lotus blossom iniziale per esplorare più a fondo ciò che l'opera poteva offrire.
+La fase iniziale di ideazione del concept è partita da un'analisi dell'opera, finalizzata a individuare non soltanto gli eventi narrativi, ma anche i temi e i significati che la attraversano. Da questa prima lettura sono emersi concetti quali destino, fede, colpa, identità, percezione, trasformazione e rapporto tra uomo e divino, intesi come possibili chiavi interpretative della tragedia. 
 
 <img alt="lb1" src="https://github.com/user-attachments/assets/bee5cafc-211d-4e0f-b487-167ca5c2061d" />
 
@@ -33,7 +33,7 @@ La fase iniziale di ideazione del concept è partita da un'analisi approfondita 
 
 — _moodboard iniziale_
 
-A partire da questi temi è stata avviata una ricerca visiva esplorativa, raccogliendo riferimenti provenienti da differenti ambiti del design, dell’arte e delle arti performative. L’obiettivo era comprendere come ciascun concetto potesse essere tradotto attraverso linguaggi, materiali, forme e atmosfere differenti. Successivamente la ricerca si è ampliata, assumendo un carattere più aperto e associativo: sono stati raccolti immagini, installazioni, spettacoli teatrali, locandine, opere artistiche, riferimenti musicali e sonori, oltre a parole chiave e suggestioni legate sia all’universo di *Edipo Re* sia al linguaggio teatrale contemporaneo.
+A partire da questi temi è stata avviata una ricerca visiva, raccogliendo riferimenti provenienti da differenti ambiti del design, dell’arte e delle arti performative. L’obiettivo era comprendere come ciascun concetto potesse essere tradotto attraverso linguaggi, materiali, forme e atmosfere differenti. Successivamente la ricerca si è ampliata assumendo un carattere più aperto e associativo: sono stati raccolti immagini, installazioni, spettacoli teatrali, locandine, opere artistiche, riferimenti musicali e sonori, oltre a parole chiave e suggestioni legate sia all’universo di _*Edipo Re Tiranno_* sia al linguaggio teatrale contemporaneo.
 
 <img alt="blossom" src="https://github.com/user-attachments/assets/c43d1635-5e4a-42b8-a664-49c4f5a8a9aa" />
 
@@ -43,9 +43,8 @@ A partire da questi temi è stata avviata una ricerca visiva esplorativa, raccog
 
 — _moodboard divergente collettivo_
 
-
-Una volta organizzato e clusterizzato il materiale raccolto, è emersa una ricorrenza inattesa. Molti dei riferimenti individuati, pur appartenendo a contesti molto diversi tra loro, condividevano la presenza di strutture ripetitive: forme che si moltiplicano, elementi modulari, trame, rituali, sequenze, gesti reiterati e ritmi sonori basati sulla ripetizione. Anche alcuni riferimenti musicali, in particolare quelli legati alla musica elettronica e techno, evidenziavano come la reiterazione di pattern sonori potesse generare significato, tensione e coinvolgimento.
-Questa osservazione ha portato a riconoscere la ripetizione come un tema trasversale capace di connettere molti degli immaginari emersi durante la ricerca e da questa intuizione è nato il percorso che ha guidato lo sviluppo successivo della scenografia.
+Una volta organizzato e clusterizzato il materiale raccolto, è emersa una ricorrenza comune: pattern. Molti dei riferimenti individuati, pur appartenendo a contesti diversi, condividevano la presenza di strutture ripetitive: forme che si moltiplicano, elementi modulari, trame, rituali, sequenze, gesti reiterati. Anche alcuni riferimenti musicali, in particolare quelli legati alla musica elettronica e techno, evidenziavano come la reiterazione di pattern sonori potesse generare significato e coinvolgimento.
+Queste osservazioni hanno portato dunque a individuare nel pattern il tema trasversale del gruppo
  
 <img alt="pattern" src="https://github.com/user-attachments/assets/f707d80f-0367-40e0-847d-0a3e180a056d" />
 
@@ -53,34 +52,38 @@ Questa osservazione ha portato a riconoscere la ripetizione come un tema trasver
 
 
 #### Esplorazione e co-design
-La fase convergente ha rappresentato il punto di svolta in cui le riflessioni iniziali sulla ripetizione formale e sul brutalismo sono state canalizzate in un unico nucleo concettuale: il tema dei "Motivi" (pattern, ripetizione, eco). Esplorando il contesto culturale-religioso dell’Edipo Re Tiranno, la tragedia è stata riletta come un ciclo deterministico in cui le azioni umane non fanno che replicare un disegno preesistente, una gabbia culturale invisibile ma opprimente. Il lavoro collettivo si è concentrato sulla traduzione visiva e performativa di questa ricorsività. Attraverso una mappatura eterogenea che ha unito antropologia, strutture del sacro, acustica teorica e sistemi generativi della natura, il gruppo ha filtrato gli stimoli per approdare a un output prettamente visivo, cercando di unire digitale e analogico. Il processo ha permesso arrivare alla selezione finale dello Scudo Beotico<sup>2</sup> e delle Figure di Chladni<sup>3</sup> 
+La fase convergente ha portato a raccogliere le riflessioni iniziali sulla ripetizione formale e sul brutalismo all'interno di un unico nucleo concettuale: il tema dei motivi. Attraverso l'analisi del contesto culturale e religioso di _Edipo Re Tiranno_, la tragedia è stata riletta come un sistema di strutture sociali e culturali che si ripetono nel tempo e influenzano le azioni degli individui. Il lavoro collettivo si è concentrato sulla traduzione visiva di questa ricorsività. Attraverso una ricerca che ha messo in relazione antropologia, architetture del sacro, fenomeni acustici e sistemi generativi presenti in natura, il gruppo ha progressivamente selezionato gli elementi ritenuti più rilevanti, cercando un linguaggio capace di integrare componenti analogiche e digitali.
  
-**- Il Confessionale e i Pattern Geometrici nelle Religioni**: L'indagine sulle "gabbie culturali" ha spinto il gruppo a esplorare l'architettura dello spazio sacro e le sue geometrie costrittive. Lo studio si è focalizzato sul confessionale come luogo di riconciliazione e isolamento. In seguito, la ricerca visiva si è quindi estesa ai pattern geometrici presenti nelle diverse religioni e manufatti storici, rintracciando trame ricorsive simili nelle ceramiche a figure nere in stile Tanagra<sup>4</sup>, negli idoli preellenici "a campana" decorati con motivi geometrici e nelle fibule in bronzo della Beozia<sup>5</sup>. Queste textures del sacro offrono la base per uno spazio scenico reticolare, capace di evocare visivamente i vincoli e i tabù che imprigionano i corpi dei personaggi.
-
-<img alt="Screenshot 2026-06-07 155352" src="https://github.com/user-attachments/assets/5626dad7-2b47-4440-ac6f-d1dcf85e6d57" />
-
-— _inspo pattern religiosi_
-
-**- Le Figure di Chladni**: Il legame profondo tra vibrazione invisibile e motivo decorativo ha trovato la sua chiave di volta nello studio delle figure di Chladni. Generate dalla reazione della materia alle frequenze acustiche su una superficie, queste forme d'onda traducono la vibrazione e la risonanza in geometrie perfettamente simmetriche. L'ispirazione estetica ha dialogato con le tassellazioni e i ritmi geometrici trovati in natura e nell'arte: dai cristalli mutanti delle formazioni di ghiaccio di Ryota Kajita<sup>6</sup> ai pattern minimalisti dello Studio Kapitza<sup>7</sup> (per mt masking tape), fino ai rigidi schemi matematici giapponesi degli anni '30 di Mizuki Heitaro<sup>8</sup> e alle trasparenze geometriche del vetro di Katai Taglas<sup>9</sup>. Dopo una prima fase di sketching manuale e autonomo, il gruppo ha scelto di digitalizzare questo processo matematico. Utilizzando l'equazione d'onda implementata sul software TouchDesigner (ispirandosi al lavoro di Paul Bourke<sup>10</sup> e all'estetica visivo-digitale di Ryoji Ikeda), le figure di Chladni sono state trasformate in tassellazioni proiettate in tempo reale, controllabili live tramite un controller MIDI durante la performance.
-
-<img alt="Screenshot 2026-06-07 155928" src="https://github.com/user-attachments/assets/45c5e335-bce2-4845-83a3-26627f17dcd3" />
-
-— _inspo Chladni_
-
-**- Lo Scudo Beotico come Icona Identitaria**: La ricerca sul territorio della Beozia, regione a nord del monte Citerone dove sorge la Tebe di Sofocle, ha portato all'isolamento dello Scudo Beotico, l'elemento visivo più iconico e identitario della Lega Beotica fin dal VI secolo a.C., storicamente impresso sulla monetazione locale. Caratterizzato da una forma ovale con due caratteristiche tacche semicircolari ai lati, questo scudo è stato destrutturato dal gruppo attraverso prove grafiche manuali. Il collettivo ha rielaborato l'archetipo bellico e protettivo per dar vita a un'icona proprietaria contemporanea. Al suo interno sono state innestate le stesse figure di Chladnis generate su TouchDesigner e stilizzate al suo interno. Questo scudo mutante è stato pensato per essere animato live sulla scena tramite il software Tagtool, permettendo al gruppo di stratificare, aggiungere e togliere livelli grafici in tempo reale a seconda dell'evoluzione drammatica del testo.
+- **Lo Scudo Beotico**<sup>2</sup> come riferimento identitario: La ricerca sul territorio della Beozia, regione associata alla Tebe di Sofocle, ha portato all'individuazione dello Scudo Beotico come riferimento visivo ricorrente. Diffuso a partire dal VI secolo a.C. e presente anche nella monetazione locale, lo scudo è caratterizzato da una forma ovale con due aperture semicircolari laterali. Questo elemento è stato reinterpretato e trasformato in un segno visivo capace di collegare il contesto storico dell'opera al linguaggio contemporaneo della scenografia.
 
 <img width="400" height="400" alt="beotico" src="https://github.com/user-attachments/assets/d48634a9-c0d5-472e-9f61-60e1d0542e36" />
 
 — _scudo beotico_
 
-**- L'Eco come Struttura Teorica della Ripetizione**: Il concetto di eco è stato sviscerato attraverso un'ampia ricerca teorica sul tema della ricorsività acustica, analizzando soundscape dedicati, la musica elettronica e l'uso del delay nei sintetizzatori, oltre a logiche di propagazione industriale (ispirandosi al design e alla pulizia formale di BC Speakers<sup>11</sup>). Tuttavia, a livello di economia di progetto, il gruppo ha scelto intenzionalmente di non implementare una componente sonora pratica, decidendo invece di convertire l'intera ricerca acustica in materia puramente visiva. L'eco, inteso come ripetizione che ritorna e si sovrappone, è stato così sincretizzato e assorbito all'interno delle proiezioni d'onda di Chladni e nelle stratificazioni live del Tagtool. L'effetto sonoro è diventato a tutti gli effetti un "eco visivo", un riverbero geometrico che satura lo spazio scenico. Inoltre, da questa ricerca sull’eco, é partita la scelta di agire sulle scene dello spettacolo dove é presente il coro, allineando il concetto di eco e motivi alla molteplicità di voci. 
-	
-A conclusione di questo percorso convergente, il gruppo ha focalizzato l'output finale dello sviluppo scenografico su due soli elementi cardine: lo Scudo Beotico (come icona identitaria-astrale manipolata in real-time tramite livelli grafici con Tagtool) e le Figure di Chladni (come tassellazioni geometriche d'onda generate matematicamente tramite TouchDesigner e modulate dal vivo tramite controller MIDI).
+- ** Il Confessionale e i Pattern Geometrici nelle Religioni**: L'indagine sulle "gabbie culturali" ha spinto il gruppo a esplorare l'architettura dello spazio sacro e le sue geometrie costrittive. Lo studio si è focalizzato sul confessionale come luogo di riconciliazione e isolamento. In seguito, la ricerca visiva si è quindi estesa ai pattern geometrici presenti nelle diverse religioni e manufatti storici, rintracciando trame ricorsive simili nelle ceramiche a figure nere in stile Tanagra<sup>4</sup>, negli idoli preellenici "a campana" decorati con motivi geometrici e nelle fibule in bronzo della Beozia<sup>5</sup>. Queste textures del sacro offrono la base per uno spazio scenico reticolare, capace di evocare visivamente i vincoli e i tabù che imprigionano i corpi dei personaggi.
+
+<img alt="Screenshot 2026-06-07 155352" src="https://github.com/user-attachments/assets/5626dad7-2b47-4440-ac6f-d1dcf85e6d57" />
+
+— _inspo pattern religiosi_
+
+- **Le Figure di Chladni**<sup>3</sup> : La ricerca sul rapporto tra vibrazione e forma ha portato all'approfondimento delle figure di Chladni. Generate dalla reazione della materia alle frequenze acustiche su una superficie, queste configurazioni trasformano un fenomeno invisibile in una geometria osservabile. I riferimenti raccolti comprendono le formazioni di ghiaccio di Ryota Kajita<sup>6</sup>, i pattern dello Studio Kapitza<sup>7</sup>, i disegni matematici di Mizuki Heitaro<sup>8</sup> e le lavorazioni geometriche del vetro di Katai Taglas<sup>9</sup>.
+
+<img alt="Screenshot 2026-06-07 155928" src="https://github.com/user-attachments/assets/45c5e335-bce2-4845-83a3-26627f17dcd3" />
+
+— _inspo Chladni_
+
+
+-** L'eco come struttura della ripetizione**: Il concetto di eco è stato approfondito attraverso una ricerca sulla ricorsività acustica, prendendo in esame soundscape, musica elettronica, sistemi di delay e processi di propagazione del suono (ispirandosi al design e alla pulizia formale di BC Speakers<sup>11</sup>). Nel corso dello sviluppo progettuale si è scelto di non lavorare direttamente sul piano sonoro, ma di trasferire queste riflessioni all'interno del linguaggio visivo. L'eco è stato quindi interpretato come ripetizione, sovrapposizione e ritorno della forma. Questa riflessione ha inoltre contribuito alla scelta delle scene su cui intervenire, concentrando l'attenzione sui momenti in cui è presente il coro.
 
 
 ### Prototipazione 
-Abbiamo realizzato delle lastre in carton vegetale come componente analogica del progetto, per evitare che l’intero sistema restasse esclusivamente digitale e per introdurre una dimensione fisica e manipolabile. Le lastrine, tagliate al laser a partire dai pattern derivati dalle figure di Chladni, ci hanno permesso di portare il linguaggio visivo nello spazio reale.
-Sono stati realizzati in modo da utilizzarli per generare ombre e sagome da proiettare sullo sfondo scenico, trasformando i pattern in immagini vive e variabili. In questo modo sono diventate interfacce tra corpo, luce e proiezione, capaci di attivare una dimensione ibrida tra scena fisica e apparato digitale.
+Il progetto si è sviluppato su due livelli paralleli, una componente digitale e una componente analogica, con l’obiettivo di costruire un sistema scenografico ibrido in cui i diversi linguaggi potessero interagire tra loro.
+Il principio delle figure di Chladni,dopo una fase iniziale di sperimentazione manuale, è stato tradotto in un sistema computazionale. Attraverso TouchDesigner (ispirandosi al lavoro di Paul Bourke<sup>10</sup> e all'estetica visivo-digitale di Ryoji Ikeda), le figure sono state generate e organizzate in tassellazioni visive proiettate in tempo reale e controllabili tramite controller MIDI. 
+Le stesse figure sono state utilizzate come base per la costruzione di una struttura visiva modulare insieme alla forma dello Scudo Beotico, definendo un sistema di pattern che, attraverso l’uso di Tagtool, ha permesso la sovrapposizione e la modifica in tempo reale dei livelli grafici in relazione allo sviluppo delle scene, con la possibilità di intervenire live sulla stratificazione visiva e sulla sua cancellazione parziale.
+
+Per la componente analogica del progetto invece, è stato scelto di introdurre una traduzione fisica degli stessi principi. Sono state quindi realizzate delle lastre in carton vegetale tagliate al laser a partire dalle figure di Chladni.
+L’obiettivo non era la riproduzione diretta dei pattern digitali, ma la verifica del loro comportamento in relazione a luce e spazio. Le lastre sono state infatti pensate per generare ombre e sagome proiettabili sullo sfondo scenico, variabili in funzione dell’illuminazione e delle condizioni di utilizzo.
+In questo modo la componente analogica si configura come estensione del sistema digitale, introducendo una dimensione materiale che permette di osservare lo stesso insieme di regole visive in un contesto fisico e performativo.
 
 https://github.com/user-attachments/assets/658c9061-d6e5-4506-b5ca-e584c5d747a2
 
@@ -95,28 +98,33 @@ https://github.com/user-attachments/assets/658c9061-d6e5-4506-b5ca-e584c5d747a2
 ### Intro
 
 **Trasformazioni Cimatiche: Esplorazioni tra Spazio, Materia e Interazione Real-Time**
+Il progetto scenografico nasce dall’obiettivo di dare una forma visiva al fenomeno acustico, traducendo il comportamento delle onde sonore in configurazioni spaziali. Le figure di Chladni sono state assunte sia come elementi decorativi sia come sistemi morfologici in grado di interagire con la drammaturgia dello spettacolo.
+L’intervento è stato sviluppato con l’intento di superare una scenografia statica, costruendo un dispositivo performativo in grado di modificarsi in relazione all’azione scenica. Il sistema visivo è stato quindi pensato come un insieme di elementi fluidi, capaci di evolvere insieme agli attori e alla struttura narrativa.
+Le modifiche manuali, sia sulle componenti generative sviluppate in TouchDesigner sia sulle animazioni realizzate con Tagtool, sono state effettuate in tempo reale seguendo il ritmo della scena, il movimento degli attori, la struttura musicale e l’andamento della tensione drammaturgica.
 
-Il cuore di questo progetto scenografico risiede nell'ambizione di dare corpo visivo all'invisibile, traducendo il fenomeno acustico in un'esperienza spaziale ed emotiva. Abbiamo scelto di lavorare con le figure di Chladni non come semplici elementi decorativi, ma come veri e propri organismi morfologici capaci di dialogare con la drammaturgia dello spettacolo. Come interaction designer, il nostro obiettivo è stato superare la staticità della scenografia tradizionale per dare vita a un dispositivo performativo fluido, un ecosistema visivo che si trasforma ed evolve insieme agli attori sul palco. 
+Lo sviluppo si articola lungo la timeline dello spettacolo attraverso un processo progressivo di trasformazione del linguaggio visivo. Si passa da una prima fase legata a una dimensione materica e analogica, associata al tema dell’ombra, a una fase intermedia in cui elementi fisici e digitali si sovrappongono, fino ad arrivare a una configurazione interamente generativa e immersiva.
+Questo percorso transita attraverso cinque scene chiave e funziona come sistema di lettura dell’andamento ritmico e dell’intensità dello spettacolo.
 
-L'intero intervento si sviluppa lungo la timeline dello spettacolo attraverso un processo di graduale dematerializzazione. Partiamo da una dimensione profondamente materica, analogica e intima, legata all'archetipo dell'ombra, per poi transitare verso una dimensione ibrida in cui il codice matematico digitale si fa simbolo rituale, fino a culminare in un'esplosione visiva puramente generativa ed immersiva. Questo viaggio transmediale attraversa cinque scene chiave, agendo come un termometro visivo del ritmo e dell'intensità dello spettacolo.
 
 [foto timeline]
 
 **Flusso Scenico**
 
 Scena 3: L'Origine Analogica e la Materia dell'Ombra
-Il nostro ingresso nello spettacolo avviene in punta di piedi, abbracciando una dimensione intimista e ancestrale. In questa scena collaboriamo strettamente con il gruppo ombre, prediligendo un approccio totalmente low-tech e analogico. Abbiamo progettato e realizzato piccoli pannelli quadrati di cartone, lavorati tramite intaglio laser per riprodurre fedelmente le complesse geometrie delle figure di Chladni. Manipolati nello spazio, questi dispositivi materici intercettano fasci di luce proiettando i loro pattern geometrici direttamente sulla scena. Le ombre generate si fondono con i corpi dei performer e con le silhouette degli elementi naturali, creando un chiaroscuro profondo in cui la geometria si fa carne e l'artigianalità diventa il punto di partenza del racconto.
+L’ingresso nello spettacolo avviene attraverso una configurazione visiva a bassa complessità tecnologica, basata su un approccio prevalentemente analogico. In questa scena il gruppo ha collaborato con il gruppo ombre, lavorando su un sistema di produzione manuale della luce e della proiezione.
+Sono stati utilizzati i pannelli quadrati in carton vegetale, con intagliate le geometrie derivate dalle figure di Chladni. Questi elementi sono stati utilizzati come dispositivi fisici da inserire nello sfondo e manipolare durante la performance.
+Illuminando i pannelli si ottengono ombre che si sovrappongono agli elementi del fondale della scena, costruendo una stratificazione visiva basata sul rapporto tra luce, materia e movimento.
 
 	
 Scene 5 e 11: La Matrice Digitale e la Risoluzione dello Spazio
-Questi due momenti rappresentano la nascita e la successiva espansione del codice digitale puro all'interno dello spazio scenico, un'evoluzione geometrica gestita interamente tramite TouchDesigner. Nella Scena 5, l'approccio è minimale e architettonico. La tecnologia digitale fa la sua comparsa in modo discreto, configurandosi sullo schermo del teatro come una feritoia orizzontale, una linea d'orizzonte luminosa composta da una stringa modulare (disposta su una riga da 12 tasselli virtuali o su due file da 6). Il ritmo è sospeso e le figure di Chladni scorrono confinate in questo taglio di luce, suggerendo una complessità che sta per emergere. 
-Nella Scena 11, assistiamo alla sintesi totale e al climax visivo (potenzialmente privo di supporto audio per dare massimo risalto all'impatto visivo). Quel confine orizzontale crolla: lo schermo del teatro viene occupato interamente, svelando una monumentale matrice quadrata da 36 tasselli (6 righe per 6). Le equazioni matematiche esplodono sull'intera superficie in un gioco sincopato di scomposizioni, variazioni di scala, pieni e vuoti digitali, avvolgendo lo spazio in un'architettura di pura luce generativa.
+Questi due momenti rappresentano l’introduzione e la successiva espansione del sistema digitale all’interno dello spazio scenico, interamente sviluppato tramite TouchDesigner.
+Nella Scena 5 l’intervento digitale è ridotto a una configurazione minimale e lineare. La componente visiva si presenta come una fascia orizzontale luminosa, composta da una stringa modulare di elementi generati digitalmente (organizzati su una griglia di 12 tasselli virtuali o su due file da 6). Le figure di Chladni sono contenute in questo spazio limitato e scorrono in modo continuo, definendo una condizione di sospensione visiva e anticipazione.
+Nella Scena 11 il sistema viene espanso fino a occupare l’intera superficie dello schermo. La struttura orizzontale viene sostituita da una matrice quadrata di 36 tasselli (6x6), nella quale le figure generative si distribuiscono su tutta l’area visiva. Le variazioni di scala, le alternanze tra pieni e vuoti e le trasformazioni delle configurazioni digitali definiscono una composizione complessa e ad alta densità visiva, che coincide con la fase di massima espansione del sistema generativo.
 
 
 <img width="280" height="280" alt="Screenshot 2026-05-23 at 14 36 27" src="https://github.com/user-attachments/assets/54470f71-cbf3-4bfa-8b2e-45fc84cf5532" />
 <img width="280" height="280" alt="Screenshot 2026-05-23 at 14 35 48" src="https://github.com/user-attachments/assets/cf20cddb-5679-4fa1-ae93-156f8a982df9" />
 <img width="280" height="280" alt="Screenshot 2026-05-23 at 14 36 16" src="https://github.com/user-attachments/assets/c3b60276-3eeb-4402-b025-657526cdd963" />
-
 
 
 <img alt="Screenshot 2026-06-22 at 17 49 28" src="https://github.com/user-attachments/assets/6b769424-20b8-42e3-b24e-25d49b339051" />
@@ -130,7 +138,10 @@ Nella Scena 11, assistiamo alla sintesi totale e al climax visivo (potenzialment
 
 
 Scene 7 e 9: Il Simbolo Rituale e la Stratificazione Dinamica
-In questa fase centrale, l'interazione si sposta su un piano simbolico e performativo, dove il ritmo si fa più serrato, rituale e focalizzato sull'azione coreografica. Il fulcro visivo è uno Scudo scenografico che abbiamo interamente disegnato e costruito affinché diventasse un catalizzatore visivo sul palco. Al suo interno abbiamo innestato diverse texture e pattern geometrici precedentemente estratti dal motore di TouchDesigner. Durante lo svolgimento delle scene 7 e 9, questo scudo cessa di essere un oggetto statico e viene animato in tempo reale attraverso Tagtool. L'operatore interviene live aggiungendo e sottraendo livelli visivi, maschere e contrasti cromatici, assecondando il gesto dei performer e trasformando lo scudo in un oggetto magico, un'estensione dinamica del corpo dell'attore.
+In questa fase centrale dello spettacolo, l’interazione si sviluppa su un piano performativo e simbolico, con un incremento del ritmo e una maggiore concentrazione sull’azione scenica.
+L’elemento principale è lo Scudo Beotico, al cui interno sono state integrate texture e pattern geometrici derivati dal sistema generativo sviluppato in TouchDesigner. Durante le scene 7 e 9 lo scudo non viene utilizzato come elemento statico, ma come supporto per interventi visivi in tempo reale.
+Attraverso l’uso di Tagtool, l’operatore modifica dal vivo la composizione, intervenendo su livelli grafici, maschere e contrasti cromatici in relazione allo sviluppo della performance e ai movimenti dei performer. Il sistema si configura quindi come un dispositivo visivo interattivo, in cui la componente grafica viene continuamente ricalibrata durante l’azione scenica.
+
 
 <img alt="scena7" src="https://github.com/user-attachments/assets/e067f58f-a41c-4de5-a509-cbd0b4d634a3" />
 
@@ -142,7 +153,6 @@ https://github.com/user-attachments/assets/8be38a41-0b6b-40ec-b75d-660a9c65fd6e
 https://github.com/user-attachments/assets/08639156-a5c9-452b-8e84-4c38c9687ae7
 
 — _Tagtool scena 9_
-
 
 
 ### Schizzi
@@ -171,14 +181,15 @@ La Performance dei Pulsanti (Trigger): Ogni tasto fisico del controller è assoc
 Il Controllo Spaziale degli Slider (Fader): I potenziometri lineari gestiscono la spazializzazione del visual sulla griglia dello schermo. Attraverso lo scorrimento dei fader, l'operatore controlla in tempo reale l'altezza della composizione, le dimensioni delle figure e la quantità di tasselli virtuali attivi. Questo ci permette di passare fluidamente dal minimalismo lineare della Scena 5 all'immersività totale della Scena 11, adattando l'architettura luminosa alle esigenze registiche del momento.
 
 
+Attraverso l’uso di Tagtool, lo Scudo Beotico è stato utilizzato come superficie attiva per la manipolazione dei livelli visivi. Il sistema si basa su un forte contrasto cromatico tra bianco e nero, utilizzato per aumentare la leggibilità delle stratificazioni e delle forme.
+L’intervento avviene attraverso la cancellazione selettiva degli strati superiori mediante l’uso dell'ipad e di una penna digitale utilizzando il tratto sottile. Attraverso gesti rapidi e casuali, vengono rimossi porzioni di livello grafico, rendendo progressivamente visibili gli strati sottostanti e attivando un processo di costruzione e decostruzione continua dell’immagine.
+Nella Scena 9 viene introdotto un ulteriore livello operativo attraverso l’uso di un tratto colorato, che consente di intervenire direttamente sugli spazi lasciati vuoti dagli scudi. In questa fase, il disegno si sovrappone alla performance dei danzatori, seguendo il movimento e l’andamento coreografico e integrandosi con l’azione scenica in tempo reale.
+
 ### Ecosistema Tecnologico: Software e Hardware
 
 L'infrastruttura tecnologica che sostiene il progetto fa dialogare la precisione del calcolo computazionale con la matericità della performance dal vivo.
 
-
 <img alt="DSCF0282" src="https://github.com/user-attachments/assets/7b77f591-634c-48c3-877e-e61d00d1e8ef" />
-
-
 	
 **Software**
 
@@ -191,7 +202,6 @@ TouchDesigner: Utilizzato come motore di calcolo computazionale per l'elaborazio
 — _Interfaccia della Patch di Touchdesigner_
 
 
-
 Tagtool: Impiegato come ambiente di live-painting e animazione estemporanea per le scene 7 e 9, fondamentale per la gestione della stratificazione dei livelli grafici proiettati sullo scudo scenografico.
 
 <img alt="scena9" src="https://github.com/user-attachments/assets/835a1ec9-e6e4-410e-b3a1-6ddbf9fc4d44" />
@@ -200,7 +210,6 @@ Tagtool: Impiegato come ambiente di live-painting e animazione estemporanea per 
 
 	
 **Hardware**
-
 
 Controller MIDI (Tastiera e Fader): L'interfaccia fisica di manipolazione e input che permette l'interazione uomo-macchina (HCI) in tempo reale, garantendo all'operatore un controllo espressivo, tattile e immediato sui parametri delle chladnis.
 
@@ -224,7 +233,6 @@ Pannelli per il Teatro d'Ombre (Scena 3): Piccoli dispositivi quadrati fustellat
 <img alt="DSCF1112" src="https://github.com/user-attachments/assets/092862a1-b2b0-4a0f-a394-610bfdac0b28" />
 
 <img alt="DSCF1162" src="https://github.com/user-attachments/assets/2f966a5b-e13b-4d3f-9561-7f298302994d" />
-
 
 
 ### Commento e conclusioni
