@@ -22,16 +22,15 @@ Giulia Biscetti (@[giuliabiscetti](https://github.com/giuliabiscetti)), Caterina
 ### Concept design
 
 #### Prime lavorazioni e proposte (fase divergente)
-Subito dopo la lettura approfondita della stesura dell'Edipo Re Tiranno, il primo passo concreto del gruppo è stato quello di mappare l'andamento del dramma attraverso la creazione di una timeline collettiva. Questa operazione è servita a stabilire una struttura solida di riferimento, unendo la progressione narrativa della storia ai vincoli dello spazio scenico. All'interno di questa timeline è stato inserito inserito e coordinato tutti gli elementi chiave necessari allo sviluppo dello spettacolo. La stesura di questa timeline iniziale è stata indispensabile: ha permesso a ciascuno di noi di avere una visione d'insieme chiara e condivisa dello spettacolo. Solo dopo aver definito questa griglia strutturale, ognuno di noi ha potuto iniziare a portare e sviluppare le macro-tematiche da ripetere nelle varie scene, aprendo la strada alla successiva fase di brainstorming e alla creazione del board dei cluster.
+Subito dopo la lettura approfondita della stesura dell'Edipo Re Tiranno, il primo passo concreto del gruppo è stato quello di mappare l'andamento del dramma attraverso la creazione di una timeline collettiva. Questa operazione è servita a stabilire una struttura solida di riferimento, unendo la progressione narrativa della storia ai vincoli dello spazio scenico. All'interno di questa timeline sono stati inseriti e coordinati tutti gli elementi chiave necessari allo sviluppo dello spettacolo. La stesura di questa timeline iniziale è stata indispensabile: ha permesso di avere una visione d'insieme chiara e condivisa dello spettacolo. Solo dopo aver definito questa griglia strutturale, il gruppo ha potuto iniziare a portare e sviluppare le macro-tematiche da ripetere nelle varie scene, aprendo la strada alla successiva fase di brainstorming e alla creazione del board dei cluster.
 
 <img width="24576" height="auto" alt="timeline" src="https://github.com/user-attachments/assets/6d1f9bb7-67a0-4884-9408-692949263beb" />
 
-<blockquote><em>prima timeline collettiva</em></blockquote>
+<blockquote><em>Prima timeline collettiva</em></blockquote>
 
-In seguito alla lettura approfondita della stesura dell’Edipo Re Tiranno, il gruppo ha avviato una fase di ricerca e brainstorming divergente per esplorare le macro-tematiche e le loro possibili traduzioni spaziali. Il lavoro si è concentrato inizialmente sulla scomposizione concettuale del dramma, identificando una premessa e un percorso evolutivo della figura di Edipo. Il gruppo si è aperto a un confronto collettivo in cui ciascun membro ha proposto delle macro-tematiche specifiche, pensate per potersi ripetere e sviluppare in modo coerente lungo più scene dello spettacolo. Per espandere la ricerca ed evitare di tralasciare sfumature importanti, abbiamo sentito l'esigenza di verificare se vi fossero altre tematiche latenti non ancora emerse nel primo brainstorming. A questo scopo abbiamo realizzato una sessione di mappatura approfondita costruendo un tabellone collettivo.
+In seguito alla lettura approfondita della stesura dell’Edipo Re Tiranno, il gruppo ha avviato una fase di ricerca e brainstorming divergente per esplorare le macro-tematiche e le loro possibili traduzioni spaziali. Il lavoro si è concentrato inizialmente sulla scomposizione concettuale del dramma, identificando una premessa e un percorso evolutivo della figura di Edipo. Il gruppo si è aperto a un confronto collettivo in cui ciascun membro ha proposto delle macro-tematiche specifiche, pensate per potersi ripetere e sviluppare in modo coerente lungo più scene dello spettacolo. Per espandere la ricerca ed evitare di tralasciare sfumature importanti, abbiamo sentito l'esigenza di verificare se vi fossero altre tematiche latenti non ancora emerse nel primo brainstorming. A questo è stata realizzata una sessione di mappatura approfondita costruendo un tabellone collettivo.
 
-Il lavoro sul board ci ha permesso di isolare e strutturare singole parole chiave e tematiche verticali, organizzandole meticolosamente all'interno di precise macro-categorie che definiscono l'intera architettura della performance (attori, suono, tecnologia...).
-Questo processo di clusterizzazione è stato fondamentale: l'esito di questo passaggio ha gettato le basi concrete per selezionare alcune tematiche da analizzare e far convergere tutto il processo creativo.
+Il lavoro sul board ha permesso di isolare e strutturare singole parole chiave e tematiche verticali, organizzandole meticolosamente all'interno di precise macro-categorie che definiscono l'intera architettura della performance (attori, suono, tecnologia...). Questo processo di clusterizzazione è stato fondamentale: l'esito di questo passaggio ha gettato le basi concrete per selezionare alcune tematiche da analizzare e far convergere tutto il processo creativo.
 
 <img width="24576" height="auto" alt="board cluster" src="https://github.com/user-attachments/assets/5dae9de3-db0f-4a72-a636-0ed163aee336" />
 
@@ -48,7 +47,7 @@ Proposta A - Lo Spazio Stratificato: Il progetto indaga la progressiva erosione 
 Proposta B - Il Sistema dei Monoliti Stratificati: L’identità di Edipo viene rappresentata come un sistema di monoliti solidi, stabili e apparentemente eterni. Durante la narrazione, questi elementi si fratturano e si svuotano, rivelando una verità interna fragile. La scenografia si trasforma in un paesaggio mentale: nella prima fase il monolite è solido e monumentale (simbolo del potere), nella seconda diventa trasparente tramite retroproiezione (svelando ombre umane o macerie al suo interno) e nella terza diventa superficie d'interazione per il disegno digitale tramite Tagtool.
 
 <img width="12240" height="auto" alt="ossessione" src="https://github.com/user-attachments/assets/388d98db-9876-4cd1-a971-f003712bbbe8" />
-<blockquote><em>analisi visiva sulla tematica dell'ossessione</em></blockquote>
+<blockquote><em>Analisi visiva sulla tematica dell'ossessione</em></blockquote>
 
 Parallelamente alla progettazione spaziale, l'indagine si è focalizzata sul tema dell'Ossessione, analizzandone i riferimenti artistici, psicologici e sensoriali per popolare il board tematico di cluster.
 
@@ -56,55 +55,55 @@ Il Metodo Paranoico-Critico (Dalí): L'ossessione viene intesa come la capacità
 
 La Cecità Mentale e il Loop: L'ossessione di Edipo si sviluppa come un loop logico legato al bisogno patologico di rispondere agli enigmi e scoprire la propria identità. Questo cerchio concentrico trova riscontro visivo nelle scale di Escher e nei labirinti circolari, culminando nel voyeurismo dell'orrore (sguardi frammentati, lenti d'ingrandimento deformanti, lo spioncino della verità).
 
-Texture e ripetizioni: Si è ipotizzato l'utilizzo della ripetizione ossessiva di un singolo oggetto (es. mucchi di macerie ripetuti cento volte) per schiacciare lo spazio. Per l'ossessione del lato animale si è guardato a textures animalia non figurative (pelle che muta, squame, microscopia di tessuti organici) per rappresentare la fragilità della carne.
+Texture e ripetizioni: Si è ipotizzato l'utilizzo della ripetizione ossessiva di un singolo oggetto (es. mucchi di macerie ripetuti) per schiacciare lo spazio. Per l'ossessione del lato animale si è guardato a textures animalia non figurative (pelle che muta, squame, microscopia di tessuti organici) per rappresentare la fragilità della carne.
 
-Subito dopo aver concluso le nostre ricerche individuali, abbiamo unito e condiviso tutte le immagini che ognuno di noi aveva raccolto. Questa operazione è avvenuta in modo molto rapido e istintivo: abbiamo accostato i diversi riferimenti visivi posizionandoli l'uno di fianco all'altro secondo criteri di assonanza immediata. Alcuni collegamenti sono nati per l'affinità di un determinato tema, altri per coerenza cromatica o di colore, e altri ancora per analogie concettuali o di atmosfera. Questo processo di accostamento veloce ha permesso alle diverse ricerche individuali di fondersi visivamente, facendo emergere in pochissimo tempo i primi veri e propri cluster visivi e le connessioni formali che avrebbero poi guidato lo sviluppo del progetto.
+Subito dopo aver concluso le ricerche individuali, il gruppo ha unito e condiviso tutte le immagini raccolte. Questa operazione è avvenuta in modo molto rapido e istintivo: sono stati accostati i diversi riferimenti visivi posizionandoli l'uno di fianco all'altro secondo criteri di assonanza immediata. Alcuni collegamenti sono nati per l'affinità di un determinato tema, altri per coerenza cromatica o di colore, e altri ancora per analogie concettuali o di atmosfera. Questo processo di accostamento veloce ha permesso alle diverse ricerche individuali di fondersi visivamente, facendo emergere in pochissimo tempo i primi veri e propri cluster visivi e le connessioni formali che avrebbero poi guidato lo sviluppo del progetto.
 
 <img width="11248" height="auto" alt="foto_raggruppo" src="https://github.com/user-attachments/assets/7c595503-20d2-43d4-8114-7b837ccd3798" />
 
-<blockquote><em>raggruppamento immagini condivise</em></blockquote>
+<blockquote><em>Raggruppamento immagini condivise</em></blockquote>
 
-Questo processo di accostamento veloce ci ha permesso, in un secondo momento, di analizzare e suddividere nel profondo tutte le immagini raccolte. Abbiamo iniziato a organizzare i riferimenti in gruppi simili tra loro, cercando di capire se anche attraverso il puro linguaggio visivo potessero emergere e crearsi nuove categorie concettuali a cui non avevamo pensato inizialmente.
+Questo processo di accostamento veloce ci ha permesso, in un secondo momento, di analizzare e suddividere nel profondo tutte le immagini raccolte. Il gruppo ha iniziato a organizzare i riferimenti in nuclei simili tra loro, cercando di capire se anche attraverso il puro linguaggio visivo potessero emergere e crearsi nuove categorie concettuali a cui non si era pensato inizialmente.
 
-Questo metodo di raggruppamento visivo ha svelato connessioni inaspettate: l'estetica di certe trame e atmosfere ha dato una forma concreta a concetti astratti, aiutandoci a definire meglio i confini delle nostre macro-tematiche e a strutturare i successivi cluster con una coerenza visiva molto più forte.
+Questo metodo di raggruppamento visivo ha svelato connessioni inaspettate: l'estetica di certe trame e atmosfere ha dato una forma concreta a concetti astratti, aiutando a definire meglio i confini delle macro-tematiche e a strutturare i successivi cluster con una coerenza visiva molto più forte.
 
 <img width="11248" height="auto" alt="foto_raggruppo2" src="https://github.com/user-attachments/assets/02b98f40-9a00-4953-a3b3-e65d416b7ded" />
 
-<blockquote><em>creazione di macro-tematiche</em></blockquote>
+<blockquote><em>Creazione di macro-tematiche</em></blockquote>
 
-Dall'analisi approfondita di questi gruppi di immagini e dal confronto tra le diverse categorie, è emerso chiaramente che una macro-tematica spiccava su tutte le altre per forza visiva e coerenza concettuale. Abbiamo deciso di isolare questo nucleo specifico e di nominarlo formalmente "macro" / "carne".
+Dall'analisi approfondita di questi gruppi di immagini e dal confronto tra le diverse categorie, è emerso chiaramente che una macro-tematica spiccava su tutte le altre per forza visiva e coerenza concettuale. Si è deciso di isolare questo nucleo specifico e di nominarlo formalmente "macro" / "carne".
 
 Questa tematica ha catalizzato l'attenzione del gruppo perché riusciva a sintetizzare perfettamente l'evoluzione drammaturgica dello spettacolo: la transizione dell'identità del re da una dimensione monumentale e distaccata a una condizione puramente biologica e vulnerabile. L'estetica viscerale e ravvicinata della carne, emersa prepotentemente attraverso il raggruppamento delle immagini, è diventata così il fulcro visivo ed espressivo da sviluppare nell'installazione finale.
 
 <img width="22528" height="auto" alt="foto_raggruppo3" src="https://github.com/user-attachments/assets/43e2ed40-c0b0-4629-b673-8c1dfa5bb58e" />
 
-<blockquote><em>nucleo individuato</em></blockquote>
+<blockquote><em>Nucleo individuato</em></blockquote>
 
 
 #### Esplorazione e co-design (fase convergente)
-Una volta individuata e isolata la macro-tematica principale, il lavoro del gruppo è passato da una fase di esplorazione a una fase di convergenza. Abbiamo ristretto il campo per concentrarci nello specifico su tre elementi viscerali e concettuali ben definiti, uniti dalla volontà di utilizzare una visione iper-ravvicinata e ingrandita (l'aspetto "macro") per realizzare i giochi visivi in tempo reale.
+Una volta individuata e isolata la macro-tematica principale, il lavoro del gruppo è passato da una fase di esplorazione a una fase di convergenza. È stato ristretto il campo per concentrarsi nello specifico su tre elementi viscerali e concettuali ben definiti, uniti dalla volontà di utilizzare una visione iper-ravvicinata e ingrandita (l'aspetto "macro") per realizzare i giochi visivi in tempo reale.
 
-Le tre direttrici specifiche su cui ci siamo focalizzati sono:
+Le tre direttrici specifiche su cui il gruppo si è focalizzato sono:
 
-La Carne e l'Identità Umana: l'interesse per la carne nasce dall'intenzione di demistificare la figura del protagonista. Edipo compie un percorso di caduta in cui, da sovrano semidio, viene riportato alla condizione di essere umano comune. Mostrare i tessuti interni, i muscoli e i tendini serve a svelare che il suo interno è identico al nostro: un espediente visivo per dimostrare allo spettatore che, sotto lo status e il mito, ognuno di noi è in realtà Edipo.
+La Carne e l'Identità Umana: l'interesse per la carne nasce dall'intenzione di demistificare la figura del protagonista. Edipo compie un percorso di caduta in cui, da sovrano, viene riportato alla condizione di essere umano comune. Mostrare i tessuti interni, i muscoli e i tendini serve a svelare che il suo interno è identico al nostro: un espediente visivo per dimostrare allo spettatore che, sotto lo status e il mito, ognuno di noi è in realtà Edipo.
 
-Il Lato Animale (Le Piume e le Ali): questo elemento esplora il legame profondo con la Sfinge, che rappresenta la parte bestiale, istintiva e parassitaria nascosta sotto la pelle del Re. Per tradurre visivamente questa sottomissione della razionalità all'istinto primordiale, ci siamo concentrati sullo studio macro di elementi zoologici non figurativi, come la cheratina, le textures delle scaglie e la stratificazione delle piume.
+Il Lato Animale (Le Piume e le Ali): questo elemento esplora il legame profondo con la Sfinge, che rappresenta la parte bestiale, istintiva e parassitaria nascosta sotto la pelle del Re. Per tradurre visivamente questa sottomissione della razionalità all'istinto primordiale, ci si è concentrati sullo studio macro di elementi animali non figurativi, come la texture delle ali e la stratificazione delle piume.
 
 La Muffa e la Decomposizione: la muffa interviene nella timeline dello spettacolo in corrispondenza del climax narrativo, ovvero nel momento in cui Edipo scopre la verità su se stesso. La proliferazione dei miceli e delle spore biologiche diventa la metafora visiva del suo "io" e delle sue certezze che vanno a sgretolarsi, mostrando la decomposizione psicologica e morale del personaggio attraverso una corruzione della materia scenica.
 
-L'idea di base per legare insieme questi tre elementi è stata fin da subito l'utilizzo dell'aspetto macro. Ci affascinava l'approccio metodologico di utilizzare visivamente l'effetto del microscopio per esplorare in profondità questi dettagli biologici, trasformandoli in textures e bio-architetture dinamiche capaci di reagire live durante l'azione teatrale. 
+L'idea di base per legare insieme questi tre elementi è stata fin da subito l'utilizzo dell'aspetto macro. Al gruppo affascinava l'approccio metodologico di utilizzare l'effetto del microscopio per esplorare in profondità questi dettagli biologici, trasformandoli in texture e bio-architetture dinamiche capaci di reagire live durante l'azione teatrale. 
 
 <img width="24576" height="auto" alt="Frame 2" src="https://github.com/user-attachments/assets/246ff396-05b8-41ec-8949-0ced6d73e41e" />
 
-<blockquote><em>individuazioni tematiche all'interno del nostro nucleo</em></blockquote>
+<blockquote><em>Individuazioni tematiche all'interno del nucleo</em></blockquote>
 
-Oltre al surrealismo di Dalí, un altro punto di riferimento fondamentale per la costruzione dell'immaginario visivo dello spettacolo è stato William Blake [4]. Se dal pittore spagnolo abbiamo ereditato il metodo paranoico-critico e la scomposizione del dettaglio, l'opera di Blake ci ha offerto una chiave di lettura potente per rappresentare la caduta spirituale e psicologica di Edipo. Nelle sue incisioni e nei suoi dipinti, Blake traduce la carne e i corpi umani non in senso meramente anatomico, ma come involucri attraversati da forze monumentali, divine e al contempo mostruose. Ci ha affascinato in particolare il modo in cui l'artista rappresenta la tensione muscolare, le torsioni anatomiche e la vulnerabilità dei corpi nudi di fronte al destino. Questo connubio tra il corpo organico e la dimensione mitica ci ha permesso di arricchire il tema della carne, elevandolo da semplice elemento biologico a simbolo universale della fragilità dell'uomo comune quando viene privato della sua maschera di potere.
+Oltre al surrealismo di Dalí, un altro punto di riferimento fondamentale per la costruzione dell'immaginario visivo dello spettacolo è stato William Blake [4]. Se dal pittore spagnolo è stato ereditato il metodo paranoico-critico e la scomposizione del dettaglio, l'opera di Blake ha offerto una chiave di lettura potente per rappresentare la caduta spirituale e psicologica di Edipo. Nelle sue incisioni e nei suoi dipinti, Blake traduce la carne e i corpi umani come involucri attraversati da forze monumentali, divine e al contempo mostruose. È affascinante in particolare il modo in cui l'artista rappresenta la tensione muscolare, le torsioni anatomiche e la vulnerabilità dei corpi nudi di fronte al destino. Questo connubio tra il corpo organico e la dimensione mitica ha permesso di arricchire il tema della carne, elevandolo da semplice elemento biologico a simbolo universale della fragilità dell'uomo comune quando viene privato della sua maschera di potere.
 
 <img width="600" height="auto" alt="WhatsApp Image 2026-06-23 at 12 02 35" src="https://github.com/user-attachments/assets/fd82b531-fea2-4601-8815-8d4291346274" />
 
 <blockquote><em> William Blake, The Great Red Dragon series (1805–1810)</em></blockquote>
 
-Dopo aver verticalizzato la ricerca sui tre elementi specifici (carne, muffa e piume), siamo ritornati sulla nostra timeline comune per tradurre l'analisi teorica in una struttura scenica concreta. Abbiamo così posizionato le tre tematiche all'interno delle scene in cui il loro significato simbolico e visivo risultava più coerente con l'andamento del dramma:
+Dopo aver verticalizzato la ricerca sui tre elementi specifici (carne, muffa e piume), il gruppo è ritornato sulla timeline comune per tradurre l'analisi teorica in una struttura scenica concreta. Sono state posizionate le tre tematiche all'interno delle scene in cui il loro significato simbolico e visivo risultava più coerente con l'andamento del dramma:
 
 Scena 1 (Il Lato Animale): Inserimento della texture macro delle piume e delle ali in concomitanza con l'apertura dello spettacolo, introducendo fin da subito il legame latente con la Sfinge e l'istinto animale che abita lo spazio.
 
@@ -114,18 +113,18 @@ Scena 12 (La Carne): Collocazione dei tessuti viscerali, muscolari e dei tendini
 
 <img width="24576" height="auto" alt="del-2026-opening+convergente" src="https://github.com/user-attachments/assets/213ba5b3-0e3c-4662-81d4-05589cffb96d" />
 
-<blockquote><em>timeline finale</em></blockquote>
+<blockquote><em>Timeline finale</em></blockquote>
 
 ### Prototipazione 
-Una volta stabilita la corrispondenza tra le tematiche e la timeline scenica, siamo passati alla fase operativa di prototipazione per testare l'efficacia visiva dei materiali scelti. Abbiamo quindi introdotto l'uso del microscopio per effettuare delle prove fisiche e reali direttamente sulla materia organica, raccogliendo e analizzando campioni concreti delle tre categorie:
+Una volta stabilita la corrispondenza tra le tematiche e la timeline scenica, si è passati alla fase operativa di prototipazione per testare l'efficacia visiva dei materiali scelti. È stato introdotto l'uso del microscopio per effettuare delle prove fisiche e reali direttamente sulla materia organica, raccogliendo e analizzando campioni concreti delle tre categorie:
 
-Carne Cruda: abbiamo testato textures di carne, tendini e tessuti muscolari per osservare come le fibre e le venature venissero deformate dall'ingrandimento ottico, cercando l'impatto viscerale necessario per la scena finale.
+Carne Cruda: abbiamo testato texture di carne, e tessuti muscolari per osservare come le fibre e le venature venissero deformate dall'ingrandimento ottico, cercando l'impatto viscerale necessario per la scena finale.
 
 Muffa: sono stati analizzati campioni di muffe e processi di decomposizione organica per studiare la ramificazione dei miceli e la densità delle spore, osservando come la materia si corrompeva sotto la lente.
 
-Piume: abbiamo raccolto e osservato piume e strutture biologiche volatili per analizzare la stratificazione geometrica delle piume e il loro comportamento sotto diverse angolazioni di luce.
+Piume: abbiamo raccolto e osservato piume e strutture biologiche volatili per analizzare la stratificazione geometrica delle piume e il loro comportamento sotto diverse angolazioni.
 
-Queste sessioni di micro-fotografia e sperimentazione dal vivo sono state fondamentali per comprendere la resa morfologica dei materiali a livello macro, fornendoci il database visivo e la sensibilità estetica necessari prima di traslare l'intero processo all'interno del flusso digitale in tempo reale.
+Queste sessioni di micro-fotografia e sperimentazione dal vivo sono state fondamentali per comprendere la resa morfologica dei materiali a livello macro, fornendo il database visivo e la sensibilità estetica necessari prima di traslare l'intero processo all'interno del flusso digitale in tempo reale.
 
 
 <img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 34 21-gif-manuale" src="https://github.com/user-attachments/assets/211511b6-10f3-458c-b55e-d5c9feb061b2" />
@@ -145,19 +144,16 @@ Queste sessioni di micro-fotografia e sperimentazione dal vivo sono state fondam
 
 <img width="268" height="auto" alt="WhatsApp Video 2026-05-12 at 17 46 24-gif-manuale" src="https://github.com/user-attachments/assets/e5d7d6f3-24d5-4be5-9629-9fdaff22b63d" />
 
-<blockquote><em>prove con il microscopio</em></blockquote>
+<blockquote><em>Prove con il microscopio</em></blockquote>
 
 
-Durante le prove reali con il microscopio, ci siamo resi conto che le immagini e le textures organiche ottenute direttamente dai materiali reali non funzionavano come speravamo nel contesto della performance teatrale. Essendo elementi vivi e ingranditi a livello macro, risultavano visivamente troppo caotici, instabili e movimentati. Questa eccessiva complessità visiva sullo schermo avrebbe finito per catalizzare l'attenzione, distogliendo e distraendo il pubblico dal lavoro degli attori e dalla recitazione sul palco. Per risolvere questo problema e riprendere il controllo della scena, abbiamo cercato una soluzione che potesse mantenere l'ispirazione biologica ma in una forma più controllata e stilizzata. Abbiamo quindi deciso di abbandonare il microscopio e di introdurre Tagtool. Questa scelta ha cambiato completamente il flusso di lavoro: invece di subire il movimento incontrollato della materia reale, Tagtool ci ha permesso di utilizzare il disegno live e il gesto grafico digitale sul touch screen per simulare linee e forme semplici in profondità. In questo modo, l'intervento dell'interfaccia digitale fa da filtro, traducendo le tematiche della carne, della muffa e delle piume in bio-architetture coerenti che accompagnano la narrazione senza mai sovrastare la presenza fisica degli attori.
+Durante le prove reali con il microscopio le immagini e le texture organiche ottenute direttamente dai materiali reali non funzionavano come previsto nel contesto della performance teatrale. Essendo elementi vivi e ingranditi a livello macro, risultavano visivamente troppo caotici, instabili e movimentati. Questa eccessiva complessità visiva sullo schermo avrebbe finito per catalizzare l'attenzione, distogliendo e distraendo il pubblico dal lavoro degli attori e dalla recitazione sul palco. Per risolvere questo problema e riprendere il controllo della scena, si è cercata una soluzione che potesse mantenere l'ispirazione biologica ma in una forma più controllata e stilizzata. È stato quindi deciso di abbandonare il microscopio e di introdurre Tagtool. Questa scelta ha cambiato completamente il flusso di lavoro: invece di subire il movimento incontrollato della materia reale, Tagtool ha permesso di utilizzare il disegno live e il gesto grafico digitale sul touch screen per simulare linee e forme semplici in profondità. In questo modo, l'intervento dell'interfaccia digitale fa da filtro, traducendo le tematiche della carne, della muffa e delle piume in bio-architetture coerenti che accompagnano la narrazione senza mai sovrastare la presenza fisica degli attori.
 
 
-### Sperimentazione tra Tagtool e Stream Diffusion
-L'introduzione di Tagtool ha aperto ufficialmente la fase di sviluppo tecnico del sistema interattivo. Abbiamo collegato l'output del disegno live a Stream Diffusion, un motore di intelligenza artificiale real-time operante all'interno di TouchDesigner.
+### Sperimentazione tra Tagtool e StreamDiffusion
+L'introduzione di Tagtool ha aperto ufficialmente la fase di sviluppo tecnico del sistema interattivo. È stato collegato l'output del disegno live a StreamDiffusion, un motore di intelligenza artificiale real-time operante all'interno di TouchDesigner.
 
-In questo modo, il gesto grafico digitale eseguito sul touch screen ha smesso di essere un semplice tratto bidimensionale ed è diventato il canale di input, l'impalcatura strutturale, per la generazione guidata dell'IA. 
-L’obiettivo non era soltanto produrre immagini decorative, ma verificare come il gesto manuale potesse attivare e trasformare texture visive coerenti con l’evoluzione narrativa di Edipo Re Tiranno: dalla presenza enigmatica della Sfinge alla contaminazione progressiva, fino alla rivelazione e alla disgregazione finale dell’identità di Edipo.
-
-Sono stati esplorati diversi segni, pattern e prompt, osservando la relazione tra qualità del tratto, densità del disegno, movimento e immagini generate. In particolare, sono stati selezionati tre immaginari principali: piume, muffe e carne. Le immagini di riferimento sono state sviluppate attraverso prompt dedicati, orientati rispettivamente alla formazione di piume realistiche in movimento, alla crescita microscopica di muffe giallo-ocra e a una materia organica composta da muscoli e tendini.
+In questo modo, il gesto grafico digitale eseguito sul touch screen ha smesso di essere un semplice tratto bidimensionale ed è diventato il canale di input, l'impalcatura strutturale, per la generazione guidata dell'IA.  L’obiettivo non era soltanto produrre immagini decorative, ma verificare come il gesto manuale potesse attivare e trasformare texture visive coerenti con l’evoluzione narrativa di Edipo Re Tiranno: dalla presenza enigmatica della Sfinge alla contaminazione progressiva, fino alla rivelazione e alla disgregazione finale dell’identità di Edipo. Sono stati esplorati diversi segni, pattern e prompt, osservando la relazione tra qualità del tratto, densità del disegno, movimento e immagini generate. In particolare, sono stati selezionati tre immaginari principali: piume, muffe e carne. Le immagini di riferimento sono state sviluppate attraverso prompt dedicati, orientati rispettivamente alla formazione di piume realistiche in movimento, alla crescita microscopica di muffe giallo-ocra e a una materia organica composta da muscoli e tendini.
 
 Il primo prototipo è stato progettato per la scena 1, associata alla Sfinge. A partire da segni disegnati live, il sistema genera un campo visivo di piume che progressivamente riempie l’intero schermo. Le piume vengono animate e successivamente rimpicciolite, lasciando spazio a un nuovo ciclo di formazione: un loop che richiama l’enigma, il movimento e la natura ambigua della figura della Sfinge.
 
@@ -173,7 +169,7 @@ https://vimeo.com/1203551883?share=copy&fl=sv&fe=ci
 
 https://vimeo.com/1203551917?share=copy&fl=sv&fe=ci
 
-<blockquote><em>prototipi</em></blockquote>
+<blockquote><em>Prototipi</em></blockquote>
 
 
 <img width="268" height="auto" alt="WhatsApp Video 2026-06-22 at 16 39 43-gif-manuale" src="https://github.com/user-attachments/assets/a426f737-42cd-481d-8242-b54f21082fe6" />
