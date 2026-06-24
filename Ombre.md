@@ -50,12 +50,19 @@ Da questo studio sono state delineate quattro macro-proposte iniziali:
 Oltre ai collegamenti logici da adottare, sono state ragionate delle suggestioni da quella che era la prospettiva del lavoro di concettualizzazione del progetto in sé. Le suggestioni ricavate sono state le seguenti.
 
 `"Tiresia ha un trucco nero e ampio sugli occhi (come cenere)"`
+
 `"Orma/Traccia"`
+
 `"Preciso"`
+
 `"Monolite 2001"`
+
 `"Voglio fargli vedere gli occhi della Sfinge"`
+
 `"Mistico"`
+
 `"Cent'anni di solitudine, tutto crolla quando scopre la verità della sua famiglia"`
+
 `"Astratta"`
 
 Dalle suggestioni qui riportate, si è proceduto ragionando su sinonimi, proposte pratiche, esempi reali e immagini generate da IA.
