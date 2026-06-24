@@ -33,7 +33,7 @@ La fase iniziale di ideazione del concept è partita da un'analisi dell'opera, f
 
 — _moodboard iniziale_
 
-A partire da questi temi è stata avviata una ricerca visiva, raccogliendo riferimenti provenienti da differenti ambiti del design, dell’arte e delle arti performative. L’obiettivo era comprendere come ciascun concetto potesse essere tradotto attraverso linguaggi, materiali, forme e atmosfere differenti. Successivamente la ricerca si è ampliata assumendo un carattere più aperto e associativo: sono stati raccolti immagini, installazioni, spettacoli teatrali, locandine, opere artistiche, riferimenti musicali e sonori, oltre a parole chiave e suggestioni legate sia all’universo di _*Edipo Re Tiranno_* sia al linguaggio teatrale contemporaneo.
+A partire da questi temi è stata avviata una ricerca visiva, raccogliendo riferimenti provenienti da differenti ambiti del design, dell’arte e delle arti performative. L’obiettivo era comprendere come ciascun concetto potesse essere tradotto attraverso linguaggi, materiali, forme e atmosfere differenti. Successivamente la ricerca si è ampliata assumendo un carattere più aperto e associativo: sono stati raccolti immagini, installazioni, spettacoli teatrali, locandine, opere artistiche, riferimenti musicali e sonori, oltre a parole chiave e suggestioni legate sia all’universo di _Edipo Re Tiranno_ sia al linguaggio teatrale contemporaneo.
 
 <img alt="blossom" src="https://github.com/user-attachments/assets/c43d1635-5e4a-42b8-a664-49c4f5a8a9aa" />
 
