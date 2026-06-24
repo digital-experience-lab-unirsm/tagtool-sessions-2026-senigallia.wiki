@@ -194,19 +194,45 @@ This story shows shadow people coming and going between the virtual scene and th
 
 Continuing with this work, I have developed a new augmented shadow device. The device is capable of performing augmented reality that is more sophisticated, and larger in scale, containing wider range of content. Because of the many possibilities, I am likely to develop this device and make various art works from now on. “Hello, Shadow !” is the first trial. With these expectations, the theme of the work is an encounter with the shadow world. I intended the users to make eye contact with the virtual human of the shadow world. Particularly, in order to observe the shadows properly, the users have to find the proper position of the lighting device. In the process, the users find fun from exploring the hidden features between the multiple layers of the shadow. Such an interaction rule is a new attempt".
 
-<img width="290" height="auto" src="https://urlz.li/3d68ffb2" />
-<img width="290" height="auto" src="https://urlz.li/20f1380b" />
+<img width="290" height="auto" src="https://urlz.li/3d68ffb2" /> <img width="290" height="auto" src="https://urlz.li/20f1380b" />
 
 ### Filosofia di progetto
-<img width="140" height="auto" src="https://urlz.li/6c5b12f6" />
-<img width="140" height="auto" src="https://urlz.li/c6f1adb6" />
-<img width="140" height="auto" src="https://urlz.li/ba0e54a1" />
-<img width="140" height="auto" src="https://urlz.li/d4c052fa" />
-<img width="140" height="auto" src="https://urlz.li/469ad93e" />
-<img width="140" height="auto" src="https://urlz.li/dc4b9c75" />
+<img width="140" height="auto" src="https://urlz.li/6c5b12f6" /> <img width="140" height="auto" src="https://urlz.li/c6f1adb6" />
+<img width="140" height="auto" src="https://urlz.li/ba0e54a1" /> <img width="140" height="auto" src="https://urlz.li/d4c052fa" />
+<img width="140" height="auto" src="https://urlz.li/469ad93e" /> <img width="140" height="auto" src="https://urlz.li/dc4b9c75" />
+<blockquote><em>Estratto di una raccolta di progetti e suggestioni reali</em></blockquote>
 
-![alt](https://urlz.li/901efedc)
-![alt](https://urlz.li/a60a25f5)
+L'ombra rappresenta tutto ciò che non riconosciamo o non accettiamo di noi: desideri, impulsi, emozioni, ma anche qualità positive che abbiamo represso perché non coerenti con l'immagine che vogliamo dare di noi (la cosiddetta "persona", cioè la maschera sociale).
+
+`Ciò che rimuoviamo o neghiamo`
+
+`Concetti "negativi" come rabbia, invidia, egoismo`
+
+`Concetti "positivi" non sviluppati come creatività, spontaneità, forza`
+
+<img width="140" height="auto" src="https://urlz.li/b12747ee" /> <img width="140" height="auto" src="https://urlz.li/8c326218" />
+<img width="140" height="auto" src="https://urlz.li/4b8a2d73" /> <img width="140" height="auto" src="https://urlz.li/616a9c8f" />
+<img width="140" height="auto" src="https://urlz.li/573a74f2" /> <img width="140" height="auto" src="https://urlz.li/c5a76d73" />
+<blockquote><em>Estratto di una raccolta di progetti e suggestioni reali</em></blockquote>
+
+Jung sottolinea che l'ombra non è "il male": è semplicemente la parte inconsapevole della nostra personalità.
+
+Trasponendo questo concetto in Edipo Re Tiranno, le ombre proiettate sui teli diventano la manifestazione visiva di questo lato rimosso del protagonista.
+
+Non saranno quindi semplici riflessi, ma presenze autonome che esprimono ciò che Edipo nega.
+
+`Colpa`
+
+`Violenza`
+
+`Verità nascosta`
+
+<img width="140" height="auto" src="https://urlz.li/abeccf08" /> <img width="140" height="auto" src="https://urlz.li/1b6291c7" />
+<img width="140" height="auto" src="https://urlz.li/d691acfd" /> <img width="140" height="auto" src="https://urlz.li/25ab1dbf" />
+<img width="140" height="auto" src="https://urlz.li/157b7210" /> <img width="140" height="auto" src="https://urlz.li/45016199" />
+<blockquote><em>Estratto di una raccolta di progetti e suggestioni reali</em></blockquote>
+
+<!-- <img width="580" height="auto" src="https://urlz.li/a60a25f5" /> -->
 
 ## Prototipazione
 Fase Esecutiva: Sviluppo Morfologico
