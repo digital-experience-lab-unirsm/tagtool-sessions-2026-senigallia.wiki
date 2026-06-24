@@ -95,7 +95,7 @@ Lo sviluppo progettuale delle vele prende ispirazione dalle scenografie teatrali
 
 Sono state così realizzate tre vele, ognuna caratterizzata da una forma e da una struttura di sostegno differenti; le geometrie mantengono linee morbide che richiamano la figura circolare, pur diversificandosi tra loro.
 
-L'uso delle vele è stato concepito sia in funzione riflettente sia come "trappola di luce", ovvero come superficie scenica capace di catturare e trattenere i segni luminosi retroproiettati. Per la costruzione della struttura è stato utilizzato un filo di ferro con diametro di 2.7 mm, modellato e giuntato tramite uncini per chiudere le sagome circolari.
+L'uso delle vele è stato concepito sia in funzione riflettente sia come "trappole di luce", ovvero come superficie scenica capace di catturare e trattenere i segni luminosi retroproiettati. Per la costruzione della struttura è stato utilizzato un filo di ferro con diametro di 2.7 mm, modellato e giuntato tramite uncini per chiudere le sagome circolari.
 
 La scelta del rivestimento ha richiesto una ricerca approfondita sui materiali, mirata a individuare un tessuto che riflettesse la luce, fosse elastico e, al contempo, permettesse una retroproiezione ottimale senza arrecare disturbo visivo agli spettatori. La scelta è ricaduta sulla Lycra, materiale che soddisfa pienamente tutti i requisiti tecnici. Il tessuto è stato infine ancorato al filo di ferro attraverso una cucitura continua, con punti distanziati di circa 0,5 cm l'uno dall'altro.
 
@@ -146,34 +146,38 @@ Questa fase di sperimentazione ha costituito un passaggio fondamentale per la de
 ## Il progetto finale: Trappole di Luce
 
 ### Introduzione
-Il progetto consiste in un'installazione scenografica composta da tre trappole di luce: strutture leggere realizzate in tessuto elastico e filo di ferro che funzionano contemporaneamente come elementi scenici e superfici di proiezione.
-L'obiettivo è creare uno spazio scenico dinamico in cui luce, immagini e performer interagiscono costantemente, generando configurazioni visive sempre differenti. Le trappole di luce diventano così un dispositivo capace di modificare la percezione della scena e supportare i temi di trasformazione, rivelazione e ambiguità presenti nella narrazione teatrale.
+Il progetto consiste in un'installazione scenografica composta da tre "trappole di luce": strutture leggere realizzate in tessuto elastico e filo di ferro che funzionano contemporaneamente come elementi scenici e superfici di proiezione. L'obiettivo è creare uno spazio scenico dinamico in cui luce, immagini e performer interagiscono costantemente, generando configurazioni visive sempre differenti.
+
+Le "trappole di luce" diventano così un dispositivo capace di modificare la percezione della scena e supportare i temi di trasformazione, rivelazione e ambiguità presenti nella narrazione teatrale.
 
 ### Interazione
-Durante la performance i "movimentatori" manipolano le strutture nello spazio, modificandone posizione e orientamento. Le proiezioni si adattano alle superfici tessili, frammentandosi, sovrapponendosi e deformandosi in base alla configurazione delle trappole di luce.
-I performer diventano parte integrante del sistema visivo, influenzando attraverso il movimento la composizione delle immagini e l'esperienza dello spettatore.
+Durante la performance, i "movimentatori" manipolano le strutture nello spazio - modificandone posizione e orientamento. Le proiezioni si adattano alle superfici tessili, frammentandosi, sovrapponendosi e deformandosi in base alla configurazione delle "trappole di luce". I performer diventano parte integrante del sistema visivo, influenzando attraverso il movimento la composizione delle immagini e l'esperienza dello spettatore.
 
 ### Esperienza
-L'esperienza scenica si sviluppa attraverso una continua trasformazione dello spazio. Le trappole di luce vengono introdotte sulla scena come elementi sospesi che definiscono una prima configurazione spaziale. Con l'attivazione delle proiezioni, le superfici tessili iniziano ad accogliere immagini, texture e segni luminosi che ne modificano costantemente l'aspetto.
-Nel corso della performance le strutture vengono spostate, sovrapposte e ricomposte dai "movimentatori", generando nuove relazioni tra spazio, luce e immagine. Ogni configurazione produce differenti effetti percettivi e livelli di profondità visiva, trasformando la scenografia in un sistema dinamico e in continua evoluzione.
+L'esperienza scenica si sviluppa attraverso una continua trasformazione dello spazio. Le "trappole di luce" vengono introdotte sulla scena come elementi sospesi che definiscono una prima configurazione spaziale. Con l'attivazione delle proiezioni, le superfici tessili iniziano ad accogliere immagini, texture e segni luminosi che ne modificano costantemente l'aspetto.
+
+Nel corso della performance le strutture vengono spostate, sovrapposte e ricomposte dai "movimentatori", generando nuove relazioni tra spazio, luce e immagine. Ogni configurazione produce differenti effetti percettivi e livelli di profondità visiva, trasformando la scenografia in un sistema dinamico e in continua evoluzione. 
+
 Lo spettatore assiste così a una costante alternanza tra riconoscibilità e astrazione, in cui corpi, ombre e proiezioni convivono nello stesso ambiente. Il dialogo tra elementi fisici e contenuti digitali crea un'esperienza immersiva, rendendo progressivamente più sfumato il confine tra materia, luce e immagine.
 
 ### Funzionalità
-Le trappole di luce costituiscono il nucleo del sistema scenografico. Grazie alla loro mobilità e alla capacità di accogliere proiezioni, trasformano continuamente lo spazio teatrale e generano nuove configurazioni visive.
+Le "trappole di luce" costituiscono il nucleo del sistema scenografico. Grazie alla loro mobilità e alla capacità di accogliere proiezioni, trasformano continuamente lo spazio teatrale e generano nuove configurazioni visive.
+
 L'interazione tra strutture, performer e contenuti digitali produce un ambiente in cui nessun elemento rimane statico. Le immagini si adattano alle variazioni della scena, contribuendo alla costruzione della drammaturgia visiva e rafforzando la relazione tra corpo, spazio e pubblico.
+
 Il risultato è una scenografia mutevole e irripetibile, capace di evolversi durante l'intera performance attraverso il dialogo continuo tra movimento, luce e proiezione.
 
 ### Tecnologia
 COMPONENTE FISICA:
-La scenografia è composta da tre trappole di luce di differenti dimensioni, realizzate attraverso una struttura perimetrale in filo di ferro modellato a mano e rivestita da una superficie in tessuto elastico. La scelta di questi materiali nasce dall'esigenza di ottenere elementi estremamente leggeri, facilmente movimentabili dai performer e allo stesso tempo adatti a ricevere le proiezioni luminose.
+La scenografia è composta da tre "trappole di luce" di differenti dimensioni, realizzate attraverso una struttura perimetrale in filo di ferro modellato a mano e rivestita da una superficie in tessuto elastico. La scelta di questi materiali nasce dall'esigenza di ottenere elementi estremamente leggeri, facilmente movimentabili dai performer e allo stesso tempo adatti a ricevere le proiezioni luminose.
 
-Le forme organiche e irregolari delle trappole di luce richiamano membrane sospese o frammenti in continua trasformazione. A differenza di uno schermo tradizionale, le loro superfici non sono rigide né perfettamente piane, ma presentano curvature e tensioni differenti che modificano costantemente il comportamento della luce e delle immagini proiettate.
+Le forme organiche e irregolari delle "trappole di luce" richiamano membrane sospese o frammenti in continua trasformazione. A differenza di uno schermo tradizionale, le loro superfici non sono rigide né perfettamente piane, ma presentano curvature e tensioni differenti che modificano costantemente il comportamento della luce e delle immagini proiettate.
 
-Le strutture vengono sostenute e animate direttamente dai "movimentatori" che durante la performance ne controllano posizione, orientamento e configurazione nello spazio. Attraverso il movimento e la manipolazione degli elementi scenici, i performer modificano continuamente la forma percepita delle trappole di luce, creando assetti sempre differenti. Le strutture possono essere avvicinate, allontanate, sovrapposte o inclinate, dando origine a nuove composizioni spaziali e a superfici di proiezione in costante cambiamento.
+Le strutture vengono sostenute e animate direttamente dai "movimentatori" che durante la performance ne controllano posizione, orientamento e configurazione nello spazio. Attraverso il movimento e la manipolazione degli elementi scenici, i performer modificano continuamente la forma percepita delle "trappole di luce", creando assetti sempre differenti. Le strutture possono essere avvicinate, allontanate, sovrapposte o inclinate, dando origine a nuove composizioni spaziali e a superfici di proiezione in costante cambiamento.
 
-Questa dinamica trasforma le trappole di luce in elementi performativi oltre che scenografici. I "movimentatori" non si limitano infatti a interagire con esse, ma ne diventano parte integrante, contribuendo attivamente alla costruzione dell'immagine scenica. Ogni variazione nella disposizione delle strutture genera nuove relazioni tra luce, corpo e proiezione, producendo configurazioni visive sempre diverse.
+Questa dinamica trasforma le "trappole di luce" in elementi performativi oltre che scenografici. I "movimentatori" non si limitano infatti a interagire con esse, ma ne diventano parte integrante, contribuendo attivamente alla costruzione dell'immagine scenica. Ogni variazione nella disposizione delle strutture genera nuove relazioni tra luce, corpo e proiezione, producendo configurazioni visive sempre diverse.
 
-Grazie alla loro leggerezza e flessibilità, le trappole di luce permettono quindi di trasformare continuamente lo spazio scenico, creando un ambiente dinamico in cui scenografia e azione performativa diventano un unico sistema espressivo.
+Grazie alla loro leggerezza e flessibilità, le "trappole di luce" permettono quindi di trasformare continuamente lo spazio scenico, creando un ambiente dinamico in cui scenografia e azione performativa diventano un unico sistema espressivo.
 
 COMPONENTE DIGITALE:
 Per la componente digitale è stato utilizzato Tagtool Pro (versione per iPad), strumento che ha consentito la realizzazione di disegni e animazioni dal vivo successivamente retroproiettati sulle superfici tessili. La scelta della retroproiezione ha permesso di integrare il linguaggio grafico direttamente all'interno delle "trappole di luce", trasformandole in superfici narrative capaci di visualizzare emozioni, tensioni e processi di svelamento.
@@ -213,7 +217,7 @@ _Link al video su Vimeo: https://vimeo.com/1202412989_
 <blockquote><em>I "Tagtooler" durante la scena 13, foto e video delle prove</em></blockquote>
 
 ### Risultati
-L'installazione "Trappole di luce" ha dimostrato come l'integrazione tra strutture fisiche e disegno dal vivo possa amplificare significativamente l'impatto drammaturgico di un'opera classica. Dal punto di vista materico, la Lycra ha risposto in modo eccellente alle esigenze tecniche: attraverso la retroproiezione, il tessuto ha trattenuto la luce in modo ottimale, restituendo immagini con una buona definizione. Al contempo, la conformazione delle strutture ha garantito la presenza in scena dei "movimentatori", sebbene il mantenimento in sospensione dei supporti abbia richiesto loro un notevole sforzo fisico nel corso della performance.
+L'installazione ha dimostrato come l'integrazione tra strutture fisiche e disegno dal vivo possa amplificare significativamente l'impatto drammaturgico di un'opera classica. Dal punto di vista materico, la Lycra ha risposto in modo eccellente alle esigenze tecniche: attraverso la retroproiezione, il tessuto ha trattenuto la luce in modo ottimale, restituendo immagini con una buona definizione. Al contempo, la conformazione delle strutture ha garantito la presenza in scena dei "movimentatori", sebbene il mantenimento in sospensione dei supporti abbia richiesto loro un notevole sforzo fisico nel corso della performance.
 
 Dal punto di vista visivo e narrativo, la differenziazione del linguaggio grafico sviluppata in fase di prototipazione si è confermata estremamente efficace sul palco. I codici visivi assegnati ai singoli personaggi sono risultati chiaramente leggibili per il pubblico, riuscendo a tradurre con successo le dinamiche di svelamento e le tensioni psicologiche insite nella tragedia. Particolarmente d'impatto è risultata la scena 8, l'avvicinamento fisico delle vele ha generato un'unica grande tela dinamica. In questo frangente, la gestione spaziale da parte dei "movimentatori" è stata cruciale: è stato infatti necessario coordinare i movimenti con precisione millimetrica poiché, con la sovrapposizione dei tessuti, si è generata in scena un'ombra reciproca che ha modificato la pulizia visiva dell'immagine.
 
@@ -239,12 +243,13 @@ In definitiva, la resa della scena ha confermato la validità del percorso metod
 
 ### Commento e conclusioni
 
-Il progetto ha permesso di esplorare il rapporto tra scenografia, luce e immagine digitale attraverso un sistema performativo capace di trasformare continuamente lo spazio scenico. Le trappole di luce si sono dimostrate strumenti efficaci per creare configurazioni visive mutevoli e per favorire l'interazione tra performer, proiezioni e pubblico.
+Il progetto ha permesso di esplorare il rapporto tra scenografia, luce e immagine digitale attraverso un sistema performativo capace di trasformare continuamente lo spazio scenico. Le "trappole di luce" si sono dimostrate strumenti efficaci per creare configurazioni visive mutevoli e per favorire l'interazione tra performer, proiezioni e pubblico.
 
-Durante la fase di sperimentazione sono emerse alcune criticità legate principalmente alla gestione fisica delle strutture. I "movimentatori", dovendo sostenere le trappole di luce per periodi prolungati, sono soggetti a un progressivo affaticamento. 
-Con un tempo di sviluppo maggiore sarebbe stato possibile progettare delle impugnature integrate nel perimetro delle strutture, migliorandone l'ergonomia e facilitandone la movimentazione durante la performance. Un ulteriore sviluppo avrebbe riguardato l'integrazione di elementi sonori all'interno delle trappole di luce, ispirati al funzionamento dei tamburelli, attraverso l'inserimento di piccoli componenti lungo il perimetro capaci di produrre suoni durante il movimento. Questa soluzione avrebbe arricchito l'esperienza performativa aggiungendo una dimensione sonora direttamente collegata all'azione scenica.
+Durante la fase di sperimentazione sono emerse alcune criticità legate principalmente alla gestione fisica delle strutture. I "movimentatori", dovendo sostenere le "trappole di luce" per periodi prolungati, sono soggetti a un progressivo affaticamento. 
 
-Dal punto di vista strutturale, sarebbe stato inoltre interessante sviluppare supporti autoportanti dedicati a ciascuna trappola di luce, così da consentirne l'utilizzo anche in assenza dei "movimentatori". Parallelamente, si sarebbe potuta progettare una struttura unica capace di sostenere contemporaneamente tutti e tre gli elementi, offrendo nuove possibilità compositive e facilitando l'allestimento della scena.
+Con un tempo di sviluppo maggiore sarebbe stato possibile progettare delle impugnature integrate nel perimetro delle strutture, migliorandone l'ergonomia e facilitandone la movimentazione durante la performance. Un ulteriore sviluppo avrebbe riguardato l'integrazione di elementi sonori all'interno delle "trappole di luce", ispirati al funzionamento dei tamburelli, attraverso l'inserimento di piccoli componenti lungo il perimetro capaci di produrre suoni durante il movimento. Questa soluzione avrebbe arricchito l'esperienza performativa aggiungendo una dimensione sonora direttamente collegata all'azione scenica.
+
+Dal punto di vista strutturale, sarebbe stato inoltre interessante sviluppare supporti autoportanti dedicati a ciascuna "trappola di luce", così da consentirne l'utilizzo anche in assenza dei "movimentatori". Parallelamente, si sarebbe potuta progettare una struttura unica capace di sostenere contemporaneamente tutti e tre gli elementi, offrendo nuove possibilità compositive e facilitando l'allestimento della scena.
 
 Nonostante queste criticità, il progetto ha dimostrato come elementi scenografici semplici e leggeri possano diventare dispositivi performativi complessi, capaci di generare un dialogo dinamico tra corpo, luce, immagine e spazio. Le possibili evoluzioni individuate rappresentano interessanti direzioni future per ampliare ulteriormente le potenzialità espressive e interattive del sistema.
 
