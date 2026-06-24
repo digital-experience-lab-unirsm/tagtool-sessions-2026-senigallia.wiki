@@ -7,7 +7,7 @@
 `Svelamento`, `Tensione`, `Dinamismo`, `Frattura`
 
 ### Crediti
-Giulia Rutigliani (@[GiuliaRutigliani](https://github.com/GiuliaRutigliani)), Alessia Pace (@[alessiapace2002-hue](https://github.com/alessiapace2002-hue)), Federica Zonta (@[federicazonta](https://github.com/federicazonta)), Lorenzo Magrinelli (@[nickname GitHub](#url))
+Giulia Rutigliani (@[GiuliaRutigliani](https://github.com/GiuliaRutigliani)), Alessia Pace (@[alessiapace2002-hue](https://github.com/alessiapace2002-hue)), Federica Zonta (@[federicazonta](https://github.com/federicazonta)), Lorenzo Magrinelli (@[lorenzomagrinelli](https://github.com/lorenzomagrinelli))
 
 ### Icona dell'intervento
 <img width="300" height="300" alt="icona_veli" src="https://github.com/user-attachments/assets/f7b120af-db11-4929-b4b6-575a89da4691" />
