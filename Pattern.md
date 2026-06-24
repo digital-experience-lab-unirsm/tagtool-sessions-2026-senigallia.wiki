@@ -60,7 +60,7 @@ La fase convergente ha portato a raccogliere le riflessioni iniziali sulla ripet
 
 — _scudo beotico_
 
-- ** Il Confessionale e i Pattern Geometrici nelle Religioni**: L'indagine sulle "gabbie culturali" ha spinto il gruppo a esplorare l'architettura dello spazio sacro e le sue geometrie costrittive. Lo studio si è focalizzato sul confessionale come luogo di riconciliazione e isolamento. In seguito, la ricerca visiva si è quindi estesa ai pattern geometrici presenti nelle diverse religioni e manufatti storici, rintracciando trame ricorsive simili nelle ceramiche a figure nere in stile Tanagra<sup>4</sup>, negli idoli preellenici "a campana" decorati con motivi geometrici e nelle fibule in bronzo della Beozia<sup>5</sup>. Queste textures del sacro offrono la base per uno spazio scenico reticolare, capace di evocare visivamente i vincoli e i tabù che imprigionano i corpi dei personaggi.
+- **Il Confessionale e i Pattern Geometrici nelle Religioni**: L'indagine sulle "gabbie culturali" ha spinto il gruppo a esplorare l'architettura dello spazio sacro e le sue geometrie costrittive. Lo studio si è focalizzato sul confessionale come luogo di riconciliazione e isolamento. In seguito, la ricerca visiva si è quindi estesa ai pattern geometrici presenti nelle diverse religioni e manufatti storici, rintracciando trame ricorsive simili nelle ceramiche a figure nere in stile Tanagra<sup>4</sup>, negli idoli preellenici "a campana" decorati con motivi geometrici e nelle fibule in bronzo della Beozia<sup>5</sup>. Queste textures del sacro offrono la base per uno spazio scenico reticolare, capace di evocare visivamente i vincoli e i tabù che imprigionano i corpi dei personaggi.
 
 <img alt="Screenshot 2026-06-07 155352" src="https://github.com/user-attachments/assets/5626dad7-2b47-4440-ac6f-d1dcf85e6d57" />
 
@@ -73,7 +73,7 @@ La fase convergente ha portato a raccogliere le riflessioni iniziali sulla ripet
 — _inspo Chladni_
 
 
--** L'eco come struttura della ripetizione**: Il concetto di eco è stato approfondito attraverso una ricerca sulla ricorsività acustica, prendendo in esame soundscape, musica elettronica, sistemi di delay e processi di propagazione del suono (ispirandosi al design e alla pulizia formale di BC Speakers<sup>11</sup>). Nel corso dello sviluppo progettuale si è scelto di non lavorare direttamente sul piano sonoro, ma di trasferire queste riflessioni all'interno del linguaggio visivo. L'eco è stato quindi interpretato come ripetizione, sovrapposizione e ritorno della forma. Questa riflessione ha inoltre contribuito alla scelta delle scene su cui intervenire, concentrando l'attenzione sui momenti in cui è presente il coro.
+-**L'eco come struttura della ripetizione**: Il concetto di eco è stato approfondito attraverso una ricerca sulla ricorsività acustica, prendendo in esame soundscape, musica elettronica, sistemi di delay e processi di propagazione del suono (ispirandosi al design e alla pulizia formale di BC Speakers<sup>11</sup>). Nel corso dello sviluppo progettuale si è scelto di non lavorare direttamente sul piano sonoro, ma di trasferire queste riflessioni all'interno del linguaggio visivo. L'eco è stato quindi interpretato come ripetizione, sovrapposizione e ritorno della forma. Questa riflessione ha inoltre contribuito alla scelta delle scene su cui intervenire, concentrando l'attenzione sui momenti in cui è presente il coro.
 
 
 ### Prototipazione 
