@@ -279,6 +279,9 @@ Hélène Breschand, OCCAM OCEAN XIV. Disponibile su: https://www.youtube.com/wat
 
 Aphex Twin, Stone In Focus. Disponibile su: https://www.youtube.com/watch?v=q86g1aop6a8&list=RDq86g1aop6a8&start_radio=1
 
+Boards of Canada, Tape 05. Disponibile su: https://www.youtube.com/watch?v=6bghDcbzfEU&list=RD6bghDcbzfEU&start_radio=1
+
+Laurie Spiegel, Waveshaper TV Ep.6 (Part 1 of 3: Bell Labs). Disponibile su: https://www.youtube.com/watch?v=zLd1RUDmX6w
 -------
 
 ## Note
