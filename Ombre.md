@@ -319,6 +319,13 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum fini
 <img width="290" height="auto" src="https://urlz.li/258e7eab" />
 <img width="290" height="auto" src="https://urlz.li/57c5efce" />
 
+## Video
+### Prove preliminari
+
+
+### Spettacolo finale
+
+
 ## Commento e conclusioni
 
 
