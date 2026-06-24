@@ -235,6 +235,8 @@ Pannelli per il Teatro d'Ombre (Scena 3): Piccoli dispositivi quadrati fustellat
 <img alt="DSCF1162" src="https://github.com/user-attachments/assets/2f966a5b-e13b-4d3f-9561-7f298302994d" />
 
 
+
+
 ### Commento e conclusioni
 
 Il filo che tiene insieme l'intero progetto è la ripetizione, intesa non come semplice espediente visivo ma come struttura narrativa. Le gabbie culturali che attraversano l'Edipo non vengono mai dichiarate apertamente: si accumulano, si sovrappongono e finiscono per costruire un sistema inevitabile. È da questa idea che siamo partiti per sviluppare la nostra proposta scenografica.
