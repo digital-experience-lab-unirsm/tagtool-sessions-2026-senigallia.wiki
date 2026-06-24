@@ -96,6 +96,15 @@ Questa sezione illustra la ricerca visiva volta a definire l'identità e l'impro
 <img width="107" height="auto" src="https://urlz.li/d7f5256a" /> <img width="107" height="auto" src="https://urlz.li/f71f0c74" />
 <img width="107" height="auto" src="https://urlz.li/e863bb13" /> <img width="107" height="auto" src="https://urlz.li/a027da6a" />
 <img width="107" height="auto" src="https://urlz.li/3edf1bde" /> <img width="107" height="auto" src="https://urlz.li/571b5c6e" />
+<blockquote><em>Estratto della moodboard di riferimento</em></blockquote>
+
+Un passaggio cruciale di questa fase è stata la transizione dal concept teorico allo sviluppo pratico per la messa in scena. Si è proceduto ad analizzare la struttura dell'opera, valutando
+
+`Le tempistiche e le necessità di ogni singola scena`
+
+`I materiali ottimali da impiegare`
+
+`La cinetica e la movimentazione delle ombre sul palco`
 
 <img width="107" height="auto" src="https://urlz.li/d7286c5d" /> <img width="107" height="auto" src="https://urlz.li/ca206325" />
 <img width="107" height="auto" src="https://urlz.li/a0d74d80" /> <img width="107" height="auto" src="https://urlz.li/9485cd7f" />
@@ -106,20 +115,20 @@ Questa sezione illustra la ricerca visiva volta a definire l'identità e l'impro
 <img width="107" height="auto" src="https://urlz.li/456cbb29" /> <img width="107" height="auto" src="https://urlz.li/75195acb" />
 <img width="107" height="auto" src="https://urlz.li/0e371baf" /> <img width="107" height="auto" src="https://urlz.li/118c7d3d" />
 <img width="107" height="auto" src="https://urlz.li/f5cbebf2" /> <img width="107" height="auto" src="https://urlz.li/a15695af" />
-
-<img width="107" height="auto" src="https://urlz.li/cb9e884b" /> <img width="107" height="auto" src="https://urlz.li/1fb39f2a" />
-
-![alt](https://urlz.li/ce1503f1) <blockquote><em>Moodboard di riferimento realizzata in Figma</em></blockquote>
-
-Un passaggio cruciale di questa fase è stata la transizione dal concept teorico allo sviluppo pratico per la messa in scena. Si è proceduto ad analizzare la struttura dell'opera, valutando
-
-`Le tempistiche e le necessità di ogni singola scena`
-
-`I materiali ottimali da impiegare`
-
-`La cinetica e la movimentazione delle ombre sul palco`
+<blockquote><em>Estratto della moodboard di riferimento</em></blockquote>
 
 Questo processo ha richiesto una pianificazione rigorosa dello spazio di lavoro, costringendo il gruppo ad affrontare una notevole criticità progettuale: la necessità di calibrare e definire l'intero intervento alla cieca, senza aver mai potuto effettuare un sopralluogo preventivo all'interno del teatro.
+
+<img width="107" height="auto" src="https://urlz.li/cb9e884b" /> <img width="107" height="auto" src="https://urlz.li/1fb39f2a" />
+<img width="107" height="auto" src="https://urlz.li/6f321f56" /> <img width="107" height="auto" src="https://urlz.li/3f075836" />
+<img width="107" height="auto" src="https://urlz.li/093940e0" /> <img width="107" height="auto" src="https://urlz.li/7a824ad6" />
+<img width="107" height="auto" src="https://urlz.li/34563263" /> <img width="107" height="auto" src="https://urlz.li/cb35838a" />
+
+<img width="107" height="auto" src="https://urlz.li/9ddfda6f" /> <img width="107" height="auto" src="https://urlz.li/ffa0abf9" />
+<img width="107" height="auto" src="https://urlz.li/84b6565e" /> <img width="107" height="auto" src="https://urlz.li/82a4b12e" />
+<img width="107" height="auto" src="https://urlz.li/bd5c65af" /> <img width="107" height="auto" src="https://urlz.li/ad4d9583" />
+<img width="107" height="auto" src="https://urlz.li/402a7326" /> <img width="107" height="auto" src="https://urlz.li/76f17d3b" />
+<blockquote><em>Estratto della moodboard di riferimento</em></blockquote>
 
 ### Casi Studio
 #### <em><u>Moun - Teatro Gioco Vita</u></em>
