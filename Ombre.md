@@ -294,6 +294,8 @@ Con passo felpato, due figure misteriose sorreggono due torce, con luce diffusa.
 
 Compare una figura indistinta. Poi ne compare una seconda. No, è una a composta. Ancora no, sono due figure che si sovrappongono. Una si ingrandisce e una rimpicciolisce, quasi che fanno venire mal di testa questi cambi di nitidezza.
 
+Nel frattempo, quelli che sembrano degli omini iniziano a comparire in alto. Si muovono, senza guardare alle due figure che stanno mutando le ombre.
+
 Si va avanti ad oltranza, fino a che, con dei movimenti indistinti, un'ombra sparisce, il proiettore scoperto nuovamente, e di nuovo, vuoto sullo sfondo.
 
 #### Scena 7
@@ -312,9 +314,6 @@ La gestione dell'illuminazione ha rappresentato una delle sfide tecniche più co
 Durante i test è emersa inoltre la necessità imprescindibile di impiegare esclusivamente fonti a LED singolo diretto. L'uso di fari da cantiere, caratterizzati da LED disposti a griglia, causava infatti una frammentazione dell'ombra e una drastica perdita di definizione sul muro finale. Un ulteriore requisito tecnico ha riguardato il controllo dell'ottica: le torce utilizzate dovevano obbligatoriamente possedere un fascio luminoso regolabile per permettere agli operatori di calibrare in tempo reale la messa a fuoco e la nitidezza delle proiezioni. Sulla base di questi stringenti parametri, il setup definitivo ha previsto l'utilizzo di due torce principali da 800 lumen, affiancate da una terza torcia da 1000 lumen con funzione di riserva tecnica.
 
 A questo equipaggiamento sono stati infine aggiunti due faretti a luce diffusa, impiegati in modo strategico per le scene di apertura: azionati al momento del sollevamento dello schermo, questi fari generavano volutamente un effetto visivo di sfocatura estrema, essenziale per impedire al pubblico di decifrare immediatamente la conformazione del retropalco e preservare così la magia scenica.
-
-## Risultati
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas elementum finibus urna, eget hendrerit orci accumsan lobortis. Sed mattis sem non dolor porttitor commodo. Duis at bibendum nulla, vitae luctus justo. Nunc accumsan eget arcu et dictum. Mauris posuere justo eget purus vulputate, varius lacinia nisl hendrerit. Praesent velit magna, vehicula vel euismod nec, vehicula vel orci. Pellentesque interdum mollis porttitor. Pellentesque vel nisi sed dolor semper tempor. Praesent vel molestie sem.
 
 -------
 
