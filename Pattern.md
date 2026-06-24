@@ -19,7 +19,7 @@ Laura Pesenti (@[LP-ui](https://github.com/laurapesenti)), Camilla Pozzi (@[cami
 ### Concept design
 
 #### Prime lavorazioni e proposte
-La fase iniziale di ideazione del concept è partita da un'analisi approfondita di Edipo Re, finalizzata a individuare non soltanto gli eventi narrativi dell'opera, ma soprattutto gli strati tematici e simbolici che la attraversano. Da questa prima lettura sono emersi concetti quali destino, fede, colpa, identità, percezione, trasformazione e rapporto tra uomo e divino, intesi come possibili chiavi interpretative della tragedia. Ogni gruppo ha inoltre realizzato un lotus blossom iniziale per esplorare più a fondo ciò che l'opera poteva offrire.
+La fase iniziale di ideazione del concept è partita da un'analisi approfondita di Edipo Re^1, finalizzata a individuare non soltanto gli eventi narrativi dell'opera, ma soprattutto gli strati tematici e simbolici che la attraversano. Da questa prima lettura sono emersi concetti quali destino, fede, colpa, identità, percezione, trasformazione e rapporto tra uomo e divino, intesi come possibili chiavi interpretative della tragedia. Ogni gruppo ha inoltre realizzato un lotus blossom iniziale per esplorare più a fondo ciò che l'opera poteva offrire.
 
 <img alt="lb1" src="https://github.com/user-attachments/assets/bee5cafc-211d-4e0f-b487-167ca5c2061d" />
 
