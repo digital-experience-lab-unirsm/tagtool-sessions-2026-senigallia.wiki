@@ -198,12 +198,12 @@ Continuing with this work, I have developed a new augmented shadow device. The d
 <img width="290" height="auto" src="https://urlz.li/20f1380b" />
 
 ### Filosofia di progetto
-<img width="140" height="auto" src="https://urlz.li/2ac0c8d1" />
+<img width="140" height="auto" src="https://urlz.li/6c5b12f6" />
 <img width="140" height="auto" src="https://urlz.li/c6f1adb6" />
-<img width="140" height="auto" src="https://urlz.li/c1626515" />
-<img width="140" height="auto" src="https://urlz.li/909d2a57" />
-<img width="140" height="auto" src="https://urlz.li/bc2e812d" />
-<img width="140" height="auto" src="https://urlz.li/d125d41b" />
+<img width="140" height="auto" src="https://urlz.li/ba0e54a1" />
+<img width="140" height="auto" src="https://urlz.li/d4c052fa" />
+<img width="140" height="auto" src="https://urlz.li/469ad93e" />
+<img width="140" height="auto" src="https://urlz.li/dc4b9c75" />
 
 ![alt](https://urlz.li/901efedc)
 ![alt](https://urlz.li/a60a25f5)
