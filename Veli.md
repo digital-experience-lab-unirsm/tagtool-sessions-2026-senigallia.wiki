@@ -31,17 +31,17 @@ Le prime riflessioni progettuali hanno portato all'elaborazione di un concept ba
 
 https://github.com/user-attachments/assets/2858ad2a-fc51-49cb-b347-866d22049d68
 
-— _Bozzetti delle prime proposte di intervento per le scene dell'opera realizzate con Gemini (AI), fase divergente_
+<blockquote><em>Bozzetti delle prime proposte di intervento per le scene dell'opera realizzate con Gemini (AI), fase divergente</em></blockquote>
 
 Nel corso delle revisioni con il docente, l'attenzione si è progressivamente concentrata sul concetto di svelamento, riconosciuto come il nucleo concettuale più significativo dell'intera ricerca. Per approfondire questa direzione è stato realizzato un primo Lotus Blossom, che ha consentito di esplorare temi legati alla dimensione fisica dello spazio, alla presenza scenica, all'arte povera, al dietro le quinte, alla catarsi, al sipario e alla trasparenza. Successivamente è stato sviluppato un secondo Lotus Blossom a partire dalle riflessioni condivise con docente e attori - organizzato attorno ai temi di attori, mood, testo, suono, invisibile, tecnologia, spazio/scenografia e fisico/movimento.
 
 <img width="845" height="auto" alt="Lotus Blossom 1 - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/eb1c0683-b434-47d0-b970-12a9f67c8d47" />
 
-— _Primo Lotus Blossom realizzato su Figma, fase divergente_
+<blockquote><em>Primo Lotus Blossom realizzato su Figma, fase divergente</em></blockquote>
 
 <img width="845" height="auto" alt="Lotus Blossom 2 - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/d51fba52-bece-49fe-a958-44b0cb6e451f" />
 
-— _Secondo Lotus Blossom realizzato su Figma, fase divergente_
+<blockquote><em>Secondo Lotus Blossom realizzato su Figma, fase divergente</em></blockquote>
 
 L'approfondimento condotto attraverso questi strumenti di progettazione ha fatto emergere il concetto di velo come elemento centrale della ricerca. Il velo è stato interpretato sia come dispositivo scenografico sia come metafora della conoscenza, trovando un importante riferimento teorico nel concetto del Velo di Maya di Schopenhauer.
 
@@ -49,11 +49,11 @@ Parallelamente sono state sviluppate due moodboard di ricerca. La prima era fina
 
 <img width="850" height="auto" alt="Prima Moodboard fase divergente - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/1c8e4e90-8f0b-43e1-bc28-f7881b32de2e" />
 
-— _Prima Moodboard realizzata su Figma, fase divergente_
+<blockquote><em>Prima Moodboard realizzata su Figma, fase divergente</em></blockquote>
 
 <img width="850" height="auto" alt="Seconda Moodboard fase divergente - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/86255606-0bba-4f21-aa72-3145b86e226d" />
 
-— _Seconda Moodboard realizzata su Figma, fase divergente_
+<blockquote><em>Seconda Moodboard realizzata su Figma, fase divergente</em></blockquote>
 
 Prima della successiva suddivisione nei gruppi di progetto, le revisioni collettive hanno inoltre consolidato alcuni concetti chiave che sarebbero stati sviluppati dall’attuale gruppo "Veli": i veli come "trappole di luce", capaci di catturare e modellare la luce nello spazio scenico; la presenza di elementi mobili in grado di ridefinire la scena; e il tema dello svelamento come processo di rivelazione delle dimensioni emotive e interiori dei personaggi.
 
@@ -64,7 +64,7 @@ La ricerca si è concentrata inizialmente sull'individuazione di riferimenti vis
 
 <img width="850" height="auto" alt="Moodboard riferimenti visivi citati - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/956254b2-40dc-4d80-8cc3-6a957929946c" />
 
-— _Moodboard realizzata su Figma, riferimenti visivi citati_
+<blockquote><em>Moodboard realizzata su Figma, riferimenti visivi citati</em></blockquote>
 
 Parallelamente è stata esplorata la possibilità di introdurre una componente digitale attraverso la proiezione di veli virtuali sul fondale del palcoscenico. Questa ipotesi è stata tuttavia rapidamente abbandonata a favore di una soluzione maggiormente integrata con la scena: utilizzare le future strutture fisiche come superfici di proiezione. Tale scelta ha consentito di rafforzare il dialogo tra dimensione materiale e digitale, trasformando i veli in dispositivi capaci di accogliere luce, immagini ed elementi grafici direttamente all'interno dell'azione teatrale.
 
@@ -72,13 +72,13 @@ Per approfondire questa direzione sono state realizzate diverse moodboard dedica
 
 <img width="850" height="auto" alt="Moodboard materiali e forme vele - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/461db13e-47cc-493e-9382-1bed24d613ed" />
 
-— _Moodboard realizzata su Figma, riferimenti visivi per materiali e forme delle vele_
+<blockquote><em>Moodboard realizzata su Figma, riferimenti visivi per materiali e forme delle vele</em></blockquote>
 
 I veli sono stati quindi progressivamente interpretati come superfici narrative in grado di accompagnare il percorso dei personaggi, costruendo attesa e favorendo un processo di svelamento graduale. La luce e gli elementi grafici non venivano concepiti come semplici effetti scenici, ma come strumenti per dare forma visiva a dimensioni emotive e simboliche presenti nel testo.
 
 <img width="850" height="auto" alt="schizzi" src="https://github.com/user-attachments/assets/0521a07c-4ec6-4c82-8f11-51d604792694" />
 
-— _Bozzetti delle scene individuate per l'intervento progettuale_
+<blockquote><em>Bozzetti delle scene individuate per l'intervento progettuale</em></blockquote>
 
 
 In parallelo alla ricerca formale e visiva, il gruppo ha lavorato all'individuazione dei momenti chiave in cui l'intervento avrebbe potuto risultare maggiormente significativo. Attraverso confronti continui con il docente e con il regista sono state analizzate le diverse scene dell'opera teatrale, fino ad identificare: il prologo, la scena 6 e la scena 8 (successivamente estesa anche alla scena 8 bis) come i punti più adatti per sviluppare il concetto di svelamento.
@@ -89,7 +89,7 @@ Una volta definito il ruolo narrativo dell'intervento, la ricerca si è concentr
 
 <img width="850" height="auto" alt="IMG_5619 copia" src="https://github.com/user-attachments/assets/96543f88-c91e-44b4-a09b-b26240991e6b" />
 
-— _Fase di cucitura delle "Trappole di luce", prototipazione_
+<blockquote><em>Fase di cucitura delle "Trappole di luce", prototipazione</em></blockquote>
 
 Lo sviluppo progettuale delle vele prende ispirazione dalle scenografie teatrali, in cui grandi teli bianchi e irregolari venivano impiegati per conferire profondità, diversità e carattere alla scena. Successivamente, è stato condotto uno studio approfondito sugli oggetti di scena utilizzati da attori e movimentatori, con l'obiettivo di adattare l'elemento della vela al contesto specifico.
 
@@ -101,11 +101,11 @@ La scelta del rivestimento ha richiesto una ricerca approfondita sui materiali, 
 
 <img width="850" height="auto" alt="PHOTO-2026-05-25-18-39-00" src="https://github.com/user-attachments/assets/db805072-623e-4bac-a0bb-356a48f5b499" />
 
-— _Tipo di cucitura per le "Trappole di Luce", prototipazione_
+<blockquote><em>Tipo di cucitura per le "Trappole di Luce", prototipazione/em></blockquote>
 
 <img width="850" height="auto" alt="PHOTO-2026-05-26-19-53-07" src="https://github.com/user-attachments/assets/4909f62d-3a20-4bdf-8fc2-6a9f37d451f2" />
 
-— _Fase di cucitura delle "Trappole di luce", prototipazione_
+<blockquote><em>Fase di cucitura delle "Trappole di luce", prototipazione</em></blockquote>
 
 
 ### Sperimentazione del linguaggio grafico
@@ -115,13 +115,13 @@ La ricerca è stata avviata attraverso la costruzione di una moodboard visiva de
 
 <img width="850" height="auto" alt="Moodboard segni grafici parte 1 - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/0de57109-2a71-48d5-801c-4dbe0b4bafd4" />
 
-— _Moodboard realizzata su Figma, ricerca segni e simboli grafici prima parte_
+<blockquote><em>Moodboard realizzata su Figma, ricerca segni e simboli grafici prima parte</em></blockquote>
 
 Questo percorso ha portato all'individuazione di alcuni riferimenti artistici fondamentali per lo sviluppo del progetto. In particolare, le ricerche di Jackson Pollock, Osvaldo Cavandoli e soprattutto Wassily Kandinsky hanno contribuito alla definizione delle prime sperimentazioni. Il testo teorico Punto, linea, superficie di Kandinsky si è rivelato particolarmente significativo, poiché interpreta il segno grafico come un elemento dotato di una propria forza espressiva e narrativa. Questa prospettiva ha offerto una base teorica utile per associare specifiche qualità visive a stati emotivi e caratteristiche dei personaggi.
 
 <img width="850" height="auto" alt="Moodboard segni grafici parte 2 - Gruppo Veli_Digital Experience Lab" src="https://github.com/user-attachments/assets/4cb54359-b8f6-4255-9819-abee8d2349c6" />
 
-— _Moodboard realizzata su Figma, ricerca segni e simboli grafici seconda parte_
+<blockquote><em>Moodboard realizzata su Figma, ricerca segni e simboli grafici seconda parte</em></blockquote>
 
 Le prime sperimentazioni pratiche sono state realizzate attraverso lo strumento Tagtool Pro[4] (versione per iPad) e si sono concentrate principalmente sull'utilizzo di linee rette e linee curve. Una prima applicazione è stata sviluppata per la scena 6, nella quale le tre "trappole di luce" rappresentavano il trivio narrativo e scenico costituito dalla presenza di Creonte, Edipo e Giocasta. A ciascun personaggio è stato associato un diverso linguaggio grafico: per Creonte sono state sperimentate linee rette verticali, corte e ravvicinate, capaci di trasmettere stabilità e fermezza; per Edipo è stato invece sviluppato un reticolo di linee sovrapposte e irregolari, volto a rappresentare il tentativo di ricostruire una verità frammentata; per Giocasta sono state esplorate linee curve e avvolgenti, organizzate in forme circolari che richiamavano sia la dimensione materna sia il tema del destino che ritorna.
 
@@ -131,13 +131,13 @@ https://github.com/user-attachments/assets/a8d9a8e3-78f3-425a-8602-b5ee1a726218
 
 https://github.com/user-attachments/assets/2644ac80-2c0d-4307-a217-c6c88eb83581
 
-— _Sperimentazione segni grafici rispettivamente per Creonte, Edipo e Giocasta nella scena 6_
+<blockquote><em>Sperimentazione segni grafici rispettivamente per Creonte, Edipo e Giocasta nella scena 6</em></blockquote>
 
 Successivamente la sperimentazione si è estesa alla scena 8, immaginando l'avvicinamento delle tre strutture fino a formare un'unica superficie di proiezione. In questo contesto sono stati testati segni maggiormente ispirati alla ricerca di Kandinsky - composti da cerchi, linee, connessioni e forme in movimento. Attraverso semplici animazioni, questi elementi cercavano di visualizzare il processo di ricomposizione dell'identità di Edipo, rappresentando frammenti che si attraggono, si allontanano e si ricongiungono secondo dinamiche circolari legate al tema del fato.
 
 https://github.com/user-attachments/assets/f116f856-cb3a-47b7-b108-22bbf5c31219
 
-— _Sperimentazione segni grafici nella scena 8 (video velocizzato)_
+<blockquote><em>Sperimentazione segni grafici nella scena 8 (video velocizzato)</em></blockquote>
 
 Questa fase di sperimentazione ha costituito un passaggio fondamentale per la definizione del linguaggio visivo del progetto, fornendo le basi per le successive scelte grafiche adottate durante la performance dal vivo.
 
@@ -180,37 +180,37 @@ Per la componente digitale è stato utilizzato Tagtool Pro (versione per iPad), 
 
 Una delle principali criticità affrontate riguardava l'assenza di una mappatura fissa delle superfici di proiezione. Poiché le vele erano sostenute dai “movimentatori” e soggette a continui spostamenti e variazioni di tensione, una mappatura tradizionale sarebbe risultata inefficace. Per questo motivo è stata utilizzata la funzione AIM di Tagtool, che permette di individuare in tempo reale la posizione corretta del segno proiettato. Questo accorgimento ha consentito di mantenere il disegno all'interno delle superfici tessili, evitando dispersioni luminose e garantendo la sicurezza visiva del pubblico.
 
-Questa limitazione tecnica si è trasformata in una risorsa espressiva: il continuo aggiustamento del segno durante il disegno ha generato effetti visivi dinamici e imprevedibili che hanno contribuito a rafforzare il senso di instabilità e tensione emotiva presente nell'opera. La presenza simultanea di tre “tagtoolers”[5] ha inoltre favorito la sovrapposizione e il confronto tra segni differenti, generando composizioni in continua evoluzione.
+Questa limitazione tecnica si è trasformata in una risorsa espressiva: il continuo aggiustamento del segno durante il disegno ha generato effetti visivi dinamici e imprevedibili che hanno contribuito a rafforzare il senso di instabilità e tensione emotiva presente nell'opera. La presenza simultanea di tre “Tagtooler”[5] ha inoltre favorito la sovrapposizione e il confronto tra segni differenti, generando composizioni in continua evoluzione.
 
 <img width="1200" height="auto" alt="Screenshot 2026-06-18 alle 10 51 19" src="https://github.com/user-attachments/assets/9c13ce98-f516-4f7c-bdf0-856a0d2f9ffc" />
 
-Link al video su Vimeo: https://vimeo.com/1202412910
+_Link al video su Vimeo: https://vimeo.com/1202412910_
 
-— _Funzione AIM Tagtool applicata alla prima parte della scena 6, foto e video delle prove_
+<blockquote><em>Funzione AIM Tagtool applicata alla prima parte della scena 6, foto e video delle prove</em></blockquote>
 
 Nella scena 6 sono stati utilizzati linguaggi grafici distinti per ciascuna vela, derivati dalle precedenti sperimentazioni: linee verticali ravvicinate per Creonte, segni a raggiera organizzati in anelli concentrici per Edipo e movimenti circolari per Giocasta.
 
 <img width="1200" height="auto" alt="Screenshot 2026-06-18 alle 11 10 47" src="https://github.com/user-attachments/assets/31104336-6ed2-45e4-8131-502b067bc64c" />
 
-Link al video su Vimeo: https://vimeo.com/1202412962
+_Link al video su Vimeo: https://vimeo.com/1202412962_
 
-— _Tagtool applicato alla seconda parte della scena 6, foto e video delle prove_
+<blockquote><em>Tagtool applicato alla seconda parte della scena 6, foto e video delle prove</em></blockquote>
 
 Nella scena 8, invece, il disegno si è concentrato sulla ripetizione ossessiva del motivo dell'occhio - simbolo della rivelazione e dello svelamento dell'identità del protagonista. La vicinanza delle tre “trappole di luce” ha inoltre permesso di costruire una composizione unitaria, all'interno della quale un'animazione circolare tremolante evocava la forma di una pupilla. L'effetto ricercato era quello di un grande occhio collettivo che osserva la scena e accompagna il momento culminante della presa di coscienza di Edipo. 
 
 <img width="1200" height="auto" alt="Screenshot 2026-06-18 alle 11 11 57" src="https://github.com/user-attachments/assets/4c0c5090-a267-4670-9dbd-ddff569fbb69" />
 
-Link al video su Vimeo: https://vimeo.com/1202412977
+_Link al video su Vimeo: https://vimeo.com/1202412977_
 
-— _Tagtool applicato alla scena 8, foto e video delle prove_
+<blockquote><em>Tagtool applicato alla scena 8, foto e video delle prove</em></blockquote>
 
 Oltre alle scene direttamente progettate dal gruppo, la componente digitale è stata messa a disposizione dell'intera produzione - contribuendo alla realizzazione degli interventi di live-drawing presenti anche nelle scene 3, 7, 9, 10 e 13.
 
 <img width="1200" height="auto" alt="Screenshot 2026-06-18 alle 11 13 10" src="https://github.com/user-attachments/assets/9e903288-1fbe-4129-bbac-0f59f6cf0654" />
 
-Link al video su Vimeo: https://vimeo.com/1202412989
+_Link al video su Vimeo: https://vimeo.com/1202412989_
 
-— _Tagtoolers scena 13, foto e video delle prove_
+<blockquote><em>I "Tagtooler" durante la scena 13, foto e video delle prove</em></blockquote>
 
 ### Risultati
 L'installazione "Trappole di luce" ha dimostrato come l'integrazione tra strutture fisiche e disegno dal vivo possa amplificare significativamente l'impatto drammaturgico di un'opera classica. Dal punto di vista materico, la Lycra ha risposto in modo eccellente alle esigenze tecniche: attraverso la retroproiezione, il tessuto ha trattenuto la luce in modo ottimale, restituendo immagini con una buona definizione. Al contempo, la conformazione delle strutture ha garantito la presenza in scena dei "movimentatori", sebbene il mantenimento in sospensione dei supporti abbia richiesto loro un notevole sforzo fisico nel corso della performance.
@@ -226,6 +226,7 @@ In definitiva, la resa della scena ha confermato la validità del percorso metod
 
 ### Foto e video
 <img width="1200" height="auto" alt="DSCF0991" src="https://github.com/user-attachments/assets/1259719e-f609-492b-88d4-c840eab870d1" />
+
 <img width="1200" height="auto" alt="DSCF1061" src="https://github.com/user-attachments/assets/b488e484-7d26-4cb4-b0e9-8399061cef58" />
 
 <img width="1200" height="auto" alt="DSCF1004" src="https://github.com/user-attachments/assets/1461dd8b-4e0f-49ed-bbf4-62d25cbbd358" />
@@ -233,11 +234,6 @@ In definitiva, la resa della scena ha confermato la validità del percorso metod
 <img width="1200" height="auto" alt="DSCF1097" src="https://github.com/user-attachments/assets/2c79e096-e2f1-42e0-b976-8b98744fddb4" />
 
 <img width="1200" height="auto" alt="DSCF1099" src="https://github.com/user-attachments/assets/1bed5d4c-99ac-4143-b1ec-eed4b0ec1cbf" />
-
-
-
-
-
 
 
 
@@ -283,4 +279,4 @@ Nonostante queste criticità, il progetto ha dimostrato come elementi scenografi
 2. "Movimentatori", termine utilizzato per indicare i performer incaricati di movimentare e riposizionare gli elementi scenografici durante la rappresentazione teatrale. Diversamente dagli attori che interpretano i personaggi dell'opera, i movimentatori svolgono una funzione performativa e di supporto alla costruzione dello spazio scenico. Nel presente progetto il termine si riferisce, in particolare, ai performer che hanno gestito e animato le "trappole di luce" durante le scene selezionate.
 3. Live-drawing, termine utilizzato per indicare i performer incaricati di movimentare e riposizionare gli elementi scenografici durante la rappresentazione teatrale. Diversamente dagli attori che interpretano i personaggi dell'opera, i movimentatori svolgono una funzione performativa e di supporto alla costruzione dello spazio scenico. Nel presente progetto il termine si riferisce, in particolare, ai performer che hanno gestito e animato le "trappole di luce" durante le scene selezionate.
 4. Tagtool Pro, software e sistema di live visual performance sviluppato dal collettivo austriaco OMAi (Open Minded Art), progettato per la creazione e la proiezione di disegni e animazioni in tempo reale attraverso dispositivi mobili, in particolare iPad. Nel presente progetto è stato utilizzato per realizzare le attività di live-drawing e le retroproiezioni sulle "trappole di luce", integrando la componente digitale all'interno della performance teatrale.
-5. “Tagtoolers”, termine utilizzato per indicare i performer addetti all'utilizzo di Tagtool Pro durante la rappresentazione. Il loro compito consiste nel produrre in tempo reale contenuti grafici e animazioni, sia attraverso pratiche di live-drawing sia mediante l'integrazione con strumenti di arte generativa supportati dall'intelligenza artificiale, contribuendo alla costruzione della dimensione visiva della performance.
+5. "Tagtooler”, termine utilizzato per indicare i performer addetti all'utilizzo di Tagtool Pro durante la rappresentazione. Il loro compito consiste nel produrre in tempo reale contenuti grafici e animazioni, sia attraverso pratiche di live-drawing sia mediante l'integrazione con strumenti di arte generativa supportati dall'intelligenza artificiale, contribuendo alla costruzione della dimensione visiva della performance.
