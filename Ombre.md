@@ -333,7 +333,15 @@ https://github.com/user-attachments/assets/ef9dfc99-5401-4b2c-94df-7645fe8c45a7
 <blockquote><em>Riprese realizzate dal prof. Emanuele Lumini</em></blockquote>
 
 ## Commento e conclusioni
+Riuscire a trasporre l'idea scritta solo su carta in campo sembrava essere un'impresa "titanica" (riprendendo anche la provenienza del gruppo universitario). Risulta evidente come diverse idee e desideri siano stati molto compressi nell'ottica di una effettiva realizzazione pratica di progetto.
 
+Eppure il risultato finale è riuscito nel suo intento di conferire un ulteriore livello di lettura alla messa in scena della tragedia dell'Edipo Re Tiranno di Sofocle. Soprattutto considerato che, esclusa una scena, tutte le apparizioni sono state gestite con un approccio analogico, quindi completamente di responsabilità propria. Non si poteva ricorrere alla scusa del "bug" di programma, o di incompatibilità hardware/software. Le ombre erano reali e proprie di chi le ha maneggiate.
+
+Sicuramente, trattandosi di un'operazione analogica, diversi inciampi e piccoli errori sono stati presenti, non poteva essere perfetto. Sicuramente un ausilio maggiore della tecnologia (utilizzata per altre scene curate da altri membri esterni al gruppo), che andasse di pari passo con l'analogico, avrebbe contribuito positivamente alla buona riuscita del progetto.
+
+Ma probabilmente è stato anche questo il bello: per quanto tutto fosse programmato e pensato su carta, comunque sia il fattore umano e psicologico del momento era ciò che è stato messo in scena. E da determinati piccoli errori ne sono usciti risultati soddisfacenti e coerenti con quella che era la situazione.
+
+D'altronde la parola "tragedia" può accodarsi nella stessa frase in cui ci possono essere le parole "instabilità", "sorpresa", o con l'idea di un progetto programmato che a prescindere non poteva realizzarsi candido e perfetto come previsto per fattori esterni (come direbbero le tragedie e i miti greci, "il fato").
 
 -------
 
