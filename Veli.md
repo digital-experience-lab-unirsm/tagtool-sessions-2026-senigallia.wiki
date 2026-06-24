@@ -91,11 +91,11 @@ Una volta definito il ruolo narrativo dell'intervento, la ricerca si è concentr
 
 — _Fase di cucitura delle "Trappole di luce", prototipazione_
 
-Lo sviluppo progettuale delle vele trae ispirazione dalle scenografie teatrali, in cui grandi teli bianchi e irregolari venivano impiegati per conferire profondità e carattere alla scena. Successivamente, è stato condotto uno studio approfondito sugli oggetti di scena utilizzati da attori e "movimentatori", con l'obiettivo di adattare l'elemento della vela al contesto specifico.
+Lo sviluppo progettuale delle vele prende ispirazione dalle scenografie teatrali, in cui grandi teli bianchi e irregolari venivano impiegati per conferire profondità, diversità e carattere alla scena. Successivamente, è stato condotto uno studio approfondito sugli oggetti di scena utilizzati da attori e movimentatori, con l'obiettivo di adattare l'elemento della vela al contesto specifico.
 
-Sono state così realizzate tre vele, ciascuna caratterizzata da una forma e da una struttura di sostegno differenti; le geometrie mantengono linee morbide che richiamano la figura circolare, pur diversificandosi tra loro.
+Sono state così realizzate tre vele, ognuna caratterizzata da una forma e da una struttura di sostegno differenti; le geometrie mantengono linee morbide che richiamano la figura circolare, pur diversificandosi tra loro.
 
-L'uso delle vele è stato concepito sia in funzione riflettente sia come "trappola di luce", ovvero come superficie scenica capace di catturare e trattenere i segni luminosi retroproiettati. Per la costruzione della struttura è stato utilizzato un filo di ferro con diametro di 2,7 mm, modellato e giuntato tramite uncini per chiudere le sagome circolari.
+L'uso delle vele è stato concepito sia in funzione riflettente sia come "trappola di luce", ovvero come superficie scenica capace di catturare e trattenere i segni luminosi retroproiettati. Per la costruzione della struttura è stato utilizzato un filo di ferro con diametro di 2.7 mm, modellato e giuntato tramite uncini per chiudere le sagome circolari.
 
 La scelta del rivestimento ha richiesto una ricerca approfondita sui materiali, mirata a individuare un tessuto che riflettesse la luce, fosse elastico e, al contempo, permettesse una retroproiezione ottimale senza arrecare disturbo visivo agli spettatori. La scelta è ricaduta sulla Lycra, materiale che soddisfa pienamente tutti i requisiti tecnici. Il tessuto è stato infine ancorato al filo di ferro attraverso una cucitura continua, con punti distanziati di circa 0,5 cm l'uno dall'altro.
 
