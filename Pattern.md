@@ -288,6 +288,7 @@ Stellar Tunnel (1985 full cassette) by Steve Brenner & Peter Gulch. Disponibile 
 Aphex Twin, Orphans. Disponibile su: https://www.youtube.com/watch?v=t2z2RDSGeR0&list=RD1RrsiGmLp_E&index=11
 
 Éliane Radigue, Adnos I. Disponibilità: https://www.youtube.com/watch?v=DCHLgLG22kQ
+
 -------
 
 ## Note
@@ -314,5 +315,5 @@ Il riferimento a B&C Speakers riguarda il progetto di comunicazione visiva e cos
 
 11. _Paul Bourke_ è un autore e ricercatore attivo nell’ambito della visualizzazione scientifica, della geometria computazionale e della modellazione tridimensionale. Il suo lavoro è collegato direttamente alle figure di Chladni perché ne studia e rappresenta la struttura come fenomeno geometrico e matematico: le vibrazioni sonore generano linee nodali e superfici di interferenza che possono essere calcolate, visualizzate e trasformate in pattern digitali. In questo senso, Bourke permette di leggere le figure di Chladni non solo come esperimenti acustici, ma come forme traducibili in modelli visivi, superfici computazionali e sistemi grafici.
 
-12. Nel modello riportato da Paul Bourke, una lastra quadrata viene descritta attraverso un’equazione che calcola i punti in cui due onde stazionarie si annullano tra loro: cos(c1 x) + cos(c2 y) + cos(c3 z) = 0.
+12. Nel modello riportato da _Paul Bourke_, una lastra quadrata viene descritta attraverso un’equazione che calcola i punti in cui due onde stazionarie si annullano tra loro: cos(c1 x) + cos(c2 y) + cos(c3 z) = 0.
 In questa formula, x e y indicano le coordinate sulla superficie della lastra, L rappresenta la dimensione del lato della lastra, mentre n e m sono numeri interi che determinano il modo di vibrazione. L’equazione individua le zone in cui la vibrazione è nulla, cioè le linee nodali. Nella prova fisica, la sabbia si deposita proprio su queste linee ferme, mentre viene spinta via dalle aree che vibrano di più. Cambiando i valori di n e m, cambiano anche i punti di annullamento della vibrazione e quindi si generano pattern diversi. La formula permette quindi di trasformare il comportamento del suono sulla materia in una struttura visiva calcolabile.
