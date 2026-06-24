@@ -43,7 +43,7 @@ Da questo studio sono state delineate quattro macro-proposte iniziali:
 
 `3 Veli`
 
-<span style="background-color: #f9d423; color: #000000;">4 Specchi</span>
+<span style="color: #1e90ff;">4 Specchi</span>
 
 <img width="auto" height="auto" src="https://urlz.li/7c40c9cb" /> <blockquote><em>Studio su parole chiave e possibili collegamenti logici</em></blockquote>
 <img width="auto" height="auto" src="https://urlz.li/dcbac685" /> 
