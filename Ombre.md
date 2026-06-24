@@ -43,15 +43,29 @@ Da questo studio sono state delineate quattro macro-proposte iniziali:
 
 `3 Veli`
 
-<span style="color: #1e90ff;">4 Specchi</span>
+`4 Specchi`
 
 <img width="auto" height="auto" src="https://urlz.li/7c40c9cb" /> <blockquote><em>Studio su parole chiave e possibili collegamenti logici</em></blockquote>
-<img width="auto" height="auto" src="https://urlz.li/dcbac685" /> 
+
+Oltre ai collegamenti logici da adottare, sono state ragionate delle suggestioni da quella che era la prospettiva del lavoro di concettualizzazione del progetto in sé. Le suggestioni ricavate sono state le seguenti.
+
+`"Tiresia ha un trucco nero e ampio sugli occhi (come cenere)"`
+`"Orma/Traccia"`
+`"Preciso"`
+`"Monolite 2001"`
+`"Voglio fargli vedere gli occhi della Sfinge"`
+`"Mistico"`
+`"Cent'anni di solitudine, tutto crolla quando scopre la verità della sua famiglia"`
+`"Astratta"`
+
+Dalle suggestioni qui riportate, si è proceduto ragionando su sinonimi, proposte pratiche, esempi reali e immagini generate da IA.
+
 <img width="auto" height="auto" src="https://urlz.li/0dc26b6d" />
-<img width="auto" height="auto" src="https://urlz.li/6f4aa8c1" />
+<img width="auto" height="auto" src="https://urlz.li/6f4aa8c1" /> <blockquote><em>Un estratto dei ragionamenti pratici e visivi adottati</em></blockquote>
+
 
 <img width="auto" height="auto" src="https://urlz.li/221e40e2" /> <blockquote><em>Ulteriore approfondimento sui collegamenti logici</em></blockquote>
-<img width="auto" height="auto" src="https://urlz.li/802ef9c5" />
+<img width="auto" height="auto" src="https://urlz.li/802ef9c5" /> <blockquote><em>Moodboard legate alle parole chiave "Monolite", "Ambiguità - Caos - Sfumature", "Rigidità - Movimento" e "Angoscia - Fluido"</em></blockquote>
 
 ## Esplorazione e co-design (fase convergente)
 
