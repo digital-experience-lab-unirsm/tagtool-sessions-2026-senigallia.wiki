@@ -264,11 +264,23 @@ In conclusione, Anatomia di un Re ha raggiunto l’obiettivo di trasformare la f
 ### Commento e conclusioni
 Durante la live session dello spettacolo, la pipeline tecnologica ha dimostrato una buona stabilità sistemica. L'integrazione del Tagtool ha permesso all'operatore di seguire l'andamento della performance sul palco, adattando il disegno al ritmo degli attori. Dal punto di vista del pubblico, l'equilibrio visivo è stato preservato: le forme generate non hanno costituito un elemento di distrazione, ma hanno agito come un'estensione astratta e biologica dello spazio scenico. La transizione cromatica e materica lungo le scene 1, 4 e 12 ha scandito efficacemente il declino del protagonista.
 
+Durante la live session sono emerse alcune criticità legate alla generazione delle immagini. In alcuni momenti, il sistema ha prodotto elementi non previsti, tra cui una forma riconducibile a un essere umano proiettato, simile a uno scheletro. Questo risultato non era coerente con l’immaginario visivo previsto, ma è stato corretto attraverso l’intervento diretto dell’operatore, cancellando parti dell’immagine e ridisegnando nuovi elementi grafici. Lo stesso tipo di correzione è stato applicato anche nella scena delle piume, dove l’aggiunta di ulteriori segni ha permesso di riportare la composizione verso una texture più coerente con la scenografia.
+
+Un’ulteriore criticità ha riguardato la luce del proiettore. Quando mancava lo schermo di retroproiezione la luce continuava comunque a essere visibile. Questa emissione luminosa residua risultava fastidiosa e interferiva con il pubblico
+
 ### Limiti e Criticità Tecniche
 Le principali criticità riscontrate hanno riguardato la calibrazione della latenza di StreamDiffusion all'interno di TouchDesigner. In alcuni passaggi concitati, il tempo di risposta della generazione generativa ha mostrato lievi scostamenti rispetto al tratto immediato del Tagtool. Inoltre, la gestione della luminosità delle texture organiche sullo schermo superiore ha richiesto correzioni repentine in regia per non interferire con il piano luci orientato sugli attori.
 
+Un altro degli aspetti che avrebbe potuto funzionare meglio riguarda l’organizzazione della regia. La presenza di postazioni separate per musica e proiezioni ha reso più difficile mantenere una sincronizzazione precisa tra audio, tempi di scena e grafiche. In alcuni momenti è stato quindi necessario procedere con una maggiore improvvisazione, adattando le proiezioni all’andamento dello spettacolo invece di seguire una scansione perfettamente coordinata.
+
+Dal punto di vista tecnico, sono emersi anche alcuni limiti legati alle prestazioni del sistema. L’utilizzo di un upscaler ad alta definizione, come un ingrandimento 4x, avrebbe potuto migliorare la qualità dell’immagine, ma avrebbe rallentato eccessivamente il processo. Anche la risoluzione inizialmente elevata dell’artboard di Tagtool incideva sulla fluidità: dopo averla abbassata, gli FPS sono aumentati in modo evidente, rendendo il disegno live più stabile e reattivo.
+
 ### Sviluppi Futuri (What If)
 Disponendo di maggiore tempo e risorse, una seconda versione del sistema prevedrebbe l'automazione dei parametri di StreamDiffusion tramite l'analisi dei dati d'ingresso ambientali (come il tracking della posizione dell'attore o l'intensità della frequenza sonora della voce). Questo eviterebbe la mediazione manuale dell'operatore, consentendo alla carne e alla muffa digitale di proliferare sullo schermo in risposta diretta ed esclusiva agli stimoli fisici presenti sul palco di "Edipo Re Tiranno".
+
+In una possibile evoluzione del progetto,inoltre, sarebbe utile integrare prompt negativi nel processo generativo, così da ridurre la comparsa di elementi indesiderati o incoerenti con l’estetica prevista. Questo permetterebbe di controllare meglio il risultato visivo ed evitare la generazione di figure strane o non volute.
+
+Un ulteriore sviluppo potrebbe riguardare una maggiore coordinazione tra le grafiche e i tempi di scena, attraverso una regia più integrata e condivisa. Una gestione più precisa di musica, proiezioni e azioni sceniche permetterebbe di ridurre l’improvvisazione e rendere l’intervento visivo più aderente al ritmo complessivo della performance.
 
 -------
 
