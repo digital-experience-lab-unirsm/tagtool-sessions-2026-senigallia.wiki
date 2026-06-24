@@ -275,7 +275,10 @@ György Ligeti, Artikulation. Disponibile su: https://youtu.be/71hNl_skTZQ?si=_g
 
 Maryanne Amacher, Living sound (1980). Disponibile su: https://www.youtube.com/watch?v=k8VuZ_dz5W4&list=RDcMqvZdl6Kzc&index=21
 
-Hélène Breschand, OCCAM OCEAN XIV. Disponibile su: https://www.youtube.com/watch?v=cMqvZdl6Kzc&list=RDcMqvZdl6Kzc&start_radio=1
+Hélène Breschand, OCCAM OCEAN XIV. Disponibile su: https://www.youtube.com/watch?v=cMqvZdl6Kzc&list=RDcMqvZdl6Kzc&start_radio=1ù
+
+Aphex Twin, Stone In Focus. Disponibile su: https://www.youtube.com/watch?v=q86g1aop6a8&list=RDq86g1aop6a8&start_radio=1
+
 -------
 
 ## Note
