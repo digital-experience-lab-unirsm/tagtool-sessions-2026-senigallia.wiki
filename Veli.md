@@ -81,7 +81,7 @@ I veli sono stati quindi progressivamente interpretati come superfici narrative 
 — _Bozzetti delle scene individuate per l'intervento progettuale_
 
 
-In parallelo alla ricerca formale e visiva, il gruppo ha lavorato all'individuazione dei momenti chiave in cui l'intervento avrebbe potuto risultare maggiormente significativo. Attraverso confronti continui con il docente e con il regista sono state analizzate le diverse scene dell'opera teatrale, fino ad identificare: il prologo, la scena 6 e la scena 8 (successivamente estesa anche alla scena 8 BIS) come i punti più adatti per sviluppare il concetto di svelamento.
+In parallelo alla ricerca formale e visiva, il gruppo ha lavorato all'individuazione dei momenti chiave in cui l'intervento avrebbe potuto risultare maggiormente significativo. Attraverso confronti continui con il docente e con il regista sono state analizzate le diverse scene dell'opera teatrale, fino ad identificare: il prologo, la scena 6 e la scena 8 (successivamente estesa anche alla scena 8 bis) come i punti più adatti per sviluppare il concetto di svelamento.
 
 Una volta definito il ruolo narrativo dell'intervento, la ricerca si è concentrata sulla definizione delle forme, dei materiali e delle caratteristiche strutturali delle “trappole di luce”, aprendo la strada alle successive attività di prototipazione e sperimentazione tecnica che avrebbero portato alla realizzazione finale del progetto.
 
