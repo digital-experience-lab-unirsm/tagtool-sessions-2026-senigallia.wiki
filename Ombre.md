@@ -327,7 +327,9 @@ https://github.com/user-attachments/assets/fb57e140-a381-4307-8e06-e9a0a0969967
 <blockquote><em> Riprese realizzate dal prof. Emanuele Lumini
 
 ### Spettacolo finale
+https://github.com/user-attachments/assets/7584aa02-0406-494d-a544-3fa7f550e529
 
+https://github.com/user-attachments/assets/ef9dfc99-5401-4b2c-94df-7645fe8c45a7
 <blockquote><em> Riprese realizzate dal prof. Emanuele Lumini
 
 ## Commento e conclusioni
