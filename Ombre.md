@@ -97,6 +97,16 @@ Questa sezione illustra la ricerca visiva volta a definire l'identità e l'impro
 <img width="107" height="auto" src="https://urlz.li/e863bb13" /> <img width="107" height="auto" src="https://urlz.li/a027da6a" />
 <img width="107" height="auto" src="https://urlz.li/3edf1bde" /> <img width="107" height="auto" src="https://urlz.li/571b5c6e" />
 
+<img width="107" height="auto" src="https://urlz.li/d7286c5d" /> <img width="107" height="auto" src="https://urlz.li/ca206325" />
+<img width="107" height="auto" src="https://urlz.li/a0d74d80" /> <img width="107" height="auto" src="https://urlz.li/9485cd7f" />
+<img width="107" height="auto" src="https://urlz.li/b9bb3257" /> <img width="107" height="auto" src="https://urlz.li/5cfa8f51" />
+<img width="107" height="auto" src="https://urlz.li/a781f607" /> <img width="107" height="auto" src="https://urlz.li/571608b0" />
+
+<img width="107" height="auto" src="https://urlz.li/34a46b2f" /> <img width="107" height="auto" src="https://urlz.li/d845e1f8" />
+<img width="107" height="auto" src="https://urlz.li/456cbb29" /> <img width="107" height="auto" src="https://urlz.li/75195acb" />
+<img width="107" height="auto" src="https://urlz.li/0e371baf" /> <img width="107" height="auto" src="https://urlz.li/118c7d3d" />
+<img width="107" height="auto" src="https://urlz.li/f5cbebf2" /> <img width="107" height="auto" src="https://urlz.li/a15695af" />
+
 <img width="107" height="auto" src="https://urlz.li/cb9e884b" /> <img width="107" height="auto" src="https://urlz.li/1fb39f2a" />
 
 ![alt](https://urlz.li/ce1503f1) <blockquote><em>Moodboard di riferimento realizzata in Figma</em></blockquote>
