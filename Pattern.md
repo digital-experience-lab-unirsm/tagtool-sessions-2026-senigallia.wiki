@@ -98,11 +98,12 @@ https://github.com/user-attachments/assets/658c9061-d6e5-4506-b5ca-e584c5d747a2
 ### Intro
 
 **Trasformazioni Cimatiche: Esplorazioni tra Spazio, Materia e Interazione Real-Time**
+
 Il progetto scenografico nasce dall’obiettivo di dare una forma visiva al fenomeno acustico, traducendo il comportamento delle onde sonore in configurazioni spaziali. Le figure di Chladni sono state assunte sia come elementi decorativi sia come sistemi morfologici in grado di interagire con la drammaturgia dello spettacolo.
 L’intervento è stato sviluppato con l’intento di superare una scenografia statica, costruendo un dispositivo performativo in grado di modificarsi in relazione all’azione scenica. Il sistema visivo è stato quindi pensato come un insieme di elementi fluidi, capaci di evolvere insieme agli attori e alla struttura narrativa.
 Le modifiche manuali, sia sulle componenti generative sviluppate in TouchDesigner sia sulle animazioni realizzate con Tagtool, sono state effettuate in tempo reale seguendo il ritmo della scena, il movimento degli attori, la struttura musicale e l’andamento della tensione drammaturgica.
 
-Lo sviluppo si articola lungo la timeline dello spettacolo attraverso un processo progressivo di trasformazione del linguaggio visivo. Si passa da una prima fase legata a una dimensione materica e analogica, associata al tema dell’ombra, a una fase intermedia in cui elementi fisici e digitali si sovrappongono, fino ad arrivare a una configurazione interamente generativa e immersiva.
+Il tutto si articola lungo la timeline dello spettacolo attraverso un processo progressivo di trasformazione del linguaggio visivo. Si passa da una prima fase legata a una dimensione materica e analogica, associata al tema dell’ombra, a una fase intermedia in cui elementi fisici e digitali si sovrappongono, fino ad arrivare a una configurazione interamente generativa e immersiva.
 Questo percorso transita attraverso cinque scene chiave e funziona come sistema di lettura dell’andamento ritmico e dell’intensità dello spettacolo.
 
 <img alt="timeline" src="https://github.com/user-attachments/assets/34bced50-f0f6-4bec-a264-da1f582747bc" />
