@@ -87,6 +87,8 @@ Definita questa disposizione spaziale di massima, è iniziata la fase di ricerca
 ### Moodboard
 Questa sezione illustra la ricerca visiva volta a definire l'identità e l'impronta stilistica delle ombre. L'obiettivo è stato trasformare l'ombra in uno strumento narrativo in grado di immergere totalmente lo spettatore nello spettacolo, utilizzandola per veicolare in modo preciso il mood e le sensazioni richieste da ogni singola scena.
 
+<img width="96" height="auto" src="https://urlz.li/85760409" /> <img width="96" height="auto" src="https://urlz.li/52bddbec" />
+
 ![alt](https://urlz.li/ce1503f1) <blockquote><em>Moodboard di riferimento realizzata in Figma</em></blockquote>
 
 Un passaggio cruciale di questa fase è stata la transizione dal concept teorico allo sviluppo pratico per la messa in scena. Si è proceduto ad analizzare la struttura dell'opera, valutando
