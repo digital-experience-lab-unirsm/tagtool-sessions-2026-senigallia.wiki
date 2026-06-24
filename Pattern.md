@@ -60,13 +60,13 @@ La fase convergente ha portato a raccogliere le riflessioni iniziali sulla ripet
 
 — _scudo beotico_
 
-- **Il Confessionale e i Pattern Geometrici nelle Religioni**: L'indagine sulle "gabbie culturali" ha spinto il gruppo a esplorare l'architettura dello spazio sacro e le sue geometrie costrittive. Lo studio si è focalizzato sul confessionale come luogo di riconciliazione e isolamento. In seguito, la ricerca visiva si è quindi estesa ai pattern geometrici presenti nelle diverse religioni e manufatti storici, rintracciando trame ricorsive simili nelle ceramiche a figure nere in stile Tanagra<sup>4</sup>, negli idoli preellenici "a campana" decorati con motivi geometrici e nelle fibule in bronzo della Beozia<sup>5</sup>. Queste textures del sacro offrono la base per uno spazio scenico reticolare, capace di evocare visivamente i vincoli e i tabù che imprigionano i corpi dei personaggi.
+- **Il Confessionale e i Pattern Geometrici nelle Religioni**: L'indagine sulle "gabbie culturali" ha spinto il gruppo a esplorare l'architettura dello spazio sacro e le sue geometrie costrittive. Lo studio si è focalizzato sul confessionale come luogo di riconciliazione e isolamento. In seguito, la ricerca visiva si è quindi estesa ai pattern geometrici presenti nelle diverse religioni e manufatti storici, rintracciando trame ricorsive simili nelle ceramiche a figure nere in stile Tanagra<sup>3</sup>, negli idoli preellenici "a campana" decorati con motivi geometrici e nelle fibule in bronzo della Beozia<sup>4</sup>. Queste textures del sacro offrono la base per uno spazio scenico reticolare, capace di evocare visivamente i vincoli e i tabù che imprigionano i corpi dei personaggi.
 
 <img alt="Screenshot 2026-06-07 155352" src="https://github.com/user-attachments/assets/5626dad7-2b47-4440-ac6f-d1dcf85e6d57" />
 
 — _inspo pattern religiosi_
 
-- **Le Figure di Chladni**<sup>3</sup> : La ricerca sul rapporto tra vibrazione e forma ha portato all'approfondimento delle figure di Chladni. Generate dalla reazione della materia alle frequenze acustiche su una superficie, queste configurazioni trasformano un fenomeno invisibile in una geometria osservabile. I riferimenti raccolti comprendono le formazioni di ghiaccio di Ryota Kajita<sup>6</sup>, i pattern dello Studio Kapitza<sup>7</sup>, i disegni matematici di Mizuki Heitaro<sup>8</sup> e le lavorazioni geometriche del vetro di Katai Taglas<sup>9</sup>.
+- **Le Figure di Chladni**<sup>5</sup> : La ricerca sul rapporto tra vibrazione e forma ha portato all'approfondimento delle figure di Chladni. Generate dalla reazione della materia alle frequenze acustiche su una superficie, queste configurazioni trasformano un fenomeno invisibile in una geometria osservabile. I riferimenti raccolti comprendono le formazioni di ghiaccio di Ryota Kajita<sup>6</sup>, i pattern dello Studio Kapitza<sup>7</sup>, i disegni matematici di Mizuki Heitaro<sup>8</sup> e le lavorazioni geometriche del vetro di Katai Taglas<sup>9</sup>.
 
 <img alt="Screenshot 2026-06-07 155928" src="https://github.com/user-attachments/assets/45c5e335-bce2-4845-83a3-26627f17dcd3" />
 
@@ -327,11 +327,11 @@ Aphex Twin, Orphans. Disponibile su: https://www.youtube.com/watch?v=t2z2RDSGeR0
 
 2. Lo _Scudo Beotico_ è una tipologia di scudo associata iconograficamente alla Beozia, riconoscibile per la forma ovale con due rientranze laterali. Più che come oggetto archeologico conservato, è noto soprattutto attraverso rappresentazioni su monete e immagini dell’antica Grecia.
 
-3. Le _figure di Chladni_ sono configurazioni geometriche prodotte dalla vibrazione di una superficie, solitamente una lastra metallica cosparsa di sabbia o polvere. Quando la lastra entra in risonanza, le particelle si accumulano lungo le linee nodali, cioè le zone in cui la superficie vibra meno. Il risultato è una visualizzazione fisica del suono e delle sue frequenze.
+3. _Tanagra_ è una regione della Grecia centrale, storicamente e culturalmente legata alla città di Tebe. Nella mitologia greca è uno dei territori principali del ciclo tebano, a cui appartengono le vicende di Edipo, della Sfinge, di Antigone e della stirpe dei Labdacidi.
 
 4. Antica città della _Beozia_, nota soprattutto per la produzione di piccole statuette in terracotta, dette “tanagrine”. Queste figure, diffuse soprattutto in età ellenistica, rappresentano spesso soggetti femminili, figure quotidiane, attori o personaggi in pose naturali ed eleganti. Le statuette erano modellate a stampo e talvolta dipinte, mostrando un forte interesse per il gesto, l’abito e la presenza corporea.
 
-5. _Tanagra_ è una regione della Grecia centrale, storicamente e culturalmente legata alla città di Tebe. Nella mitologia greca è uno dei territori principali del ciclo tebano, a cui appartengono le vicende di Edipo, della Sfinge, di Antigone e della stirpe dei Labdacidi.
+5. Le _figure di Chladni_ sono configurazioni geometriche prodotte dalla vibrazione di una superficie, solitamente una lastra metallica cosparsa di sabbia o polvere. Quando la lastra entra in risonanza, le particelle si accumulano lungo le linee nodali, cioè le zone in cui la superficie vibra meno. Il risultato è una visualizzazione fisica del suono e delle sue frequenze.
 
 6. _Ryota Kajita_ è un fotografo e artista visivo giapponese attivo in Alaska. Il suo lavoro è noto per l’osservazione di formazioni naturali effimere, in particolare ghiacci, cristalli, bolle congelate e superfici d’acqua in trasformazione. Le sue immagini mostrano pattern organici generati da fenomeni ambientali, rendendo visibile una geometria naturale fragile e temporanea.
 
