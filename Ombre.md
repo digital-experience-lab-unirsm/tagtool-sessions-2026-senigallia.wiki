@@ -290,16 +290,22 @@ Da queste considerazioni, pertanto, il motivo per cui le ombre saranno mobili, t
 #### Scene 2 e 3
 Con passo felpato, due figure misteriose sorreggono due torce, con luce diffusa. Camminano e raggiungono due posizioni, quasi che sembra siano in ritardo. Uno dei due copre il proiettore.
 
+<img width="600" height="auto" alt="img_1" src="https://github.com/user-attachments/assets/c2a426cf-5cd4-4d5b-a4fb-fc924b3e1506" />
+<img width="600" height="auto" alt="img_3" src="https://github.com/user-attachments/assets/013c64e9-a89f-4793-af86-8d3d6660a604" />
 
 
 Compare una figura indistinta. Poi ne compare una seconda. No, è una a composta. Ancora no, sono due figure che si sovrappongono. Una si ingrandisce e una rimpicciolisce, quasi che fanno venire mal di testa questi cambi di nitidezza.
 
 Nel frattempo, quelli che sembrano degli omini iniziano a comparire in alto. Si muovono, senza guardare alle due figure che stanno mutando le ombre.
 
+<img width="600" height="auto" alt="img_4" src="https://github.com/user-attachments/assets/8a1f798a-c194-4d21-a7b6-2ea4fc678074" />
+
 Si va avanti ad oltranza, fino a che, con dei movimenti indistinti, un'ombra sparisce, il proiettore scoperto nuovamente, e di nuovo, vuoto sullo sfondo.
 
 #### Scena 7
 Questa volta le ombre sono molto più indistinte, sembrano delle linee sfumate, contorte.
+<img width="600" height="auto" alt="img_5" src="https://github.com/user-attachments/assets/aba91dca-e284-4c6c-9142-6b3c715d35d2" />
+<img width="600" height="auto" alt="img_6" src="https://github.com/user-attachments/assets/c250336d-8890-47db-bc1a-76ce949854c9" />
 
 Dietro le quinte in realtà sono utilizzati due pattern, realizzati seguendo il modello dei Chaldni.
 
@@ -316,6 +322,8 @@ Durante i test è emersa inoltre la necessità imprescindibile di impiegare escl
 A questo equipaggiamento sono stati infine aggiunti due faretti a luce diffusa, impiegati in modo strategico per le scene di apertura: azionati al momento del sollevamento dello schermo, questi fari generavano volutamente un effetto visivo di sfocatura estrema, essenziale per impedire al pubblico di decifrare immediatamente la conformazione del retropalco e preservare così la magia scenica.
 
 ## Piano B
+
+### È possibile generare ombre senza che sia primario l'utilizzo della luce?
 Il piano B nasce per un rischio concreto: che le torce usate a mano fossero troppo deboli per generare ombre leggibili sull'intera parete. Le prove hanno mostrato la buona riuscita del piano originale anche su pareti molto alte — un risultato rassicurante. Restava però un'incognita: come si sarebbe comportato in combinazione con tutte le altre luci di scena, cosa che non è stato possibile verificare prima.
 
 La difficoltà non è stata trovare un'idea, ma il fatto che ogni idea, prima o poi, si scontrava con lo stesso vincolo: la necessità di una luce potente. Con i mezzi a disposizione non c'è stato modo di aggirarlo.
