@@ -303,6 +303,7 @@ Si va avanti ad oltranza, fino a che, con dei movimenti indistinti, un'ombra spa
 
 #### Scena 7
 Questa volta le ombre sono molto più indistinte, sembrano delle linee sfumate, contorte.
+
 <img width="430" height="auto" alt="img_5" src="https://github.com/user-attachments/assets/aba91dca-e284-4c6c-9142-6b3c715d35d2" />
 <img width="430" height="auto" alt="img_6" src="https://github.com/user-attachments/assets/c250336d-8890-47db-bc1a-76ce949854c9" />
 
@@ -312,28 +313,25 @@ Dietro le quinte in realtà sono utilizzati due pattern, realizzati seguendo il 
 Ed ecco che ritornano quelle figure di prima. In quest'occasione però cambia un poco il movimento delle due fonti di luce, segue il tenore della storia. Una delle due sta ruotando! Fa un giro di 180 gradi e... non ci sono più palazzi ma alberi! Anche l'altra ombre muta forma!
 
 ## Tecnologia
-
-### Progettazione Illuminotecnica: Scelte Tecniche e Setup
+### Piano A - Progettazione Illuminotecnica: Scelte Tecniche e Setup
 La gestione dell'illuminazione ha rappresentato una delle sfide tecniche più complesse, fortemente vincolata dalle imponenti dimensioni architettoniche del Teatro La Fenice di Senigallia. Il retropalco presentava infatti un'altezza compresa tra i 12 e i 15 metri, rendendo necessario uno studio accurato per riuscire a proiettare ombre sufficientemente definite su una superficie verticale di tale ampiezza. Il problema principale ha riguardato la potenza effettiva e la tipologia delle sorgenti luminose, le cui specifiche tecniche non erano sempre riportate con esattezza nelle forniture. Attraverso una serie di collaudi empirici, il gruppo ha stabilito che la potenza minima necessaria per garantire una resa visiva adeguata doveva assestarsi in un range compreso tra i 650 e gli 800 lumen.
 
 Durante i test è emersa inoltre la necessità imprescindibile di impiegare esclusivamente fonti a LED singolo diretto. L'uso di fari da cantiere, caratterizzati da LED disposti a griglia, causava infatti una frammentazione dell'ombra e una drastica perdita di definizione sul muro finale. Un ulteriore requisito tecnico ha riguardato il controllo dell'ottica: le torce utilizzate dovevano obbligatoriamente possedere un fascio luminoso regolabile per permettere agli operatori di calibrare in tempo reale la messa a fuoco e la nitidezza delle proiezioni. Sulla base di questi stringenti parametri, il setup definitivo ha previsto l'utilizzo di due torce principali da 800 lumen, affiancate da una terza torcia da 1000 lumen con funzione di riserva tecnica.
 
 A questo equipaggiamento sono stati infine aggiunti due faretti a luce diffusa, impiegati in modo strategico per le scene di apertura: azionati al momento del sollevamento dello schermo, questi fari generavano volutamente un effetto visivo di sfocatura estrema, essenziale per impedire al pubblico di decifrare immediatamente la conformazione del retropalco e preservare così la magia scenica.
 
-## Piano B
-
-### È possibile generare ombre senza che sia primario l'utilizzo della luce?
+### Piano B - È possibile generare ombre senza che sia primario l'utilizzo della luce?
 Il piano B nasce per un rischio concreto: che le torce usate a mano fossero troppo deboli per generare ombre leggibili sull'intera parete. Le prove hanno mostrato la buona riuscita del piano originale anche su pareti molto alte — un risultato rassicurante. Restava però un'incognita: come si sarebbe comportato in combinazione con tutte le altre luci di scena, cosa che non è stato possibile verificare prima.
 
 La difficoltà non è stata trovare un'idea, ma il fatto che ogni idea, prima o poi, si scontrava con lo stesso vincolo: la necessità di una luce potente. Con i mezzi a disposizione non c'è stato modo di aggirarlo.
 
 Le torce sono state sostituite con un'unica fonte di luce fissa e più potente, fornita dai tecnici luci: una torcia LED ricaricabile ad alta potenza, circa 4800 lumen, con due teste — una a fascio concentrato e una a luce diffusa. Per le ombre è stata usata la testa a fascio concentrato, che tiene i contorni più definiti. Davanti a questa luce vengono mosse le sagome a grandezza originale, tenute abbastanza vicine alla fonte perché l'ombra deve coprire l'intera parete, o gran parte di essa.
+
 D'altronde, la creazione stessa delle ombre richiede luce.
 
 -------
 
 # Live Session
-
 ## Foto
 ### Prove preliminari
 <img width="290" height="auto" src="https://urlz.li/4e3d6497" />
