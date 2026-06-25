@@ -313,6 +313,14 @@ Durante i test è emersa inoltre la necessità imprescindibile di impiegare escl
 
 A questo equipaggiamento sono stati infine aggiunti due faretti a luce diffusa, impiegati in modo strategico per le scene di apertura: azionati al momento del sollevamento dello schermo, questi fari generavano volutamente un effetto visivo di sfocatura estrema, essenziale per impedire al pubblico di decifrare immediatamente la conformazione del retropalco e preservare così la magia scenica.
 
+## Piano B
+Il piano B nasce per un rischio concreto: che le torce usate a mano fossero troppo deboli per generare ombre leggibili sull'intera parete. Le prove hanno mostrato la buona riuscita del piano originale anche su pareti molto alte — un risultato rassicurante. Restava però un'incognita: come si sarebbe comportato in combinazione con tutte le altre luci di scena, cosa che non è stato possibile verificare prima.
+
+La difficoltà non è stata trovare un'idea, ma il fatto che ogni idea, prima o poi, si scontrava con lo stesso vincolo: la necessità di una luce potente. Con i mezzi a disposizione non c'è stato modo di aggirarlo.
+
+Le torce sono state sostituite con un'unica fonte di luce fissa e più potente, fornita dai tecnici luci: una torcia LED ricaricabile ad alta potenza, circa 4800 lumen, con due teste — una a fascio concentrato e una a luce diffusa. Per le ombre è stata usata la testa a fascio concentrato, che tiene i contorni più definiti. Davanti a questa luce vengono mosse le sagome a grandezza originale, tenute abbastanza vicine alla fonte perché l'ombra deve coprire l'intera parete, o gran parte di essa.
+D'altronde, la creazione stessa delle ombre richiede luce.
+
 -------
 
 # Live Session
