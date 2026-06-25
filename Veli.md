@@ -244,7 +244,8 @@ _Link al video su Vimeo: https://vimeo.com/1204660225_
 
 
 <img width="1200" height="auto" alt="Immagine 2026-06-25 233536" src="https://github.com/user-attachments/assets/2d65fc15-50f1-4520-8d96-7263af4d8be3" />
-_Link al video su Vimeo:https://vimeo.com/1204667279_
+
+_Link al video su Vimeo: https://vimeo.com/1204667279_
 
 
 
