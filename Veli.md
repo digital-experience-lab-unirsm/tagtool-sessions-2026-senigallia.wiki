@@ -240,6 +240,12 @@ In definitiva, la resa della scena ha confermato la validità del percorso metod
 <img width="1200" height="auto" alt="DSCF1099" src="https://github.com/user-attachments/assets/1bed5d4c-99ac-4143-b1ec-eed4b0ec1cbf" />
 
 
+_Link al video su Vimeo: https://vimeo.com/1204660225_
+
+
+
+
+
 
 ### Commento e conclusioni
 
