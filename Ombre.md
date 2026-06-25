@@ -287,7 +287,7 @@ Si parla di più facce dello stesso dado (non si può parlare di medaglia, avend
 Da queste considerazioni, pertanto, il motivo per cui le ombre saranno mobili, trasformate, grandi e piccole, nitide ed opache. E da queste considerazioni, il motivo per cui è stato necessario utilizzarle per il 45% delle scene messe in atto. Dietro, in fondo al palcoscenico.
 
 ## Funzionalità
-#### Scene 2 e 3
+### Scene 2 e 3
 Con passo felpato, due figure misteriose sorreggono due torce, con luce diffusa. Camminano e raggiungono due posizioni, quasi che sembra siano in ritardo. Uno dei due copre il proiettore.
 
 <img width="430" height="auto" alt="img_1" src="https://github.com/user-attachments/assets/c2a426cf-5cd4-4d5b-a4fb-fc924b3e1506" />
@@ -301,7 +301,7 @@ Nel frattempo, quelli che sembrano degli omini iniziano a comparire in alto. Si 
 
 Si va avanti ad oltranza, fino a che, con dei movimenti indistinti, un'ombra sparisce, il proiettore scoperto nuovamente, e di nuovo, vuoto sullo sfondo.
 
-#### Scena 7
+### Scena 7
 Questa volta le ombre sono molto più indistinte, sembrano delle linee sfumate, contorte.
 
 <img width="430" height="auto" alt="img_5" src="https://github.com/user-attachments/assets/aba91dca-e284-4c6c-9142-6b3c715d35d2" />
@@ -309,7 +309,7 @@ Questa volta le ombre sono molto più indistinte, sembrano delle linee sfumate, 
 
 Dietro le quinte in realtà sono utilizzati due pattern, realizzati seguendo il modello dei Chaldni.
 
-#### Scene 9, 10, 10bis, 11
+### Scene 9, 10, 10bis, 11
 Ed ecco che ritornano quelle figure di prima. In quest'occasione però cambia un poco il movimento delle due fonti di luce, segue il tenore della storia. Una delle due sta ruotando! Fa un giro di 180 gradi e... non ci sono più palazzi ma alberi! Anche l'altra ombre muta forma!
 
 ## Tecnologia
