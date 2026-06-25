@@ -260,9 +260,9 @@ Definita la morfologia, il passo successivo è stato determinare il dimensioname
 
 L'idea preliminare prevedeva lo sviluppo di tre varianti per ogni sagoma. Tuttavia, effettuando i primi test pratici di proiezione tramite delle torce, il gruppo ha ricalibrato l'approccio: la grandezza degli oggetti non poteva essere standardizzata, ma doveva adattarsi alla specifica geometria della forma.
 
-Di conseguenza, le dimensioni finali degli elementi sono risultate eterogenee, con altezze variabili tra i 50 cm, 70 cm e 1 metro. Il dimensionamento definitivo è stato dettato unicamente dalla resa visiva di ciascun oggetto e dalla sua interazione ottica con la fonte luminosa.
-
 <img width="430" height="auto" src="https://urlz.li/1b4b1717" /> <img width="430" height="auto" src="https://urlz.li/cbb6dfa2" />
+
+Di conseguenza, le dimensioni finali degli elementi sono risultate eterogenee, con altezze variabili tra i 50 cm, 70 cm e 1 metro. Il dimensionamento definitivo è stato dettato unicamente dalla resa visiva di ciascun oggetto e dalla sua interazione ottica con la fonte luminosa.
 
 https://github.com/user-attachments/assets/c9b26829-0563-4725-aeae-fd7ff7392f38
 
@@ -290,22 +290,21 @@ Da queste considerazioni, pertanto, il motivo per cui le ombre saranno mobili, t
 #### Scene 2 e 3
 Con passo felpato, due figure misteriose sorreggono due torce, con luce diffusa. Camminano e raggiungono due posizioni, quasi che sembra siano in ritardo. Uno dei due copre il proiettore.
 
-<img width="600" height="auto" alt="img_1" src="https://github.com/user-attachments/assets/c2a426cf-5cd4-4d5b-a4fb-fc924b3e1506" />
-<img width="600" height="auto" alt="img_3" src="https://github.com/user-attachments/assets/013c64e9-a89f-4793-af86-8d3d6660a604" />
-
+<img width="430" height="auto" alt="img_1" src="https://github.com/user-attachments/assets/c2a426cf-5cd4-4d5b-a4fb-fc924b3e1506" />
+<img width="430" height="auto" alt="img_3" src="https://github.com/user-attachments/assets/013c64e9-a89f-4793-af86-8d3d6660a604" />
 
 Compare una figura indistinta. Poi ne compare una seconda. No, è una a composta. Ancora no, sono due figure che si sovrappongono. Una si ingrandisce e una rimpicciolisce, quasi che fanno venire mal di testa questi cambi di nitidezza.
 
 Nel frattempo, quelli che sembrano degli omini iniziano a comparire in alto. Si muovono, senza guardare alle due figure che stanno mutando le ombre.
 
-<img width="600" height="auto" alt="img_4" src="https://github.com/user-attachments/assets/8a1f798a-c194-4d21-a7b6-2ea4fc678074" />
+<img width="430" height="auto" alt="img_4" src="https://github.com/user-attachments/assets/8a1f798a-c194-4d21-a7b6-2ea4fc678074" />
 
 Si va avanti ad oltranza, fino a che, con dei movimenti indistinti, un'ombra sparisce, il proiettore scoperto nuovamente, e di nuovo, vuoto sullo sfondo.
 
 #### Scena 7
 Questa volta le ombre sono molto più indistinte, sembrano delle linee sfumate, contorte.
-<img width="600" height="auto" alt="img_5" src="https://github.com/user-attachments/assets/aba91dca-e284-4c6c-9142-6b3c715d35d2" />
-<img width="600" height="auto" alt="img_6" src="https://github.com/user-attachments/assets/c250336d-8890-47db-bc1a-76ce949854c9" />
+<img width="430" height="auto" alt="img_5" src="https://github.com/user-attachments/assets/aba91dca-e284-4c6c-9142-6b3c715d35d2" />
+<img width="430" height="auto" alt="img_6" src="https://github.com/user-attachments/assets/c250336d-8890-47db-bc1a-76ce949854c9" />
 
 Dietro le quinte in realtà sono utilizzati due pattern, realizzati seguendo il modello dei Chaldni.
 
