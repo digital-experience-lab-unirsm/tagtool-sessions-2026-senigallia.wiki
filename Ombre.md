@@ -290,6 +290,8 @@ Da queste considerazioni, pertanto, il motivo per cui le ombre saranno mobili, t
 #### Scene 2 e 3
 Con passo felpato, due figure misteriose sorreggono due torce, con luce diffusa. Camminano e raggiungono due posizioni, quasi che sembra siano in ritardo. Uno dei due copre il proiettore.
 
+
+
 Compare una figura indistinta. Poi ne compare una seconda. No, è una a composta. Ancora no, sono due figure che si sovrappongono. Una si ingrandisce e una rimpicciolisce, quasi che fanno venire mal di testa questi cambi di nitidezza.
 
 Nel frattempo, quelli che sembrano degli omini iniziano a comparire in alto. Si muovono, senza guardare alle due figure che stanno mutando le ombre.
