@@ -235,12 +235,17 @@ In definitiva, la resa della scena ha confermato la validità del percorso metod
 
 <img width="1200" height="auto" alt="DSCF1004" src="https://github.com/user-attachments/assets/1461dd8b-4e0f-49ed-bbf4-62d25cbbd358" />
 
+
+_Link al video su Vimeo: https://vimeo.com/1204660225_
+
 <img width="1200" height="auto" alt="DSCF1097" src="https://github.com/user-attachments/assets/2c79e096-e2f1-42e0-b976-8b98744fddb4" />
 
 <img width="1200" height="auto" alt="DSCF1099" src="https://github.com/user-attachments/assets/1bed5d4c-99ac-4143-b1ec-eed4b0ec1cbf" />
 
 
-_Link al video su Vimeo: https://vimeo.com/1204660225_
+<img width="1200" height="auto" alt="Immagine 2026-06-25 233536" src="https://github.com/user-attachments/assets/2d65fc15-50f1-4520-8d96-7263af4d8be3" />
+_Link al video su Vimeo:https://vimeo.com/1204667279_
+
 
 
 
