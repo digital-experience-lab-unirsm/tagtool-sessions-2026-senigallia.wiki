@@ -234,7 +234,11 @@ Pannelli per il Teatro d'Ombre (Scena 3): Piccoli dispositivi quadrati fustellat
 
 <img alt="DSCF1162" src="https://github.com/user-attachments/assets/2f966a5b-e13b-4d3f-9561-7f298302994d" />
 
-https://github.com/user-attachments/assets/2cbecb55-9223-4a4e-a741-778df310f9af
+
+
+https://github.com/user-attachments/assets/c1f97080-d2a6-4d2d-8e57-d4a60772467b
+
+
 
 
 
